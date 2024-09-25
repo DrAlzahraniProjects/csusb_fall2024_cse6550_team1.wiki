@@ -91,6 +91,45 @@ ENV PATH=/opt/mambaforge/envs/team1_env/bin:$PATH
 
 # Implementation
 
+## Our Mamba implementation on a Docker Linux image
+```
+RUN arch=$(uname -m) && \
+	if [ "${arch}" = "x86_64" ]; then \
+		wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh" -O mambaforge.sh; \
+	elif [ "${arch}" = "aarch64" ]; then \
+		wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-aarch64.sh" -O mambaforge.sh; \
+	else \
+		echo "Unsupported architecture: ${arch}"; \
+		exit 1; \
+	fi && \
+	bash mambaforge.sh -b -p /opt/mambaforge && \
+	rm mambaforge.sh
+
+ENV PATH=/opt/mambaforge/bin:$PATH
+
+RUN mamba create -n team1_env python=3.10 -y
+
+SHELL ["mamba", "run", "-n", "team1_env", "/bin/bash", "-c"]
+
+COPY requirements.txt /app/requirements.txt
+
+RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
+
+COPY config/nginx.conf /etc/nginx/nginx.conf
+
+ENV PATH=/opt/mambaforge/envs/team1_env/bin:$PATH
+```
+
 # Usage
+
+## Our usage of Mamba inside Dockerfile
+* `ENTRYPOINT ["python"]` defines entry point as Python
+    * Python version used is taken from Mamba environment in PATH
+* `CMD ["app.py"]` specifies which python file to execute
+    * `app.py` contains our NGINX, StreamLit, and Jupyter executes
+```
+ENTRYPOINT ["python"]
+CMD ["app.py"]
+```
 
 # Troubleshooting
