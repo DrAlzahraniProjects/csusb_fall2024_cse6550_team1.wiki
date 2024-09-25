@@ -15,6 +15,8 @@ Further installation instructions can be found on the [miniforge repository](htt
 ### Download Mamba from conda-forge repository
 * Downloads the latest mambaforge installation from [miniforge repository](https://github.com/conda-forge/miniforge)
 * Saves the file as `mambaforge.sh`
+    * `-q` turns off wget output
+    * `-O mambaforge.sh` specifies saved file name (doesn't effect which file is downloaded)
 ```
 RUN wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh" -O mambaforge.sh
 ```
@@ -91,7 +93,7 @@ ENV PATH=/opt/mambaforge/envs/team1_env/bin:$PATH
 
 # Implementation
 
-## Our Mamba implementation on a Docker Linux image
+## Mamba implementation on a Docker Linux image
 ```
 RUN arch=$(uname -m) && \
 	if [ "${arch}" = "x86_64" ]; then \
@@ -122,14 +124,26 @@ ENV PATH=/opt/mambaforge/envs/team1_env/bin:$PATH
 
 # Usage
 
-## Our usage of Mamba inside Dockerfile
+## Usage of Mamba inside Dockerfile
 * `ENTRYPOINT ["python"]` defines entry point as Python
     * Python version used is taken from Mamba environment in PATH
 * `CMD ["app.py"]` specifies which python file to execute
     * `app.py` contains our NGINX, StreamLit, and Jupyter executes
+* Uses Python installed through Mamba to execute the needed script files
 ```
 ENTRYPOINT ["python"]
 CMD ["app.py"]
 ```
 
 # Troubleshooting
+### Mamba download failed
+1. Check your Docker image for operating system specifications
+    * Miniforge3 only supports
+        * Linux running AMD64, ARM64 and POWER8/9
+        * OSX running x86_64, ARM64 (Apple Silicon)
+        * Windows running x86_64
+2. Ensure Docker has internet connection
+3. Ensure commands are typed correctly
+4. Manually modify the installation command to specify hardware
+    * If you are running Linux x86_64 (AMD64) change installation to
+        * ``` RUN wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh" -O mambaforge.sh ```
