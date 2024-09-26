@@ -5,3 +5,5 @@ Docker Scout is a powerful tool for enhancing container security and managing th
 * Implementation
 * Usage 
 * Troubleshooting 
+# **Installation**
+Docker Scout comes pre-installed with Docker Desktop. For server installations, follow these steps:
