@@ -17,7 +17,7 @@ Prepared by
 |   Bokka, Sai Ritvik  | 008778413 |008778413@coyote.csusb.edu |
 |   Chapala, Dinesh | 008447160 | 008447160@coyote.csusb.edu|
 |   Clement, Michael Glenn | 005514726 | 005514726@coyote.csusb.edu |
-|   Craig, Andrew Ryan>| 007104559 | 007104559@coyote.csusb.edu> |
+|   Craig, Andrew Ryan| 007104559 | 007104559@coyote.csusb.edu> |
 |   Dabhi, Jenil Pravinbhai | 008744860 |008744860@coyote.csusb.edu |
 |   Dendukuri, Ahlad | 008471860 | 008471860@coyote.csusb.edu |
 |   Devarapalli, Tejaswiramireddy | 008481142 |008481142@coyote.csusb.edu |
