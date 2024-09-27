@@ -6,11 +6,11 @@
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/_new?wiki%5Bname%5D=_Footer#5-troubleshooting)
 
 # 1. Installation
-## Prerequisites:
+## Prerequisites
 * Python 3.7 or later
 * pip (Python package manager)
 
-## Installation Steps:
+## Installation Steps
 1. Install Jupyter Notebook via `pip`:
 
  ```
@@ -43,7 +43,7 @@ conda install -c conda-forge notebook
 docker run -p 8888:8888 jupyter/base-notebook
 ```
 # 2. Configuration
-## Default Configuration:
+## Default Configuration
 * By default, Jupyter saves files in the current directory where it was launched.
 
 * You can configure Jupyter by editing the `jupyter_notebook_config.py` file:
@@ -56,7 +56,7 @@ jupyter notebook --generate-config
 ```
 jupyter notebook password
 ```
-## Custom Themes & Extensions:
+## Custom Themes & Extensions
 * Install Jupyter themes for a customized interface:
 
 ```
@@ -69,12 +69,12 @@ jt -t <theme-name>
 pip install jupyterlab
 ```
 # 3. Implementation
-## Creating a Notebook:
+## Creating a Notebook
 1. Open Jupyter in a browser.
 2. Click on "New" → "Python 3" to create a new Python notebook.
 3. Each notebook consists of cells where you can enter Python code or markdown for documentation.
 
-## Example Code:
+## Example Code
 ```
 # Sample Python code in a Jupyter cell
 import numpy as np
@@ -86,11 +86,11 @@ y = np.sin(x)
 plt.plot(x, y)
 plt.show()
 ```
-## Saving and Exporting Notebooks:
+## Saving and Exporting Notebooks
 * Save your work by clicking the **Save** button or pressing `Ctrl+S`.
 * Export notebooks as PDFs, HTML, or LaTeX via **File → Download as**.
 # 4. Usage (for Producing Results/Reports)
-## Markdown Cells:
+## Markdown Cells
 * Use Markdown cells to create well-formatted reports with titles, headings, bullet points, links, and code formatting.
 
 Example:
@@ -108,13 +108,13 @@ sns.set(style="darkgrid")
 iris = sns.load_dataset("iris")
 sns.pairplot(iris, hue="species")
 ```
-## Exporting as Reports:
+## Exporting as Reports
 * Use `nbconvert` to convert notebooks into reports (PDF, HTML):
 ```
 jupyter nbconvert --to pdf my_notebook.ipynb
 ```
 # 5. Troubleshooting
-## Common Issues:
+## Common Issues
 1. **Jupyter doesn’t launch in a browser**: Ensure that the port 8888 is not blocked and use:
 
 ```
@@ -129,6 +129,6 @@ Open the provided link in your browser manually.
 ```
 pip install <package-name>
 ```
-## Debugging Tips:
+## Debugging Tips
 * View detailed error logs by navigating to the terminal where Jupyter is running.
 * Use `%debug` magic command to step into any errors within the notebook.
