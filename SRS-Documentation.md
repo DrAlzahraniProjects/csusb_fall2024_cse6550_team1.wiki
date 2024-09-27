@@ -8,15 +8,16 @@ Prepared by
 | Name           | Student # | E-mail                  |
 |----------------|-----------|-------------------------|
 |   Adina, Surya Siva Veera Bhadra Rao  | 123456789 | 008784796@coyote.csusb.edu|
+|  Aenala, Sai Vigneshwar Reddy  | 123456789 | 008784796@coyote.csusb.edu|
+|   Ajjada, Jagadeesh | 123456789 | 008456715@coyote.csusb.edu|
+|   Ashbaugh, Logan | 123456789 |007247156@coyote.csusb.edu |
+|   Bandaru, Dinesh | 123456789 | |
+|   Bandaru, Vamsi Krishna | 123456789 |008771055@coyote.csusb.edu |
+|   Bandi, Bhavya Sree | 123456789 | 008445808@coyote.csusb.edu |
+|   Bokka, Sai Ritvik  | 123456789 | |
+|   Bokka, Sai Ritvik  | 123456789 | |
 
-
-**Name**                               **Student #**         **E-mail**
-- <Aenala, Sai Vigneshwar Reddy >        <student #>   <008784796@coyote.csusb.edu> 
-- <Ajjada, Jagadeesh>                    <student #>   <008456715@coyote.csusb.edu> 
-- <Ashbaugh, Logan>                      <student #>   <007247156@coyote.csusb.edu> 
-- <Bandaru, Dinesh>                      <student #>   <008772420@coyote.csusb.edu> 
-- <Bandaru, Vamsi Krishna>               <student #>   <008771055@coyote.csusb.edu> 
-- <Bandi, Bhavya Sree>                   <student #>   <008445808@coyote.csusb.edu> 
+- <                   <student #>   <> 
 - <Bokka, Sai Ritvik>                    <student #>   <008778413@coyote.csusb.edu> 
 - <Chanda, Sai Mani Ra>                  <student #>   <008735877@coyote.csusb.edu> 
 - <Chapala, Dinesh>                      <008447160>   <008447160@coyote.csusb.edu>   
