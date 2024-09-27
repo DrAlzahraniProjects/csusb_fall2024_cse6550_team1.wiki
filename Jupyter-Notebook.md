@@ -100,7 +100,7 @@ Example:
 ## Heading 2
 - Bullet point
 ```
-## Visualization and Reporting:
+## Visualization and Reporting
 * Jupyter is excellent for creating visual reports:
 ```
 import seaborn as sns
