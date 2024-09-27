@@ -3,21 +3,21 @@ for  **Campus IT support chatbot**
 
 Prepared by  
 **Group Name:** - [csusb_fall2024_cse6550_team1](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1)  
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
+- <Adina, Surya Siva Veera Bhadra Rao>   <student #>   <e-mail> 
+- <Aenala, Sai Vigneshwar Reddy >   <student #>   <e-mail> 
+- <Ajjada, Jagadeesh>   <student #>   <e-mail> 
+- <Ashbaugh, Logan>   <student #>   <e-mail> 
+- <Bandaru, Dinesh>   <student #>   <e-mail> 
+- <Bandaru, Vamsi Krishna>   <student #>   <e-mail> 
+- <Bandi, Bhavya Sree>   <student #>   <e-mail> 
+- <Bokka, Sai Ritvik>   <student #>   <e-mail> 
+- <Chanda, Sai Mani Ra>   <student #>   <e-mail> 
 - <Chapala, Dinesh>   <008447160>   <008447160@coyote.csusb.edu>   
-- <name>   <student #>   <e-mail>  
-- <name>   <student #>   <e-mail>  
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail> 
-- <name>   <student #>   <e-mail>  
+- <Clement, Michael Glenn>   <student #>   <e-mail>  
+- <Craig, Andrew Ryan>   <student #>   <e-mail>  
+- <Dabhi, Jenil Pravinbhai>   <student #>   <e-mail> 
+- <Dendukuri, Ahlad>   <student #>   <e-mail> 
+- <Devarapalli, Tejaswiramireddy>   <student #>   <e-mail>  
 
 **Instructor:** - [Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)
 
