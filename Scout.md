@@ -3,10 +3,10 @@ Docker Scout is a powerful tool for enhancing container security and managing th
 # **Contents**
 
 * [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Scout#installation)
-* [Configuration](Configuration)
-* Implementation
-* Usage 
-* Troubleshooting 
+* [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Scout#configuration)
+* [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Scout#implementation)
+* [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Scout#usage)
+* [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Scout#troubleshooting)
 
 # **Installation**
 Docker Scout comes pre-installed with Docker Desktop. For server installations, follow these steps:
