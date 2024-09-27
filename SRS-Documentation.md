@@ -3,8 +3,24 @@ for  **Campus IT support chatbot**
 
 Prepared by  
 **Group Name:** - [csusb_fall2024_cse6550_team1](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1)  
+## Prepared by 
 
-- <Adina, Surya Siva Veera Bhadra Rao>   <student #>   <008785446@coyote.csusb.edu> 
+| Name           | Student # | E-mail                  |
+|----------------|-----------|-------------------------|
+|   Adina, Surya Siva Veera Bhadra Rao  | 123456789 | 008784796@coyote.csusb.edu|
+| Jane Smith     | 987654321 | janesmith@example.com   |
+| Alice Johnson   | 555555555 | alicej@example.com      |
+| Bob Brown      | 444444444 | bobbrown@example.com     |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+| Charlie Davis  | 111222333 | charlied@example.com    |
+
 - <Aenala, Sai Vigneshwar Reddy >        <student #>   <008784796@coyote.csusb.edu> 
 - <Ajjada, Jagadeesh>                    <student #>   <008456715@coyote.csusb.edu> 
 - <Ashbaugh, Logan>                      <student #>   <007247156@coyote.csusb.edu> 
