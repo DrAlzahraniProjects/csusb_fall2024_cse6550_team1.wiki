@@ -2,7 +2,7 @@
 for  **Campus IT support chatbot**
 
 Prepared by  
-**Group Name:** <place your group name here>  
+**Group Name:** -[csusb_fall2024_cse6550_team1](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1)  
 - <Chapala, Dinesh>   <008447160>   <008447160@coyote.csusb.edu>  
 - <name>   <student #>   <e-mail>  
 - <name>   <student #>   <e-mail>  
