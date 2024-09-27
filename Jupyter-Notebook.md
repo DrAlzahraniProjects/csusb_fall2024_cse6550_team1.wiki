@@ -5,7 +5,7 @@
 4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/_new?wiki%5Bname%5D=_Footer#4-usage-for-producing-resultsreports)
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/_new?wiki%5Bname%5D=_Footer#5-troubleshooting)
 
-# Installation
+# 1. Installation
 ## Prerequisites:
 * Python 3.7 or later
 * pip (Python package manager)
