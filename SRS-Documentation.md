@@ -3,21 +3,21 @@ for  **Campus IT support chatbot**
 
 Prepared by  
 **Group Name:** - [csusb_fall2024_cse6550_team1](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1)  
-- <Adina, Surya Siva Veera Bhadra Rao>   <student #>   <e-mail> 
-- <Aenala, Sai Vigneshwar Reddy >   <student #>   <e-mail> 
-- <Ajjada, Jagadeesh>   <student #>   <e-mail> 
-- <Ashbaugh, Logan>   <student #>   <e-mail> 
-- <Bandaru, Dinesh>   <student #>   <e-mail> 
-- <Bandaru, Vamsi Krishna>   <student #>   <e-mail> 
-- <Bandi, Bhavya Sree>   <student #>   <e-mail> 
-- <Bokka, Sai Ritvik>   <student #>   <e-mail> 
-- <Chanda, Sai Mani Ra>   <student #>   <e-mail> 
+- <Adina, Surya Siva Veera Bhadra Rao>   <student #>   <008785446@coyote.csusb.edu> 
+- <Aenala, Sai Vigneshwar Reddy >   <student #>   <008784796@coyote.csusb.edu> 
+- <Ajjada, Jagadeesh>   <student #>   <008456715@coyote.csusb.edu> 
+- <Ashbaugh, Logan>   <student #>   <007247156@coyote.csusb.edu> 
+- <Bandaru, Dinesh>   <student #>   <008772420@coyote.csusb.edu> 
+- <Bandaru, Vamsi Krishna>   <student #>   <008771055@coyote.csusb.edu> 
+- <Bandi, Bhavya Sree>   <student #>   <008445808@coyote.csusb.edu> 
+- <Bokka, Sai Ritvik>   <student #>   <008778413@coyote.csusb.edu> 
+- <Chanda, Sai Mani Ra>   <student #>   <008735877@coyote.csusb.edu> 
 - <Chapala, Dinesh>   <008447160>   <008447160@coyote.csusb.edu>   
-- <Clement, Michael Glenn>   <student #>   <e-mail>  
-- <Craig, Andrew Ryan>   <student #>   <e-mail>  
-- <Dabhi, Jenil Pravinbhai>   <student #>   <e-mail> 
-- <Dendukuri, Ahlad>   <student #>   <e-mail> 
-- <Devarapalli, Tejaswiramireddy>   <student #>   <e-mail>  
+- <Clement, Michael Glenn>   <student #>   <005514726@coyote.csusb.edu>  
+- <Craig, Andrew Ryan>   <student #>   <007104559@coyote.csusb.edu>  
+- <Dabhi, Jenil Pravinbhai>   <student #>   <008744860@coyote.csusb.edu> 
+- <Dendukuri, Ahlad>   <student #>   <008471860@coyote.csusb.edu> 
+- <Devarapalli, Tejaswiramireddy>   <student #>   <008481142@coyote.csusb.edu>  
 
 **Instructor:** - [Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)
 
