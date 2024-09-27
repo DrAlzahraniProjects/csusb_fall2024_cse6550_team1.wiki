@@ -23,7 +23,7 @@ Prepared by
 |   Devarapalli, Tejaswiramireddy | 008481142 |008481142@coyote.csusb.edu |
 
 
-**Instructor:** - [Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)
+**Instructor:** - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
 
 **Course:** CSE 6550: Software Engineer Concepts - Fall 2024  
 
