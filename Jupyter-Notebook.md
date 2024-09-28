@@ -18,7 +18,7 @@ Further installation instructions can be found on the [jupyter notebook](https:/
  pip install notebook
  ```
 
-2. Verify the installation :
+2. Verify the installation 
 
 ```
 jupyter --version
