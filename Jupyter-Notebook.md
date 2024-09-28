@@ -38,7 +38,7 @@ This will open a browser window where you can create and manage notebooks.
 ```
 conda install -c conda-forge notebook
 ```
-* **Docker**: Run Jupyter Notebooks inside a Docker container:
+* **Docker**: Run Jupyter Notebooks inside a Docker container
 
 ```
 docker run -p 8888:8888 jupyter/base-notebook
