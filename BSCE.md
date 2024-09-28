@@ -70,12 +70,12 @@
    * Verify Java is installed.
    ```bash
    java -version
-If not installed, use Homebrew to install Java:
+3. If not installed, use Homebrew to install Java:
    ```bash
    brew install openjdk
-Run Burp Suite:
+4. Run Burp Suite:
    ```bash
    open -a "Burp Suite"
-3. High CPU Usage
+5. High CPU Usage
    * Reduce threads in Burp Suite settings:
      * Go to Settings > Project Options > Connections > Reduce threads.
