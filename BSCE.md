@@ -1,6 +1,6 @@
 # Burp Suite Community Edition
 ## Contents
-[Link text](1. Installation)
+1. Installation
 2. Configuration
 3. Implementation
 5. Usage
