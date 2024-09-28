@@ -6,6 +6,7 @@
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/_new?wiki%5Bname%5D=_Footer#5-troubleshooting)
 
 # 1. Installation
+Further installation instructions can be found on the [jupyter notebook](https://docs.jupyter.org/en/latest/install.html)
 ## Prerequisites
 * Python 3.7 or later
 * pip (Python package manager)
