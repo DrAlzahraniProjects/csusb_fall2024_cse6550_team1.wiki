@@ -10,9 +10,8 @@
 ## Installing Burp Suite on Mac
 1. Download Burp Suite
    Download the Burp Suite Community Edition from the PortSwigger website.
-   ```python
-def hello_world():
-    print("Hello, world!")
+   ```bash
+   bash burpsuite_community_installer.sh 
 2. Run the Installer
    Run the installer script to set up Burp Suite.
    > bash burpsuite_community_installer.sh
