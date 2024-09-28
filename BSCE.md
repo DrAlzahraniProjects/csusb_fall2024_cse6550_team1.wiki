@@ -1,11 +1,11 @@
-# Burp Suite Community Edition Documentation
+# Burp Suite Community Edition
 ## Contents
-* Installation
-* Configuration
-* Implementation
-* Usage
-* Troubleshooting
-## Installation
+1. Installation
+2. Configuration
+3. Implementation
+5. Usage
+6. Troubleshooting
+[1. Installation](## Installation)
 ### Installing Burp Suite on Mac
 1. Locate the downloaded .exe file.
 2. Double-click the file to launch the installation wizard.
