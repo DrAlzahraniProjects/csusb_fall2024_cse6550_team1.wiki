@@ -6,7 +6,7 @@
 5. [Usage](#Usage)
 6. [Troubleshooting](#Troubleshooting)
 # Installation
-  Further installation instructions can be found on the PortSwigger website.
+  Further installation instructions can be found on the [PortSwigger website](https://portswigger.net/burp/communitydownload)
 ## Installing Burp Suite on Mac
 1. Download Burp Suite
    Download the Burp Suite Community Edition from the PortSwigger website.
