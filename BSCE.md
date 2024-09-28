@@ -1,17 +1,17 @@
 # Burp Suite Community Edition
-## Contents
+# Contents
 1. Installation[Installation](#Installation)
 2. Configuration
 3. Implementation
 5. Usage
 6. Troubleshooting
-### Installation
+# Installation
 1. Locate the downloaded .exe file.
 2. Double-click the file to launch the installation wizard.
 3. Follow the on-screen prompts:
 * Click Next to agree to the license terms.
 * Select the installation folder (default is recommended).
-* Click Install to begin the installation.[Installation](#Installation)
+* Click Install to begin the installation.
 4. Once installed, click Finish and launch Burp Suite.
 ### For macOS Users:
 1. Locate the .dmg file in your downloads folder.
