@@ -9,21 +9,60 @@
 ## Installing Burp Suite on Mac
 1. Download Burp Suite
    Download the Burp Suite Community Edition from the PortSwigger website.
-   `wget https://portswigger.net/burp/releases/download?product=community&version=2023.x.x&type=MacOsX -O burpsuite_community_installer.sh`
+   > wget https://portswigger.net/burp/releases/download?product=community&version=2023.x.x&type=MacOsX -O burpsuite_community_installer.sh
 2. Run the Installer
    Run the installer script to set up Burp Suite.
-   `bash burpsuite_community_installer.sh`
+   > bash burpsuite_community_installer.sh
 3. Move Burp Suite to Applications
    Move Burp Suite to the Applications folder.
-   `mv /path/to/downloaded/BurpSuite /Applications/`
+   > mv /path/to/downloaded/BurpSuite /Applications/
 4. Delete Installer
    Remove the installer file.
-   `rm burpsuite_community_installer.sh`
+   > rm burpsuite_community_installer.sh
 # Configuration
 ## Setting Up Burp Suite
 1. Launch Burp Suite Run the Burp Suite app from the Applications folder.
-   `open /Applications/BurpSuite.app`
+   > open /Applications/BurpSuite.app
 2. Configure Browser Proxy
    * Set the browser (e.g., Chrome or Firefox) to use Burp as a proxy
-4. Follow the installation instructions in the terminal.
-5. Once completed, launch Burp Suite by typing burpsuite in the terminal.
+     * Proxy IP:`127.0.0.1`
+     * Port:`8080`
+   * Install the Burp CA certificate to prevent HTTPS warnings.
+3. Configure Extensions
+   * Use the "Extender" tab to add extensions.
+   * Install extensions from the BApp Store.
+# Implementation
+## Using Burp Suite with Docker on Mac
+1. Set Proxy for Docker
+   Configure Docker containers to use Burp Suite as a proxy.
+   > docker run -e http_proxy=http://127.0.0.1:8080 -e https_proxy=http://127.0.0.1:8080 <image_name>
+2. Add Target to Burp Suite
+   Go to the "Target" tab, add the application's URL for testing.
+   > http://your-application-url.com
+3. Intercept Traffic
+   Burp Suite intercepts traffic from the browser or Docker container. Use the "Proxy" tab to view and manipulate HTTP requests.
+# Usage
+1. Manual Testing
+   * Use the "Proxy" tab to intercept requests.
+   * Use the "Repeater" tab to modify and resend requests.
+2. Saving Projects
+   * Save project data to the following path:
+   > /Users/<YourUsername>/BurpSuiteProjects/
+3. Logging
+   Export logs for further analysis from the "Logger" tab.
+   > Export -> Select file format (XML/HTML)
+# Troubleshooting
+1. Traffic Not Captured
+   * Verify browser proxy settings `127.0.0.1:8080`.
+   * Ensure Burp's "Intercept" is enabled.
+   * Check if the Burp CA certificate is installed.
+2. Unable to Launch Burp Suite
+   * Verify Java is installed.
+   > java -version
+   If not installed, use Homebrew to install Java:
+   > brew install openjdk
+   Run Burp Suite:
+   > open -a "Burp Suite"
+3. High CPU Usage
+   * Reduce threads in Burp Suite settings:
+     * Go to Settings > Project Options > Connections > Reduce threads.
