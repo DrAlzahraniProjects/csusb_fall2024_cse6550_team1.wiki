@@ -11,9 +11,9 @@ Docker Scout is a powerful tool for enhancing container security and managing th
 
 
 # Installation
-1. **Docker Desktop**:
+## 1. **Docker Desktop**:
    - Docker Scout CLI plugin is available by default on Docker Desktop starting with version 4.17².
-2. **Manual Installation**:
+## 2. **Manual Installation**:
    - Download the `docker-scout` binary corresponding to your platform from the latest releases.
    - Uncompress it as `docker-scout` on Linux and macOS, `docker-scout.exe` on Windows.
    - Copy the binary to the scout directory:
@@ -36,7 +36,7 @@ Docker Scout is a powerful tool for enhancing container security and managing th
        ...
      }
      ```
-3. **Script Installation (macOS and Linux)**:
+## 3. **Script Installation (macOS and Linux)**:
    - Run the following command in your terminal:
      ```sh
      curl -sSfL https://raw.githubusercontent.com/docker/scout-cli/main/install.sh | sh -s --
