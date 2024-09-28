@@ -14,17 +14,21 @@
    bash burpsuite_community_installer.sh 
 2. Run the Installer
    Run the installer script to set up Burp Suite.
-   > bash burpsuite_community_installer.sh
+   ```bash
+   bash burpsuite_community_installer.sh
 3. Move Burp Suite to Applications
    Move Burp Suite to the Applications folder.
-   > mv /path/to/downloaded/BurpSuite /Applications/
+   ```bash
+   bash mv /path/to/downloaded/BurpSuite /Applications/
 4. Delete Installer
    Remove the installer file.
-   > rm burpsuite_community_installer.sh
+   ```bash
+   bash rm burpsuite_community_installer.sh
 # Configuration
 ## Setting Up Burp Suite
 1. Launch Burp Suite Run the Burp Suite app from the Applications folder.
-   > open /Applications/BurpSuite.app
+   ```bash
+   bash open /Applications/BurpSuite.app
 2. Configure Browser Proxy
    * Set the browser (e.g., Chrome or Firefox) to use Burp as a proxy
      * Proxy IP:`127.0.0.1`
@@ -37,10 +41,12 @@
 ## Using Burp Suite with Docker on Mac
 1. Set Proxy for Docker
    Configure Docker containers to use Burp Suite as a proxy.
-   > docker run -e http_proxy=http://127.0.0.1:8080 -e https_proxy=http://127.0.0.1:8080 <image_name>
+   ```bash
+   bash docker run -e http_proxy=http://127.0.0.1:8080 -e https_proxy=http://127.0.0.1:8080 <image_name>
 2. Add Target to Burp Suite
    Go to the "Target" tab, add the application's URL for testing.
-   > http://your-application-url.com
+   ```bash
+   bash http://your-application-url.com
 3. Intercept Traffic
    Burp Suite intercepts traffic from the browser or Docker container. Use the "Proxy" tab to view and manipulate HTTP requests.
 # Usage
@@ -49,10 +55,12 @@
    * Use the "Repeater" tab to modify and resend requests.
 2. Saving Projects
    * Save project data to the following path:
-   > /Users/<YourUsername>/BurpSuiteProjects/
+   ```bash
+   bash /Users/<YourUsername>/BurpSuiteProjects/
 3. Logging
    Export logs for further analysis from the "Logger" tab.
-   > Export -> Select file format (XML/HTML)
+   ```bash
+   bash Export -> Select file format (XML/HTML)
 # Troubleshooting
 1. Traffic Not Captured
    * Verify browser proxy settings `127.0.0.1:8080`.
@@ -60,11 +68,14 @@
    * Check if the Burp CA certificate is installed.
 2. Unable to Launch Burp Suite
    * Verify Java is installed.
-   > java -version
+   ```bash
+   bash java -version
    If not installed, use Homebrew to install Java:
-   > brew install openjdk
+   ```bash
+   bash brew install openjdk
    Run Burp Suite:
-   > open -a "Burp Suite"
+   ```bash
+   bash open -a "Burp Suite"
 3. High CPU Usage
    * Reduce threads in Burp Suite settings:
      * Go to Settings > Project Options > Connections > Reduce threads.
