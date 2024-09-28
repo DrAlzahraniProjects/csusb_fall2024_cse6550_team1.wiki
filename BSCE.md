@@ -11,7 +11,7 @@
 3. Follow the on-screen prompts:
 * Click Next to agree to the license terms.
 * Select the installation folder (default is recommended).
-* Click Install to begin the installation.
+* Click Install to begin the installation.[Installation](#Installation)
 4. Once installed, click Finish and launch Burp Suite.
 ### For macOS Users:
 1. Locate the .dmg file in your downloads folder.
