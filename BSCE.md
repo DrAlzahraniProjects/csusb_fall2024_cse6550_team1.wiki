@@ -1,6 +1,6 @@
 # Burp Suite Community Edition
 # Contents
-1. Installation[Installation](#Installation)
+1. [Installation](#Installation)
 2. Configuration
 3. Implementation
 5. Usage
