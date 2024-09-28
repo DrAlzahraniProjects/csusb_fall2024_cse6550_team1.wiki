@@ -25,7 +25,7 @@ jupyter --version
 ```
 You should see the Jupyter version along with additional tool versions.
 
-3. Launch Jupyter Notebook:
+3. Launch Jupyter Notebook
 
 ```
 jupyter notebook
