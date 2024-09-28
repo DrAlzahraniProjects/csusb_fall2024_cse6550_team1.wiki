@@ -23,7 +23,7 @@
 4. Delete Installer
    Remove the installer file.
    ```bash
-   bash rm burpsuite_community_installer.sh
+   rm burpsuite_community_installer.sh
 # Configuration
 ## Setting Up Burp Suite
 1. Launch Burp Suite Run the Burp Suite app from the Applications folder.
