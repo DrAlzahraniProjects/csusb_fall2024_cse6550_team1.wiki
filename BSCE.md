@@ -1,14 +1,12 @@
-Welcome to the csusb_fall2024_cse6550_team1 wiki!
-# How to Install Burp Suite Community Edition on Your Laptop
-## Step 1: Download Burp Suite Community Edition
-1. Go to the official Burp Suite website: https://portswigger.net/burp/communitydownload
-2. Select the appropriate version based on your operating system (Windows, macOS, or Linux).
-* Windows: .exe installer
-* macOS: .dmg installer
-* Linux: .sh installer
-3. Click Download to start the download process.
-## Step 2: Install Burp Suite on Your Laptop
-### For Windows Users:
+# Burp Suite Community Edition Documentation
+## Contents
+* Installation
+* Configuration
+* Implementation
+* Usage
+* Troubleshooting
+## Installation
+### Installing Burp Suite on Mac
 1. Locate the downloaded .exe file.
 2. Double-click the file to launch the installation wizard.
 3. Follow the on-screen prompts:
