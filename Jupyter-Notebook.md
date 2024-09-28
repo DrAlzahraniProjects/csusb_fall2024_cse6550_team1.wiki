@@ -33,7 +33,7 @@ jupyter notebook
 This will open a browser window where you can create and manage notebooks.
 
 ## Alternative Installation Methods:
-* **Using Anaconda**: Install Jupyter as part of the Anaconda distribution:
+* **Using Anaconda**: Install Jupyter as part of the Anaconda distribution
 
 ```
 conda install -c conda-forge notebook
