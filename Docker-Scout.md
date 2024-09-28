@@ -43,7 +43,7 @@ Docker Scout is a powerful tool for enhancing container security and managing th
      ```
 
 # Configuration
-## - **Environment Variables**:
+## **Environment Variables**:
   - `DOCKER_SCOUT_CACHE_FORMAT`: Format of the local image cache; can be `oci` or `tar`.
   - `DOCKER_SCOUT_CACHE_DIR`: Directory where the local SBOM cache is stored.
   - `DOCKER_SCOUT_NO_CACHE`: Disable the local SBOM cache.
@@ -58,18 +58,18 @@ Docker Scout is a powerful tool for enhancing container security and managing th
   - `DOCKER_SCOUT_EXPERIMENTAL_POLICY_OUTPUT`: Disable experimental policy output².
 
 # Implementation
-## - **Integrations**:
+## **Integrations**:
   - Docker Scout can be integrated with Docker Desktop, Docker Hub, the Docker CLI, and the Docker Scout Dashboard¹.
   - It also facilitates integrations with third-party systems, such as container registries and CI platforms¹.
 
 # Usage
-## - **CLI Commands**:
+## **CLI Commands**:
   - Use the CLI documentation available in the repository to learn about Docker Scout commands².
 ## ## - **Dashboard**:
   - The web interface for Docker Scout provides a comprehensive view of your image analysis¹.
 
 # Troubleshooting
-## - **Common Issues**:
+## **Common Issues**:
   - Ensure the correct environment variables are set.
   - Verify the installation paths and permissions.
   - Check for updates and compatibility with your Docker version.
