@@ -70,10 +70,10 @@
    * Verify Java is installed.
    ```bash
    java -version
-   If not installed, use Homebrew to install Java:
+   * If not installed, use Homebrew to install Java:
    ```bash
    brew install openjdk
-   Run Burp Suite:
+   * Run Burp Suite:
    ```bash
    open -a "Burp Suite"
 3. High CPU Usage
