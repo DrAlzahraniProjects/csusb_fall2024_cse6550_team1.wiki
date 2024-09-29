@@ -132,6 +132,8 @@ The chatbot will connect with the university's databases to fetch information an
 
 # Appendix
 
+## Data Dictionary
+
 ## Group Log
 **Meeting Hours:**
 - Every Monday and Friday from 12:00pm(PST) to 1:00pm(PST)
