@@ -104,7 +104,7 @@ The chatbot will connect with the university's databases to fetch information an
 ![Use Case Diagram for Support Chatbot](https://github.com/user-attachments/assets/fbca09c9-e8c4-4d48-9a11-60a91787ac55)
 
 #### 3.3.2 Data Flow Diagram
-![Chatbot data flow driagram](https://github.com/user-attachments/assets/340386dd-ef07-4695-95fc-4d4fa35c94b1)
+![Chatbot data flow driagram](Link_to_the_diagram)
 
 ---
 
