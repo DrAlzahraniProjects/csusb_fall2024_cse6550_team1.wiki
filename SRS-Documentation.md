@@ -35,7 +35,6 @@ Prepared by
 - [5 Validation and Verification](#5-Validation-and-Verification)
 - [Appendix - Group Log](#appendix---group-log)
 
-
 ---
 
 # 1 Introduction
@@ -97,11 +96,15 @@ The chatbot will connect with the university's databases to fetch information an
 | FR-3| Chatbot shall allow users to rate answers (right/wrong) in the form of like and dislike. | Medium   |
 | FR-4| Chatbot shall generate a 10-statistic report. | High     |
 
+---
+
 ### 3.3 System Models
 
 #### 3.3.1 Use case
 
 ![Use Case Diagram for Support Chatbot](https://github.com/user-attachments/assets/fbca09c9-e8c4-4d48-9a11-60a91787ac55)
+
+---
 
 #### 3.3.2 Data Flow Diagram
 ![Chatbot data flow driagram](https://github.com/user-attachments/assets/10a30ff8-fe37-443b-a7fa-ceda3538e216)
