@@ -95,7 +95,7 @@ The chatbot will connect with the university's databases to fetch information an
 | FR-1| Chatbot shall respond to queries in less than 3 seconds. | High     |
 | FR-2| Chatbot shall provide citations for answers.  | Medium   |
 | FR-3| Chatbot shall track user engagement metrics.  | Low      |
-| FR-4| Chatbot shall allow users to rate answers (right/wrong). | Medium   |
+| FR-4| Chatbot shall allow users to rate answers (right/wrong) in the form of like and dislike. | Medium   |
 | FR-5| Chatbot shall generate a 10-statistic report. | High     |
 
 ### 3.3 System Models
