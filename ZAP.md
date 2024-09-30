@@ -103,6 +103,19 @@ zap --version
 
 
 # Configuration
+This guide covers essential configuration steps for Zap, including setting up the API key, port, logging, webhooks, and resetting configurations.
+
+**API Key Setup**
+To enable API access, generate an API key from the Zap UI or retrieve it from the Zap API Documentation.
+
+ * Configuration in `zap.config`:
+
+   * **Windows**: `C:\Program Files\Zap\config\zap.config`
+   * **Linux/Mac:**` /etc/zap/zap.config`
+   * Add the API key:
+
+            api.key=YOUR_API_KEY
+
 
 # Implementation
 # Usage
@@ -210,4 +223,4 @@ zap --version
 
 **API Call Errors**
 * Ensure the API endpoint and API key are correct.
-For more help, visit the [Zap Troubleshooting Guide](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP/_edit#troubleshooting) 
+For more help, visit the https://www.zaproxy.org/docs/api/#troubleshooting
