@@ -1,11 +1,3 @@
-If you want to structure all the content in a single Wiki page, you can create a well-organized document with collapsible sections for each of the five categories: **Installation**, **Configuration**, **Implementation**, **Usage**, and **Troubleshooting**.
-
-Here's a sample template for a single GitHub Wiki page covering these topics:
-
----
-
-# Docker Wiki Guide
-
 Welcome to the Docker Wiki Guide. This page covers various topics related to Docker, including installation, configuration, implementation, usage, and troubleshooting. Use the navigation below to jump to the relevant section.
 
 ## Table of Contents
