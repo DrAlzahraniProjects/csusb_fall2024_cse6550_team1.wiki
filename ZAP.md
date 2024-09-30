@@ -106,12 +106,109 @@ zap --version
 # Implementation
 # Usage
 # Troubleshooting
-* For Mac users: **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
-   * Apple Menu>System Settings > Privacy & Security.
-   * Click open and click Open Anyway.
-   * Enter login password and click OK.
-* For Windows users: **Access Denied**, ZAP might not have the necessary rights to read/write files.
-   * Run as Administrator: Start > Right-Click on ZAP > Run as Administrator.
-   * Navigate to the folder where ZAP is installed. Right-click on the folder > Properties > Security > Full Control.
-* Support
-   * If you face any other issues visit [ZAP FAQs](https://www.zaproxy.org/faq/somethings-not-working-what-should-i-do/).
+
+## 1.Common Installation Issues
+  **Permission Errors**
+   * If you encounter permission errors, run the installer with elevated privileges:
+
+
+               sudo ./zap-installer.sh
+
+  **Zap Command Not Found**
+   * If Zap isn’t recognized, add it to your PATH:
+     * Linux/Mac:
+
+               export PATH=$PATH:/path/to/zap
+               source ~/.bashrc  # or ~/.zshrc
+
+     * Windows: Add the Zap directory to your Environment Variables.
+ **Python Version**
+   * If you receive an error about Python, update to Python 3.7+ from [python.org](https://www.python.org/downloads/) and verify:
+
+                python --version
+
+
+## **2. Connection Issues**
+ **API Key Problems**
+   * Ensure the API key in `zap.config` is correct:
+
+                 api.key=YOUR_API_KEY
+
+**Port Conflicts**
+* If another service is using Zap’s default port (8080), check for conflicts:
+
+                 sudo lsof -i :8080   # Linux/Mac
+                 netstat -ano | find "8080"   # Windows
+
+* Change the port in `zap.config`:
+
+                 server.port=NEW_PORT
+
+**Firewall Blocking**
+* Ensure your firewall allows traffic on Zap’s port. For Linux:
+
+                  sudo ufw allow 8080
+
+## 3. Automation and Webhooks
+**Automation Not Working**
+ * Check that automations are correctly set up:
+
+
+                  zap.add_automation(
+                    trigger="message_received",
+                    action="reply",
+                    message="Hello!"
+                  )
+
+**Webhook Integration**
+* Ensure webhook URL and event are correctly specified:
+
+                  zap webhook --url "https://yourservice.com/hook" --event "message_sent"
+
+**## 4. Performance Issues**
+**Zap Running Slow or Crashing**
+ * Ensure your system has at least 4GB of RAM. Close unnecessary programs.
+**High CPU Usage**
+ * Monitor CPU usage:
+    * Linux/Mac: Use `top` or `htop`.
+    * Windows: Use Task Manager `(Ctrl + Shift + Esc)`.
+
+**## 5. Logs for Error Diagnosis**
+**Access Logs**
+ * Find logs here:
+    * **Windows:** `C:\Program Files\Zap\logs\zap.log`
+    * **Linux/Mac:** `/var/log/zap.log`
+
+**View Logs in Real-Time**
+ * Monitor logs:
+
+             tail -f /var/log/zap.log    # Linux/Mac
+
+## 6. Reset Configurations
+**Restore Default Settings**
+ * Reset Zap settings to default:
+
+              cp /etc/zap/zap.config.default /etc/zap/zap.config   # Linux/Mac
+
+**Clear Cache**
+ * Clear Zap cache:
+    * Linux/Mac:
+
+              rm -rf /var/cache/zap/*
+
+    * Windows: Delete from C:\Program Files\Zap\cache.
+
+**## 7. Other Common Issues**
+**Zap Not Responding**
+ * Restart Zap:
+
+               zap restart
+
+ * Or force stop and restart:
+    * Linux/Mac:
+
+               sudo killall zap
+               zap start
+**API Call Errors**
+* Ensure the API endpoint and API key are correct.
+For more help, visit the Zap Troubleshooting Guide or ask the community at Zap Forum.
