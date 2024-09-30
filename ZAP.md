@@ -12,7 +12,7 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 
 # Installation
 
-## **1. Download the Zap Software**
+## **Download the Zap Software**
    * Go to the [Zap Official Website](https://www.zaproxy.org/download/)  to find the latest version.
    * Select the right version for your operating system:
    * For Windows, download the  `.exe` file.
@@ -22,7 +22,7 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 ***
 
 
-##  **2. Install Zap**
+##  **Install Zap**
 
 * Windows:
    * Double-click the `.exe` file you downloaded.
@@ -50,7 +50,7 @@ zap --version
 
 ***
 
-## **3. Verify the Installation**
+## **Verify the Installation**
 
 * After installing, you should verify that Zap is installed correctly:
   * Open Command Prompt (Windows) or Terminal (Mac/Linux).
@@ -62,7 +62,7 @@ zap --version
 
 ***
 
-## **4. Ensure Your System Meets Requirements**
+## **Ensure Your System Meets Requirements**
 
 * **Memory:** Zap works best if your system has at least 4GB of RAM. While it can run on less, performance may be affected.
 * **Python:** If you plan to write scripts with Zap or use it for automation, make sure Python 3.7 or higher is installed. You can check if Python is installed by running:
@@ -73,7 +73,7 @@ zap --version
 
 ***
 
-## **5. **Post-Installation:** Configure Zap**
+## **Post-Installation: Configure Zap**
 
  * After installation, you’ll need to configure Zap to suit your needs. This includes:
     * Setting the correct port number **(default is 8080, but you can change it if needed)**.
@@ -84,7 +84,7 @@ zap --version
 ***
 
 
-## **6. **Optional: Adding Zap to PATH (Linux/Mac)****
+## **Optional: Adding Zap to PATH (Linux/Mac)**
 
  * If Zap is not recognized as a command after installation, you may need to manually add it to your system's PATH:
     * Edit your `.bashrc` or `.zshrc` file and add the path to Zap:
@@ -96,25 +96,26 @@ zap --version
 ***
 
 
-## **7. **Next Step: Start Using Zap****
+## **Next Step: Start Using Zap**
 
  * Now that Zap is installed and verified, you can start using it to create automations, handle webhooks, or whatever tasks you need. If you run into issues during installation, check the [Troubleshooting Section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting) for solutions.
 
 
 
 # Configuration
+
 # Implementation
 # Usage
 # Troubleshooting
 
-## 1.Common Installation Issues
-  ### **Permission Errors**
+## Common Installation Issues
+   **Permission Errors**
    * If you encounter permission errors, run the installer with elevated privileges:
 
 
                sudo ./zap-installer.sh
 
-  ### **Zap Command Not Found**
+   **Zap Command Not Found**
    * If Zap isn’t recognized, add it to your PATH:
      * Linux/Mac:
 
@@ -122,19 +123,19 @@ zap --version
                source ~/.bashrc  # or ~/.zshrc
 
      * Windows: Add the Zap directory to your Environment Variables.
- ### **Python Version**
+  **Python Version**
    * If you receive an error about Python, update to Python 3.7+ from [python.org](https://www.python.org/downloads/) and verify:
 
                 python --version
 
 
-## **2. Connection Issues**
- ### **API Key Problems**
+## **Connection Issues**
+  **API Key Problems**
    * Ensure the API key in `zap.config` is correct:
 
                  api.key=YOUR_API_KEY
 
-### **Port Conflicts**
+ **Port Conflicts**
 * If another service is using Zap’s default port (8080), check for conflicts:
 
                  sudo lsof -i :8080   # Linux/Mac
@@ -144,13 +145,13 @@ zap --version
 
                  server.port=NEW_PORT
 
-### **Firewall Blocking**
+ **Firewall Blocking**
 * Ensure your firewall allows traffic on Zap’s port. For Linux:
 
                   sudo ufw allow 8080
 
-## 3. Automation and Webhooks
-### **Automation Not Working**
+## Automation and Webhooks
+ **Automation Not Working**
  * Check that automations are correctly set up:
 
 
@@ -160,43 +161,43 @@ zap --version
                     message="Hello!"
                   )
 
-### **Webhook Integration**
+ **Webhook Integration**
 * Ensure webhook URL and event are correctly specified:
 
                   zap webhook --url "https://yourservice.com/hook" --event "message_sent"
 
-## 4. Performance Issues
-### **Zap Running Slow or Crashing**
+## Performance Issues
+ **Zap Running Slow or Crashing**
  * Ensure your system has at least 4GB of RAM. Close unnecessary programs.
-### **High CPU Usage**
+ **High CPU Usage**
  * Monitor CPU usage:
     * Linux/Mac: Use `top` or `htop`.
     * Windows: Use Task Manager `(Ctrl + Shift + Esc)`.
 
-## 5. Logs for Error Diagnosis
-### **Access Logs**
+## Logs for Error Diagnosis
+ **Access Logs**
  * Find logs here:
     * **Windows:** `C:\Program Files\Zap\logs\zap.log`
     * **Linux/Mac:** `/var/log/zap.log`
 
-### **View Logs in Real-Time**
+ **View Logs in Real-Time**
  * Monitor logs:
 
              tail -f /var/log/zap.log    # Linux/Mac
 
-## 6. Reset Configurations
-### **Restore Default Settings**
+## Reset Configurations
+ **Restore Default Settings**
  * Reset Zap settings to default:
 
               cp /etc/zap/zap.config.default /etc/zap/zap.config   # Linux/Mac
 
-### **Clear Cache**
+## **Clear Cache**
  * Clear Zap cache:
     * Linux/Mac:`rm -rf /var/cache/zap/`
     * Windows: `Delete from C:\Program Files\Zap\cache`.
 
-## 7. Other Common Issues
-### **Zap Not Responding**
+## Other Common Issues
+ **Zap Not Responding**
  * Restart Zap:
 
                zap restart
