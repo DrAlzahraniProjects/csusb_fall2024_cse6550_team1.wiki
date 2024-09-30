@@ -108,13 +108,13 @@ zap --version
 # Troubleshooting
 
 ## 1.Common Installation Issues
-  **Permission Errors**
+  ### **Permission Errors**
    * If you encounter permission errors, run the installer with elevated privileges:
 
 
                sudo ./zap-installer.sh
 
-  **Zap Command Not Found**
+  ### **Zap Command Not Found**
    * If Zap isn’t recognized, add it to your PATH:
      * Linux/Mac:
 
@@ -122,19 +122,19 @@ zap --version
                source ~/.bashrc  # or ~/.zshrc
 
      * Windows: Add the Zap directory to your Environment Variables.
- **Python Version**
+ ### **Python Version**
    * If you receive an error about Python, update to Python 3.7+ from [python.org](https://www.python.org/downloads/) and verify:
 
                 python --version
 
 
 ## **2. Connection Issues**
- **API Key Problems**
+ ### **API Key Problems**
    * Ensure the API key in `zap.config` is correct:
 
                  api.key=YOUR_API_KEY
 
-**Port Conflicts**
+### **Port Conflicts**
 * If another service is using Zap’s default port (8080), check for conflicts:
 
                  sudo lsof -i :8080   # Linux/Mac
@@ -144,13 +144,13 @@ zap --version
 
                  server.port=NEW_PORT
 
-**Firewall Blocking**
+### **Firewall Blocking**
 * Ensure your firewall allows traffic on Zap’s port. For Linux:
 
                   sudo ufw allow 8080
 
 ## 3. Automation and Webhooks
-**Automation Not Working**
+### **Automation Not Working**
  * Check that automations are correctly set up:
 
 
@@ -160,7 +160,7 @@ zap --version
                     message="Hello!"
                   )
 
-**Webhook Integration**
+### **Webhook Integration**
 * Ensure webhook URL and event are correctly specified:
 
                   zap webhook --url "https://yourservice.com/hook" --event "message_sent"
