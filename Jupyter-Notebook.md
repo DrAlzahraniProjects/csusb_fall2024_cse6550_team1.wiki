@@ -121,7 +121,7 @@ jupyter nbconvert --to pdf my_notebook.ipynb
 ```
 jupyter notebook --no-browser
 ```
-Open the provided link in your browser manually.
+   Open the provided link in your browser manually.
 
 2. **Kernel Errors**: Restart the kernel by clicking **Kernel → Restart**.
 
