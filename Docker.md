@@ -208,5 +208,3 @@ Welcome to the Docker Wiki Guide. This page covers various topics related to Doc
 </details>
 
 ---
-
-With this format, each section can be expanded or collapsed, keeping the page clean and easy to navigate. You can also add more details to each section as needed, keeping the most important points visible while hiding the rest in the collapsible details.
