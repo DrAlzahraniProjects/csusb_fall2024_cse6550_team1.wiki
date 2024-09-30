@@ -2,7 +2,7 @@
 
 ***
 
-A free and open-source web application security scanner is called ZAP **(Zed Attack Proxy)**. By simulating different attacks, it aids in the detection of vulnerabilities in online applications.
+Welcome to ZAP API Documentation! The [Zed Attack Proxy](https://www.zaproxy.org/) (ZAP) is one of the world's most popular free security tools which lets you automatically find security vulnerabilities in your applications. ZAP also has an extremely powerful API that allows you to do nearly everything that possible via the desktop interface. This allows the developers to automate pentesting and security regression testing of the application in the CI/CD pipeline.
 
 ***
 
