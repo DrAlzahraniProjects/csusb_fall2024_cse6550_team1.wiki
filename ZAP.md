@@ -1,10 +1,8 @@
+Welcome to ZAP API Documentation! 
+
 # What is ZAP?
 
-***
-
-Welcome to ZAP API Documentation! The [Zed Attack Proxy](https://www.zaproxy.org/) (ZAP) is one of the world's most popular free security tools which lets you automatically find security vulnerabilities in your applications. ZAP also has an extremely powerful API that allows you to do nearly everything that possible via the desktop interface. This allows the developers to automate pentesting and security regression testing of the application in the CI/CD pipeline.
-
-***
+Zed Attack Proxy(ZAP) is world's most widely used free and open-source security scanner used to identify vulnerabilities in web applications.It simulates various attacks and helps security professionals in automation of security testing in development and deployment phases.
 
 1. [Installation](https://github.com/adinasurya/Practice/wiki/ZAP#installation)
 2. [Configuration](https://github.com/adinasurya/Practice/wiki/ZAP#confuguration)
@@ -34,6 +32,11 @@ How to Install Zap: Important Steps
 * Mac:
    * Open the `.dmg` file.
    * Drag the Zap icon into your Applications folder.
+   * At this point you might face some errors.Visit [Troubleshooting](https://github.com/adinasurya/Practice/wiki/ZAP#troubleshooting) to resolve them.
+* ZAP is installed successfully in your system.You can verify by running the below command:
+``` 
+zap --version
+```
    * Zap is now installed and ready to use.
 * Linux:
  * Open the terminal and use the package manager for your distribution. Run the appropriate command
@@ -107,12 +110,12 @@ How to Install Zap: Important Steps
 # Implementation
 # Usage
 # Troubleshooting
-* For Mac users: **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy
+* For Mac users: **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
    * Apple Menu>System Settings > Privacy & Security.
    * Click open and click Open Anyway.
    * Enter login password and click OK.
-* For Windows users: **Access Denied**, ZAP might not have the necessary rights to read/write files
+* For Windows users: **Access Denied**, ZAP might not have the necessary rights to read/write files.
    * Run as Administrator: Start > Right-Click on ZAP > Run as Administrator.
    * Navigate to the folder where ZAP is installed. Right-click on the folder > Properties > Security > Full Control.
 * Support
-   * If you face any other issues visit [ZAP FAQs](https://www.zaproxy.org/faq/somethings-not-working-what-should-i-do/)
+   * If you face any other issues visit [ZAP FAQs](https://www.zaproxy.org/faq/somethings-not-working-what-should-i-do/).
