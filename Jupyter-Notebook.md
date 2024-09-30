@@ -52,7 +52,7 @@ docker run -p 8888:8888 jupyter/base-notebook
 ```
 jupyter notebook --generate-config
 ```
-* Set a password:
+* Set a password
 
 ```
 jupyter notebook password
