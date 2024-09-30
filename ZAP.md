@@ -26,7 +26,7 @@ How to Install Zap: Important Steps
 ***
 
 
-## **2. Install Zap**
+# **2. Install Zap**
 
 * Windows:
    * Double-click the `.exe` file you downloaded.
@@ -49,7 +49,7 @@ How to Install Zap: Important Steps
 
 ***
 
-### **3. Verify the Installation**
+# **3. Verify the Installation**
 
 * After installing, you should verify that Zap is installed correctly:
   * Open Command Prompt (Windows) or Terminal (Mac/Linux).
@@ -61,7 +61,7 @@ How to Install Zap: Important Steps
 
 ***
 
-**4. Ensure Your System Meets Requirements**
+# **4. Ensure Your System Meets Requirements**
 
 * **Memory:** Zap works best if your system has at least 4GB of RAM. While it can run on less, performance may be affected.
 * **Python:** If you plan to write scripts with Zap or use it for automation, make sure Python 3.7 or higher is installed. You can check if Python is installed by running:
@@ -72,7 +72,7 @@ How to Install Zap: Important Steps
 
 ***
 
-**5. **Post-Installation:** Configure Zap**
+# **5. **Post-Installation:** Configure Zap**
 
  * After installation, you’ll need to configure Zap to suit your needs. This includes:
     * Setting the correct port number **(default is 8080, but you can change it if needed)**.
@@ -83,7 +83,7 @@ How to Install Zap: Important Steps
 ***
 
 
-**6. **Optional: Adding Zap to PATH (Linux/Mac)****
+# **6. **Optional: Adding Zap to PATH (Linux/Mac)****
 
  * If Zap is not recognized as a command after installation, you may need to manually add it to your system's PATH:
     * Edit your `.bashrc` or `.zshrc` file and add the path to Zap:
@@ -95,7 +95,7 @@ How to Install Zap: Important Steps
 ***
 
 
-**7. **Next Step: Start Using Zap****
+# **7. **Next Step: Start Using Zap****
 
  * Now that Zap is installed and verified, you can start using it to create automations, handle webhooks, or whatever tasks you need. If you run into issues during installation, check the [Troubleshooting Section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP/_edit#troubleshooting-zap) for solutions.
 
