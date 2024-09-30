@@ -165,7 +165,7 @@ zap --version
 
                   zap webhook --url "https://yourservice.com/hook" --event "message_sent"
 
-**## 4. Performance Issues**
+## 4. Performance Issues
 **Zap Running Slow or Crashing**
  * Ensure your system has at least 4GB of RAM. Close unnecessary programs.
 **High CPU Usage**
@@ -173,7 +173,7 @@ zap --version
     * Linux/Mac: Use `top` or `htop`.
     * Windows: Use Task Manager `(Ctrl + Shift + Esc)`.
 
-**## 5. Logs for Error Diagnosis**
+## 5. Logs for Error Diagnosis
 **Access Logs**
  * Find logs here:
     * **Windows:** `C:\Program Files\Zap\logs\zap.log`
@@ -192,13 +192,10 @@ zap --version
 
 **Clear Cache**
  * Clear Zap cache:
-    * Linux/Mac:
+    * Linux/Mac:`rm -rf /var/cache/zap/`
+    * Windows: `Delete from C:\Program Files\Zap\cache`.
 
-              rm -rf /var/cache/zap/*
-
-    * Windows: Delete from C:\Program Files\Zap\cache.
-
-**## 7. Other Common Issues**
+## 7. Other Common Issues
 **Zap Not Responding**
  * Restart Zap:
 
@@ -209,6 +206,7 @@ zap --version
 
                sudo killall zap
                zap start
+
 **API Call Errors**
 * Ensure the API endpoint and API key are correct.
-For more help, visit the Zap Troubleshooting Guide or ask the community at Zap Forum.
+For more help, visit the [Zap Troubleshooting Guide](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP/_edit#troubleshooting) 
