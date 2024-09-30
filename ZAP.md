@@ -6,13 +6,11 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#installation)
 2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#configuration)
-3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/ZAP#implementation)
+3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#implementation)
 4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#usage)
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting)
 
 # Installation
-
-How to Install Zap: Important Steps
 
 # **1. Download the Zap Software**
    * Go to the [Zap Official Website](https://www.zaproxy.org/download/)  to find the latest version.
@@ -101,8 +99,6 @@ zap --version
 # **7. **Next Step: Start Using Zap****
 
  * Now that Zap is installed and verified, you can start using it to create automations, handle webhooks, or whatever tasks you need. If you run into issues during installation, check the [Troubleshooting Section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting) for solutions.
-
-
 
 
 
