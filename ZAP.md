@@ -223,4 +223,4 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
 
 **API Call Errors**
 * Ensure the API endpoint and API key are correct.
-For more help, visit the https://www.zaproxy.org/docs/api/#troubleshooting
+* For more help, visit the https://www.zaproxy.org/docs/api/#troubleshooting
