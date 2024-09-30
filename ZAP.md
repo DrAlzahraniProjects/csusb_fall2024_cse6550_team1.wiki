@@ -107,3 +107,9 @@ How to Install Zap: Important Steps
 # Implementation
 # Usage
 # Troubleshooting
+* For Mac users: **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy
+   * Apple Menu>System Settings > Privacy & Security.
+   * Click open and click Open Anyway.
+   * Enter login password and click OK
+* Support
+   * If you face any other issues visit [ZAP FAQs](https://www.zaproxy.org/faq/somethings-not-working-what-should-i-do/)
