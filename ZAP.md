@@ -16,7 +16,7 @@ A free and open-source web application security scanner is called ZAP **(Zed Att
 
 How to Install Zap: Important Steps
 
-**1. Download the Zap Software**
+# **1. Download the Zap Software**
    * Go to the [Zap Official Website](https://www.zaproxy.org/download/)  to find the latest version.
    * Select the right version for your operating system:
    * For Windows, download the  `.exe` file.
@@ -26,7 +26,7 @@ How to Install Zap: Important Steps
 ***
 
 
-**2. Install Zap**
+## **2. Install Zap**
 
 * Windows:
    * Double-click the `.exe` file you downloaded.
@@ -49,7 +49,7 @@ How to Install Zap: Important Steps
 
 ***
 
-**3. Verify the Installation**
+### **3. Verify the Installation**
 
 * After installing, you should verify that Zap is installed correctly:
   * Open Command Prompt (Windows) or Terminal (Mac/Linux).
