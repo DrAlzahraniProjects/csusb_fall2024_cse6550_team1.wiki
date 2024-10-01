@@ -7,7 +7,7 @@ Prepared by
 
 | Name           | Student # | E-mail                  |
 |----------------|-----------|-------------------------|
-|   Adina, Surya Siva Veera Bhadra Rao  | 008784796 | 008784796@coyote.csusb.edu|
+|   Adina, Surya Siva Veera Bhadra Rao  | 008785446 | 008785446@coyote.csusb.edu|
 |  Aenala, Sai Vigneshwar Reddy  | 008784796 | 008784796@coyote.csusb.edu|
 |   Ajjada, Jagadeesh | 008456715 | 008456715@coyote.csusb.edu|
 |   Ashbaugh, Logan | 007247156 | 007247156@coyote.csusb.edu |
