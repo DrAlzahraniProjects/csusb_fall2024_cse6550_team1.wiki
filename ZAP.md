@@ -41,34 +41,44 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 
 
 ### On Linux
- Zap Installation on Linux
-1. Update System Packages
+# Zap Installation on Linux
+ ## **Update System Packages**
 Update your system to ensure all packages are up to date:
 
+             sudo apt update && sudo apt upgrade -y
 
-sudo apt update && sudo apt upgrade -y
-2. Install Java
+
+## **Install Java**
 Zap requires Java. Install it if not already installed:
 
+              sudo apt install default-jre -y && java -version
 
-sudo apt install default-jre -y && java -version
-3. Download Zap
+
+## Download Zap
 Download the latest version of Zap:
 
-
-wget https://github.com/zaproxy/zaproxy/releases/download/v<version>/ZAP_<version>_Linux.tar.gz
-Replace <version> with the actual latest version number (e.g., 2.13.0).
-
-4. Extract and Move
-Extract the downloaded file and move it to /opt for easy access:
+               wget https://github.com/zaproxy/zaproxy/releases/download/v<version>/ZAP_<version>_Linux.tar.gz
 
 
-tar -xvzf ZAP_<version>_Linux.tar.gz && sudo mv ZAP_<version> /opt/ZAP
-5. Run Zap
+Replace `<version>` with the actual latest version number (e.g., `2.13.0`).
+
+## **Extract and Move**
+Extract the downloaded file and move it to `/opt` for easy access:
+
+
+                tar -xvzf ZAP_<version>_Linux.tar.gz && sudo mv ZAP_<version> /opt/ZAP
+
+
+## **Run Zap**
 To start Zap, navigate to the installation directory and run the script:
 
 
-cd /opt/ZAP && ./zap.sh
+                 cd /opt/ZAP && ./zap.sh
+
+For additional details, refer to the Zap Download Page.
+
+
+
 
 ***
 
