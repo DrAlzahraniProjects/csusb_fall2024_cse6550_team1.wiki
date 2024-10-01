@@ -122,6 +122,13 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
 # Troubleshooting
 
 ## Common Installation Issues
+   * For Mac users: **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
+       * Apple Menu>System Settings > Privacy & Security.
+       * Click open and click Open Anyway.
+       * Enter login password and click OK.
+   * For Windows users: **Access Denied**, ZAP might not have the necessary rights to read/write files.
+       * Run as Administrator: Start > Right-Click on ZAP > Run as Administrator.
+       * Navigate to the folder where ZAP is installed. Right-click on the folder > Properties > Security > Full Control.
    **Permission Errors**
    * If you encounter permission errors, run the installer with elevated privileges:
 
@@ -222,5 +229,8 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
                zap start
 
 **API Call Errors**
-* Ensure the API endpoint and API key are correct.
-* For more help, visit the https://www.zaproxy.org/docs/api/#troubleshooting
+   * Ensure the API endpoint and API key are correct.
+   * For more help, visit the [ZAP API Troubleshoot](https://www.zaproxy.org/docs/api/#troubleshooting)
+
+**Support**
+   * If you face any other issues visit [ZAP FAQs](https://www.zaproxy.org/faq/somethings-not-working-what-should-i-do/).
