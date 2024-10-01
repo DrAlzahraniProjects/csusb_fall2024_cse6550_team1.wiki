@@ -11,9 +11,6 @@ GitHub Codespaces is a cloud-based development environment that allows developer
 1. Click on the Code button, then select Codespaces.
 1. Create a New Codespace on the branch you want to work on.
 1. Customize your environment using the devcontainer.json file for specific language or tool configurations.
-### Important Details
-Enables faster onboarding with pre-configured environments.
-Works with extensions and supports any language.
 
 ## Pages
 
@@ -29,9 +26,6 @@ GitHub Pages is a static site hosting service designed to host project documenta
 * Host your project’s documentation or website directly from your repository.
 * Update content by committing changes to your GitHub repository.
 * Integrate with static site generators like Jekyll or Hugo for advanced theming.
-### Important Details
-* Supports custom domains and HTTPS.
-* Great for sharing project-related documentation and resources with users.
 
 ## Wiki
 
@@ -41,13 +35,11 @@ The Wiki feature is used for documenting project-related information like Softwa
 1. Go to the Wiki tab in your repository.
 1. Create a new Wiki page and structure your content using Markdown.
 1. Organize the documentation into sections such as SRS, architecture, and low-fidelity prototypes.
+1. https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki
 ### Usage
 * Create a detailed project roadmap, SRS, and design documents.
 * Link between pages for easy navigation.
 Update documentation regularly as the project evolves.
-### Important Details
-* Supports version control for documentation.
-* Use as a central hub for both internal and public documentation.
 
 ## Copilot Chat
 
@@ -61,9 +53,6 @@ Copilot Chat provides real-time coding assistance through an interactive chat wi
 * Ask questions directly in the Copilot Chat pane.
 * Get real-time coding suggestions, explanations, or debugging help.
 * Use commands like "explain this code" or "generate function" to speed up development.
-### Important Details
-* Ideal for learning new concepts and quickly debugging issues.
-* Enhances productivity by reducing the need for external search.
 
 ## Copilot X
 
@@ -77,9 +66,6 @@ Copilot X is an advanced code completion tool that provides contextual suggestio
 * Accept or modify suggestions provided by Copilot X.
 * Works seamlessly with various programming languages and frameworks.
 * Boosts coding efficiency and helps avoid syntax errors.
-### Important Details
-* Requires a Copilot subscription.
-* Can be used in conjunction with Copilot Chat for better assistance.
 
 ## Actions
 
@@ -93,9 +79,6 @@ GitHub Actions is a CI/CD tool that automates workflows directly in your reposit
 * Automate tasks like running tests, building code, or deploying applications.
 * Integrate with third-party actions from the GitHub Marketplace.
 * View workflow results in the Actions tab.
-### Important Details
-* Supports a wide range of event triggers (commits, pull requests, etc.).
-* Automates CI/CD pipelines, improving project efficiency.
 
 ## Projects
 
@@ -105,13 +88,11 @@ GitHub Projects provides Kanban-style boards to manage tasks, track progress, an
 1. Navigate to the Projects tab in your repository.
 1. Create a new project board.
 1. Add columns (e.g., To Do, In Progress, Done) and assign tasks to each column.
+1. https://github.com/orgs/DrAlzahraniProjects/projects/2
 ### Usage
 * Use boards to track the status of tasks and milestones.
 * Link issues or pull requests to project tasks.
 * Automate task movement across columns based on status changes.
-### Important Details
-* Helps visualize project progress.
-* Supports automated workflows that move tasks as changes are made.
 
 ## Discussions
 
@@ -121,12 +102,11 @@ GitHub Discussions is a forum-like feature that helps teams and communities enga
 1. Go to the Discussions tab in your repository.
 1. Enable Discussions if not already active.
 1. Create categories and organize discussions accordingly.
+1. https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/discussions
+
 ### Usage
 * Start a discussion based on the category, and engage with team members or community members.
 * Use it as a space for idea brainstorming, announcements, or Q&A.
-### Important Details
-* Facilitates open conversations and knowledge sharing.
-* Allows for polls to gather feedback from the team or community.
 
 ## Issue Tracking
 
@@ -136,13 +116,12 @@ GitHub Issues allow for task creation, assignment, and tracking of project progr
 1. Navigate to the Issues tab in your repository.
 1. Click New Issue to create a task.
 1. Use labels, milestones, and assignees to manage tasks.
+1. https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/issues
+
 ### Usage
 * Track project progress with individual or grouped issues.
 * Use templates to standardize issue creation.
 * Link issues to pull requests or project boards for traceability.
-### Important Details
-* Can be automated with GitHub Actions.
-* Essential for task assignment and project communication.
 
 ## Pull Requests
 
@@ -152,10 +131,9 @@ Pull Requests allow for peer review and collaboration on code changes before mer
 1. Go to the Pull Requests tab in your repository.
 1. Click New Pull Request and select the branch to merge from.
 1. Review code and request approval from peers.
+1. https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/pulls
+
 ### Usage
 * Use inline comments and suggestions for code review.
 * Link pull requests to related issues or project tasks.
 * Ensure quality by running checks or tests before merging.
-### Important Details
-* Can be automated with status checks and GitHub Actions workflows.
-* Encourages peer review and collaboration on code changes.
