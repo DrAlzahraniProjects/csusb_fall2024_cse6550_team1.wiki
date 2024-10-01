@@ -19,8 +19,8 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
   * Intel-  amd64
   * Apple Silicon - aarch64
 * If you're not sure about your system just follow the instructions in [Mac OS Support](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor.)
-* Click on download button to download the .dmg file
-* After the completion of download double click on the .dmg file.
+* Click on download button to download the `.dmg` file
+* After the completion of download double click on the `.dmg` file.
 * Drag the ZAP icon into the applications folder in the same window.
 * Open finder and go to the applications folder.
 * Double-click on the ZAP icon to launch it.
@@ -32,8 +32,8 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 * You'll see two variants for Mac OS and choose whichever suits your system.
   * Windows(64) Installer
   * Windows(32) Installer
-* Click the download button to download an executable file like ZAP_Version_windows.exe.
-* After the completion of download navigate to downloads folder double click on the .exe file.
+* Click the download button to download an executable file like ZAP_Version_windows`.exe.`
+* After the completion of download navigate to downloads folder double click on the `.exe` file.
 * You can see the ZAP preparing install4Wizard for setup process.
 * Now go to Start Menu > Search ZAP > Click Enter to launch it.
 * You will see the Welcome page of page.
@@ -109,17 +109,6 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
  * If Python isn't installed, visit [Python's official website](https://www.python.org/downloads/) and download the latest version for your system.
 
 ***
-
-## **Post-Installation: Configure Zap**
-
- * After installation, you’ll need to configure Zap to suit your needs. This includes:
-    * Setting the correct port number **(default is 8080, but you can change it if needed)**.
-    * Adding an API key for authentication if you plan to integrate with other services.
-    * Configuring logging options for debugging purposes.
- * You can find instructions for configuration in the [Configuration Section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP/_edit#configuration-of-zap).
-
-***
-
 
 ## **Optional: Adding Zap to PATH (Linux/Mac)**
 
