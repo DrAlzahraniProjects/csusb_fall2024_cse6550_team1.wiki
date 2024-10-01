@@ -55,7 +55,7 @@ Enhancing Interactivity: Implement more detailed animations, transitions, and in
 * **Clear Communication:** Ensures developers, designers, and team members have a shared understanding of the interface.
 * **Iterative Design:** Enables quick changes and iterations without needing detailed designs early on.
 ## Low-fidelity diagram:
-[Figma link ]((https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&node-type=canvas&t=PqVbbMPLZ7SQ3IgI-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1))
+[Figma Link ](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&node-type=canvas&t=PqVbbMPLZ7SQ3IgI-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
 
 ![Screenshot (16)](https://github.com/user-attachments/assets/8ac3483f-f466-4473-bc01-6be6779052cc)
 
