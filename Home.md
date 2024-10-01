@@ -1,11 +1,11 @@
 # Welcome to the Campus IT Support Chatbot
 
 ## Contents
-1. [What Is Campus IT Support Chatbot?](#1-)
-2. [What Is Campus IT Support Chatbot For?](#2-)
-3. [What Problem Does Campus IT Support Chatbot Solve?](#3-)
-4. [What Design Principles Underlie Campus IT Support Chatbot?](#4-)
-5. [How Does Campus IT Support Chatbot Accomplish Its Goals?](#5-)
+1. [What Is Campus IT Support Chatbot?](#1-what-is-campus-it-support-chatbot)
+2. [What Is Campus IT Support Chatbot For?](#2-what-is-campus-it-support-chatbot-for)
+3. [What Problem Does Campus IT Support Chatbot Solve?](#3-what-problem-does-campus-it-support-chatbot-solve)
+4. [What Design Principles Underlie Campus IT Support Chatbot?](#4-what-design-principles-underlie-campus-it-support-chatbot)
+5. [How Does Campus IT Support Chatbot Accomplish Its Goals?](#5-how-does-campus-it-support-chatbot-accomplish-its-goals)
 
 ## 1. What Is Campus IT Support Chatbot?
 The Campus IT Support Chatbot is an AI-driven tool designed to assist students, staff, and faculty members by providing automated IT support. It serves as a virtual assistant capable of answering frequently asked IT-related questions, troubleshooting common technical issues, and escalating unresolved problems to human IT support agents. The chatbot is accessible via a simple text-based interface, making it easy for users to get help with IT issues at any time.
