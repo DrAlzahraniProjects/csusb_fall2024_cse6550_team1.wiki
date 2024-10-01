@@ -65,7 +65,7 @@ Docker Scout is a powerful tool for enhancing container security and managing th
 # Usage
 ## **CLI Commands**:
   - Use the CLI documentation available in the repository to learn about Docker Scout commands.
-## ## - **Dashboard**:
+## **Dashboard**:
   - The web interface for Docker Scout provides a comprehensive view of your image analysis.
 
 # Troubleshooting
@@ -73,6 +73,6 @@ Docker Scout is a powerful tool for enhancing container security and managing th
   - Ensure the correct environment variables are set.
   - Verify the installation paths and permissions.
   - Check for updates and compatibility with your Docker version.
-## - **Support**:
+## **Support**:
   - Refer to the official Docker Scout documentation for detailed troubleshooting steps.
 
