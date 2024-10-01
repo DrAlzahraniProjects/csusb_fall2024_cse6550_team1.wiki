@@ -12,6 +12,33 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 
 # Installation
 
+### On Mac OS
+
+* Visit the official [ZAP download](https://www.zaproxy.org) page.
+* You'll see two variants for Mac OS and choose whichever suits your system.
+  * Intel-  amd64
+  * Apple Silicon - aarch64
+* If you're not sure about your system just follow the instructions in [Mac OS Support](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor.)
+* Click on download button to download the .dmg file
+* After the completion of download double click on the .dmg file.
+* Drag the ZAP icon into the applications folder in the same window.
+* Open finder and go to the applications folder.
+* Double-click on the ZAP icon to launch it.
+* At this point you might face some common issues.Visit [Troubleshooting](https://github.com/adinasurya/Practice/wiki/ZAP#troubleshooting) to resolve them.
+* ZAP is installed successfully in your system.
+
+### On Windows OS
+* Visit the official [ZAP download](https://www.zaproxy.org) page.
+* You'll see two variants for Mac OS and choose whichever suits your system.
+  * Windows(64) Installer
+  * Windows(32) Installer
+* Click the download button to download an executable file like ZAP_Version_windows.exe.
+* After the completion of download navigate to downloads folder double click on the .exe file.
+* You can see the ZAP preparing install4Wizard for setup process.
+* Now go to Start Menu > Search ZAP > Click Enter to launch it.
+* You will see the Welcome page of page.
+* ZAP is installed successfully in your system.
+
 ## **Download the Zap Software**
    * Go to the [Zap Official Website](https://www.zaproxy.org/download/)  to find the latest version.
    * Select the right version for your operating system:
