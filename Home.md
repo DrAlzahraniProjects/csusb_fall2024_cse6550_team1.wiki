@@ -37,4 +37,7 @@ The Campus IT Support Chatbot addresses several key problems in managing IT supp
 ## 5. How Does Campus IT Support Chatbot Accomplish Its Goals?
 The Campus IT Support Chatbot accomplishes its goals by leveraging a combination of modern development tools and best practices:
 - Docker and Conda: The project begins by setting up a consistent and portable development environment using Docker and Conda. This ensures that the chatbot can be developed and deployed efficiently across different environments without compatibility issues.
+- Jupyter Notebook Documentation: A step-by-step guide is provided for creating the chatbot, including setting up the environment, writing the logic, and testing the system. This makes the development process transparent and easy to replicate or modify.
 - NLP Integration: The chatbot uses NLP techniques to understand user queries and match them with the appropriate responses from a pre-built knowledge base. It can handle multiple types of user input, from simple queries to more complex troubleshooting tasks.
+- Escalation Process: When the chatbot cannot solve a problem, it escalates the issue to a human support agent via a ticketing system, ensuring no problem goes unresolved.
+- GitHub Integration: The entire project, including the development environment and documentation, is stored on GitHub for version control. This allows for collaboration, feedback, and easy updates or modifications in the future.
