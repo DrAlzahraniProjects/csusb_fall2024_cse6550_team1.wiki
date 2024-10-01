@@ -35,3 +35,6 @@ The Campus IT Support Chatbot addresses several key problems in managing IT supp
 - Automation with Human Oversight: While automation is a core feature, the system allows for seamless escalation to human agents when it cannot resolve a problem, ensuring that no issue is left unaddressed.
 - Modularity: The architecture is modular, allowing easy integration of new features or updates to the knowledge base without disrupting the entire system.
 ## 5. How Does Campus IT Support Chatbot Accomplish Its Goals?
+The Campus IT Support Chatbot accomplishes its goals by leveraging a combination of modern development tools and best practices:
+- Docker and Conda: The project begins by setting up a consistent and portable development environment using Docker and Conda. This ensures that the chatbot can be developed and deployed efficiently across different environments without compatibility issues.
+- NLP Integration: The chatbot uses NLP techniques to understand user queries and match them with the appropriate responses from a pre-built knowledge base. It can handle multiple types of user input, from simple queries to more complex troubleshooting tasks.
