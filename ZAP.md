@@ -90,7 +90,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 ### **Verify the Installation**
 
 * After installing, you should verify that Zap is installed correctly:
-  * Open Command Prompt (Windows) or Terminal (Mac/Linux).
+  * Open Command Prompt **(Windows)** or Terminal **(Mac/Linux)**.
   * Type the following command:
 
          zap --version
@@ -101,8 +101,8 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 ### **Ensure Your System Meets Requirements**
 
-* **Memory:** Zap works best if your system has at least 4GB of RAM. While it can run on less, performance may be affected.
-* **Python:** If you plan to write scripts with Zap or use it for automation, make sure Python 3.7 or higher is installed. You can check if Python is installed by running:
+* **Memory:** Zap works best if your system has at least **4GB of RAM**. While it can run on less, performance may be affected.
+* **Python:** If you plan to write scripts with Zap or use it for automation, make sure `Python 3.7` or higher is installed. You can check if Python is installed by running:
 
          python --version
 
