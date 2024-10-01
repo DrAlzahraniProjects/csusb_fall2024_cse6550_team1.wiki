@@ -33,7 +33,7 @@ Prepared by
 3. [specific-requirements](#3-specific-requirements)
 4. [other-non-functional-requirements](#4-other-non-functional-requirements)
 5. [Validation-and-Verification](#5-Validation-and-Verification)
-6. [Appendix-Group Log](#appendix)
+6. [Appendix-Group Log](#6-appendix)
 
 ---
 
@@ -118,7 +118,7 @@ The chatbot will connect with the university's databases to fetch information an
 - **Maintainability**: The codebase should be modular to allow for easy updates and maintenance.
 
 ---
-# 5. Validation and Verification
+# 5 Validation and Verification
 
 ## 5.1 Testing Methods
 - **Performance Testing**: Ensure response times meet specified criteria.
@@ -132,7 +132,7 @@ The chatbot will connect with the university's databases to fetch information an
 
 ---
 
-# Appendix
+# 6 Appendix
 
 ## Data Dictionary
 
