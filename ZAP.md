@@ -197,22 +197,6 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
 
                   sudo ufw allow 8080
 
-## Automation and Webhooks
- **Automation Not Working**
- * Check that automations are correctly set up:
-
-
-                  zap.add_automation(
-                    trigger="message_received",
-                    action="reply",
-                    message="Hello!"
-                  )
-
- **Webhook Integration**
-* Ensure webhook URL and event are correctly specified:
-
-                  zap webhook --url "https://yourservice.com/hook" --event "message_sent"
-
 ## Performance Issues
  **Zap Running Slow or Crashing**
  * Ensure your system has at least 4GB of RAM. Close unnecessary programs.
@@ -221,16 +205,6 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
     * Linux/Mac: Use `top` or `htop`.
     * Windows: Use Task Manager `(Ctrl + Shift + Esc)`.
 
-## Logs for Error Diagnosis
- **Access Logs**
- * Find logs here:
-    * **Windows:** `C:\Program Files\Zap\logs\zap.log`
-    * **Linux/Mac:** `/var/log/zap.log`
-
- **View Logs in Real-Time**
- * Monitor logs:
-
-             tail -f /var/log/zap.log    # Linux/Mac
 
 ## Reset Configurations
  **Restore Default Settings**
