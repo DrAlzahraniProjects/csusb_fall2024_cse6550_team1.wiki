@@ -35,7 +35,9 @@ The Wiki feature is used for documenting project-related information like Softwa
 1. Go to the Wiki tab in your repository.
 1. Create a new Wiki page and structure your content using Markdown.
 1. Organize the documentation into sections such as SRS, architecture, and low-fidelity prototypes.
-1. https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki
+
+            https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki
+
 ### Usage
 * Create a detailed project roadmap, SRS, and design documents.
 * Link between pages for easy navigation.
@@ -88,7 +90,9 @@ GitHub Projects provides Kanban-style boards to manage tasks, track progress, an
 1. Navigate to the Projects tab in your repository.
 1. Create a new project board.
 1. Add columns (e.g., To Do, In Progress, Done) and assign tasks to each column.
-1. https://github.com/orgs/DrAlzahraniProjects/projects/2
+
+         https://github.com/orgs/DrAlzahraniProjects/projects/2
+
 ### Usage
 * Use boards to track the status of tasks and milestones.
 * Link issues or pull requests to project tasks.
@@ -102,7 +106,8 @@ GitHub Discussions is a forum-like feature that helps teams and communities enga
 1. Go to the Discussions tab in your repository.
 1. Enable Discussions if not already active.
 1. Create categories and organize discussions accordingly.
-1. https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/discussions
+
+         https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/discussions
 
 ### Usage
 * Start a discussion based on the category, and engage with team members or community members.
@@ -116,7 +121,8 @@ GitHub Issues allow for task creation, assignment, and tracking of project progr
 1. Navigate to the Issues tab in your repository.
 1. Click New Issue to create a task.
 1. Use labels, milestones, and assignees to manage tasks.
-1. https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/issues
+
+          https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/issues
 
 ### Usage
 * Track project progress with individual or grouped issues.
@@ -131,7 +137,8 @@ Pull Requests allow for peer review and collaboration on code changes before mer
 1. Go to the Pull Requests tab in your repository.
 1. Click New Pull Request and select the branch to merge from.
 1. Review code and request approval from peers.
-1. https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/pulls
+
+           https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/pulls
 
 ### Usage
 * Use inline comments and suggestions for code review.
