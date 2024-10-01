@@ -28,11 +28,11 @@ Prepared by
 **Course:** CSE 6550: Software Engineer Concepts - Fall 2024  
 
 ## Contents
-- [1 Introduction](#1-introduction)
-- [2 Overall Description](#2-overall-description)
-- [3 Specific Requirements](#3-specific-requirements)
-- [4 Other Non-functional Requirements](#4-other-non-functional-requirements)
-- [5 Validation and Verification](#5-Validation-and-Verification)
+- #1. [1 Introduction](introduction)
+- #2. [2 Overall Description](overall-description)
+- #3. [3 Specific Requirements](specific-requirements)
+- #4. [4 Other Non-functional Requirements](other-non-functional-requirements)
+- #5. [5 Validation and Verification](Validation-and-Verification)
 - [Appendix - Group Log](#appendix---group-log)
 
 ---
