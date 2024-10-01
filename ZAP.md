@@ -147,7 +147,7 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
 # Usage
 # Troubleshooting
 
-### **Common Installation Issues**
+## **Common Installation Issues**
    * For Mac users: **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
        * Apple Menu>System Settings > Privacy & Security.
        * Click open and click Open Anyway.
@@ -175,7 +175,7 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
       python --version
 
 
-### Connection Issues
+## Connection Issues
    * **API Key Problems**
        * Ensure the API key in `zap.config` is correct:
 
