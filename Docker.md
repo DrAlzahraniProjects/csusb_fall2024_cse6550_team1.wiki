@@ -45,14 +45,13 @@ Welcome to the Docker Wiki Guide. This page covers various topics related to Doc
 - Docker Desktop simplifies Docker installation and management. It is available for both Windows and Mac.
 - [Read more about Docker Desktop](https://docs.docker.com/desktop/).
 
-</details>
+
 
 ---
 
 ## Configuration
 
-<details>
-<summary>Click to expand Configuration instructions</summary>
+
 
 ### 1. Configuring Docker Network
 - Docker uses a bridge network by default. You can create custom networks to connect containers:
@@ -88,14 +87,13 @@ Welcome to the Docker Wiki Guide. This page covers various topics related to Doc
         MYSQL_ROOT_PASSWORD: example
   ```
 
-</details>
+
 
 ---
 
 ## Implementation
 
-<details>
-<summary>Click to expand Implementation details</summary>
+
 
 ### 1. Creating a Dockerfile
 - A `Dockerfile` is a script that contains instructions on how to build a Docker image.
@@ -125,14 +123,12 @@ Welcome to the Docker Wiki Guide. This page covers various topics related to Doc
 - Minimize the number of layers in a Dockerfile.
 - Use multi-stage builds to reduce image size.
 
-</details>
 
 ---
 
 ## Usage
 
-<details>
-<summary>Click to expand Usage instructions</summary>
+
 
 ### 1. Common Commands
 - Start a container:
@@ -172,14 +168,11 @@ Welcome to the Docker Wiki Guide. This page covers various topics related to Doc
   docker-compose up -d
   ```
 
-</details>
 
 ---
 
 ## Troubleshooting
 
-<details>
-<summary>Click to expand Troubleshooting tips</summary>
 
 ### 1. Common Issues
 - **Issue:** Docker daemon not starting.
@@ -204,6 +197,5 @@ Welcome to the Docker Wiki Guide. This page covers various topics related to Doc
   ```
 - Use monitoring tools like `cAdvisor` or `Prometheus` to monitor container performance.
 
-</details>
 
 ---
