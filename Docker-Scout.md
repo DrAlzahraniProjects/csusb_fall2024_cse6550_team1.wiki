@@ -12,7 +12,7 @@ Docker Scout is a powerful tool for enhancing container security and managing th
 
 # Installation
 ## 1. **Docker Desktop**:
-   - Docker Scout CLI plugin is available by default on Docker Desktop starting with version 4.17².
+   - Docker Scout CLI plugin is available by default on Docker Desktop starting with version 4.17.
 ## 2. **Manual Installation**:
    - Download the `docker-scout` binary corresponding to your platform from the latest releases.
    - Uncompress it as `docker-scout` on Linux and macOS, `docker-scout.exe` on Windows.
@@ -55,18 +55,18 @@ Docker Scout is a powerful tool for enhancing container security and managing th
   - `DOCKER_SCOUT_OFFLINE`: Offline mode during SBOM indexing.
   - `DOCKER_SCOUT_NEW_VERSION_WARN`: Warn about new versions of the Docker Scout CLI.
   - `DOCKER_SCOUT_EXPERIMENTAL_WARN`: Warn about experimental features.
-  - `DOCKER_SCOUT_EXPERIMENTAL_POLICY_OUTPUT`: Disable experimental policy output².
+  - `DOCKER_SCOUT_EXPERIMENTAL_POLICY_OUTPUT`: Disable experimental policy output.
 
 # Implementation
 ## **Integrations**:
-  - Docker Scout can be integrated with Docker Desktop, Docker Hub, the Docker CLI, and the Docker Scout Dashboard¹.
-  - It also facilitates integrations with third-party systems, such as container registries and CI platforms¹.
+  - Docker Scout can be integrated with Docker Desktop, Docker Hub, the Docker CLI, and the Docker Scout Dashboard.
+  - It also facilitates integrations with third-party systems, such as container registries and CI platforms.
 
 # Usage
 ## **CLI Commands**:
-  - Use the CLI documentation available in the repository to learn about Docker Scout commands².
+  - Use the CLI documentation available in the repository to learn about Docker Scout commands.
 ## ## - **Dashboard**:
-  - The web interface for Docker Scout provides a comprehensive view of your image analysis¹.
+  - The web interface for Docker Scout provides a comprehensive view of your image analysis.
 
 # Troubleshooting
 ## **Common Issues**:
@@ -74,5 +74,5 @@ Docker Scout is a powerful tool for enhancing container security and managing th
   - Verify the installation paths and permissions.
   - Check for updates and compatibility with your Docker version.
 ## - **Support**:
-  - Refer to the official Docker Scout documentation for detailed troubleshooting steps¹.
+  - Refer to the official Docker Scout documentation for detailed troubleshooting steps.
 
