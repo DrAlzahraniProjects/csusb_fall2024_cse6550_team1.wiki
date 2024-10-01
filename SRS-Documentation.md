@@ -28,12 +28,12 @@ Prepared by
 **Course:** CSE 6550: Software Engineer Concepts - Fall 2024  
 
 ## Contents
-- 1. [Installation](introduction)
-- 2. [Overall Description](overall-description)
-- 3. [Specific Requirements](specific-requirements)
-- 4. [Other Non-functional Requirements](other-non-functional-requirements)
-- 5. [Validation and Verification](Validation-and-Verification)
-- [Appendix - Group Log](#appendix---group-log)
+1. [introduction](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/SRS-Documentation#introduction)
+2. [overall-description](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/SRS-Documentation#overall-description)
+3. [specific-requirements](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/SRS-Documentation#specific-requirements)
+4. [other-non-functional-requirements](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/SRS-Documentation#other-non-functional-requirements)
+5. [Validation-and-Verification](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/SRS-Documentation#Validation-and-Verification)
+6. [Appendix - Group Log](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/SRS-Documentation#Appendix - Group Log)
 
 ---
 
