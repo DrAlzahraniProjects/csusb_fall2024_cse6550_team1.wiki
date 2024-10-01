@@ -1,4 +1,3 @@
-# 10 Github features
 ## Codespace
 ### Overview
 GitHub Codespaces is a cloud-based development environment that allows developers to write, run, and debug code directly from their browser or Visual Studio Code. It eliminates the need for local environment setup.
