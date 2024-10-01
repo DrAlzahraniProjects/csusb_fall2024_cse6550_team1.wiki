@@ -49,7 +49,7 @@ Enhancing Interactivity: Implement more detailed animations, transitions, and in
 * **Adding Real Content:** Replace placeholder text and images with actual content to provide a realistic representation of the final product.
 
 ## Usage of a Low-Fidelity Design
-* ** Rough Visualization:** Provides a basic idea of how the chatbot interface will look and how users will interact with it.
+* **Rough Visualization:** Provides a basic idea of how the chatbot interface will look and how users will interact with it.
 * **Focus on Key Elements:** Highlights important components like input fields, chatbot responses, navigation options, and essential buttons (e.g., feedback, help).
 * **Early Validation:** Allows stakeholders to give feedback on the layout and functionality early in the design process.
 * **Clear Communication:** Ensures developers, designers, and team members have a shared understanding of the interface.
@@ -60,7 +60,7 @@ Enhancing Interactivity: Implement more detailed animations, transitions, and in
 ![Screenshot (13)](https://github.com/user-attachments/assets/41d58c9d-792f-451d-995e-b9357c113b87)
 
 
-Architectural Diagrams
+# Architectural Diagrams
 
 ![image](https://github.com/user-attachments/assets/2eb7d57a-0bb3-40de-99e4-f8e34bbc8510)
 
