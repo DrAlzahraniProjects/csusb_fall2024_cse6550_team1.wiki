@@ -134,7 +134,7 @@ The chatbot will connect with the university's databases to fetch information an
 
 # 6 Appendix
 
-## Data Dictionary
+## 6.1 Data Dictionary
 
 | Variable/Constant | Description | Possible States/Values | Operations/Requirements |
 |-------------------|-------------|------------------------|-------------------------|
@@ -154,11 +154,11 @@ The chatbot will connect with the university's databases to fetch information an
 | chatWindowState | State of the chat window | Enum: ‘Open’, ‘Closed’ | Tracks whether the user is actively engaged in a chat session. |
 | userLanguage | Language preference for chatbot responses | Enum: ‘English’, ‘Spanish’, ‘French’, etc. | Provides localized responses based on user preference. |
 
-## Group Log
+## 6.2 Group Log
 **Meeting Hours:**
 - Every Monday and Friday from 12:00pm(PST) to 1:00pm(PST)
 
-## References
+## 6.3 References
 
 - [GitHub Repository](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1)
 - [Project Documentation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki)
