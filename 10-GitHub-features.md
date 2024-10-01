@@ -1,5 +1,5 @@
 ## Codespace
-### Overview
+
 GitHub Codespaces is a cloud-based development environment that allows developers to write, run, and debug code directly from their browser or Visual Studio Code. It eliminates the need for local environment setup.
 
 ### Usage
@@ -16,7 +16,7 @@ Enables faster onboarding with pre-configured environments.
 Works with extensions and supports any language.
 
 ## Pages
-### Description
+
 GitHub Pages is a static site hosting service designed to host project documentation, landing pages, or personal websites. It’s often used for showcasing project documentation and has integration with GitHub repositories for automatic deployments.
 
 ### Setup
@@ -34,7 +34,7 @@ GitHub Pages is a static site hosting service designed to host project documenta
 * Great for sharing project-related documentation and resources with users.
 
 ## Wiki
-### Description
+
 The Wiki feature is used for documenting project-related information like Software Requirement Specifications (SRS), architecture design, and prototypes. It serves as a collaborative tool to provide clear, structured documentation.
 
 ### Setup
@@ -50,7 +50,7 @@ Update documentation regularly as the project evolves.
 * Use as a central hub for both internal and public documentation.
 
 ## Copilot Chat
-### Description
+
 Copilot Chat provides real-time coding assistance through an interactive chat window. Developers can ask coding questions, get code snippets, or debug issues interactively within their IDE.
 
 ### Setup
@@ -66,7 +66,7 @@ Copilot Chat provides real-time coding assistance through an interactive chat wi
 * Enhances productivity by reducing the need for external search.
 
 ## Copilot X
-### Description
+
 Copilot X is an advanced code completion tool that provides contextual suggestions while you write code. It’s AI-powered and learns from your project context to suggest accurate and efficient code.
 
 ### Setup
@@ -82,7 +82,7 @@ Copilot X is an advanced code completion tool that provides contextual suggestio
 * Can be used in conjunction with Copilot Chat for better assistance.
 
 ## Actions
-### Description
+
 GitHub Actions is a CI/CD tool that automates workflows directly in your repository. It enables you to build, test, and deploy your code based on defined triggers and workflows.
 
 ### Setup
@@ -98,7 +98,7 @@ GitHub Actions is a CI/CD tool that automates workflows directly in your reposit
 * Automates CI/CD pipelines, improving project efficiency.
 
 ## Projects
-### Description
+
 GitHub Projects provides Kanban-style boards to manage tasks, track progress, and organize your work. It integrates seamlessly with GitHub Issues and Pull Requests for better project management.
 
 ### Setup
@@ -114,7 +114,7 @@ GitHub Projects provides Kanban-style boards to manage tasks, track progress, an
 * Supports automated workflows that move tasks as changes are made.
 
 ## Discussions
-### Description
+
 GitHub Discussions is a forum-like feature that helps teams and communities engage in structured conversations. It supports different categories like general chat, Q&A, announcements, ideas, and polls.
 
 ### Setup
@@ -129,7 +129,7 @@ GitHub Discussions is a forum-like feature that helps teams and communities enga
 * Allows for polls to gather feedback from the team or community.
 
 ## Issue Tracking
-### Description
+
 GitHub Issues allow for task creation, assignment, and tracking of project progress. It’s essential for managing bugs, feature requests, or general project tasks.
 
 ### Setup
@@ -145,7 +145,7 @@ GitHub Issues allow for task creation, assignment, and tracking of project progr
 * Essential for task assignment and project communication.
 
 ## Pull Requests
-### Description
+
 Pull Requests allow for peer review and collaboration on code changes before merging them into the main branch. It facilitates code review, discussions, and approval workflows.
 
 ### Setup
