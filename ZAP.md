@@ -87,7 +87,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 ***
 
-## **Verify the Installation**
+### **Verify the Installation**
 
 * After installing, you should verify that Zap is installed correctly:
   * Open Command Prompt (Windows) or Terminal (Mac/Linux).
@@ -99,7 +99,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 ***
 
-## **Ensure Your System Meets Requirements**
+### **Ensure Your System Meets Requirements**
 
 * **Memory:** Zap works best if your system has at least 4GB of RAM. While it can run on less, performance may be affected.
 * **Python:** If you plan to write scripts with Zap or use it for automation, make sure Python 3.7 or higher is installed. You can check if Python is installed by running:
@@ -110,7 +110,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 ***
 
-## **Optional: Adding Zap to PATH (Linux/Mac)**
+**Optional: Adding Zap to PATH (Linux/Mac)**
 
  * If Zap is not recognized as a command after installation, you may need to manually add it to your system's PATH:
     * Edit your `.bashrc` or `.zshrc` file and add the path to Zap:
@@ -122,7 +122,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 ***
 
 
-## **Next Step: Start Using Zap**
+### **Start Using Zap**
 
  * Now that Zap is installed and verified, you can start using it to create automations, handle webhooks, or whatever tasks you need. If you run into issues during installation, check the [Troubleshooting Section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting) for solutions.
 
