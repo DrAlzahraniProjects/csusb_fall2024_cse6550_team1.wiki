@@ -12,7 +12,7 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 
 # Installation
 
-### On Mac OS
+### On MacOS
 
 * Visit the official [ZAP download](https://www.zaproxy.org) page.
 * You'll see two variants for Mac OS and choose whichever suits your system.
@@ -27,7 +27,7 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 * At this point you might face some common issues.Visit [Troubleshooting](https://github.com/adinasurya/Practice/wiki/ZAP#troubleshooting) to resolve them.
 * ZAP is installed successfully in your system.
 
-### On Windows OS
+### On Windows
 * Visit the official [ZAP download](https://www.zaproxy.org) page.
 * You'll see two variants for Mac OS and choose whichever suits your system.
   * Windows(64) Installer
@@ -39,31 +39,8 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 * You will see the Welcome page of page.
 * ZAP is installed successfully in your system.
 
-## **Download the Zap Software**
-   * Go to the [Zap Official Website](https://www.zaproxy.org/download/)  to find the latest version.
-   * Select the right version for your operating system:
-   * For Windows, download the  `.exe` file.
-   * For Mac, download the   `.dmg` file.
-   * For Linux, download the relevant package (depending on your Linux distribution).
 
-***
-
-
-##  **Install Zap**
-
-* Windows:
-   * Double-click the `.exe` file you downloaded.
-   * Follow the on-screen instructions to complete the installation. It will guide you through default or custom settings.
-* Mac:
-   * Open the `.dmg` file.
-   * Drag the Zap icon into your Applications folder.
-   * At this point you might face some errors.Visit [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting) to resolve them.
-* ZAP is installed successfully in your system.You can verify by running the below command:
-``` 
-zap --version
-```
-   * Zap is now installed and ready to use.
-* Linux:
+### On Linux
  * Open the terminal and use the package manager for your distribution. Run the appropriate command
    * For Debian/Ubuntu-based systems:
 
@@ -148,7 +125,7 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
 # Usage
 # Troubleshooting
 
-## Common Installation Issues
+**Common Installation Issues**
    * For Mac users: **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
        * Apple Menu>System Settings > Privacy & Security.
        * Click open and click Open Anyway.
@@ -173,27 +150,27 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
   **Python Version**
    * If you receive an error about Python, update to Python 3.7+ from [python.org](https://www.python.org/downloads/) and verify:
 
-                python --version
+      python --version
 
 
-## **Connection Issues**
-  **API Key Problems**
-   * Ensure the API key in `zap.config` is correct:
+### Connection Issues
+   * **API Key Problems**
+       * Ensure the API key in `zap.config` is correct:
 
                  api.key=YOUR_API_KEY
 
- **Port Conflicts**
-* If another service is using Zap’s default port (8080), check for conflicts:
+   * **Port Conflicts**
+       * If another service is using Zap’s default port (8080), check for conflicts:
 
                  sudo lsof -i :8080   # Linux/Mac
                  netstat -ano | find "8080"   # Windows
 
-* Change the port in `zap.config`:
+       * Change the port in `zap.config`:
 
                  server.port=NEW_PORT
 
- **Firewall Blocking**
-* Ensure your firewall allows traffic on Zap’s port. For Linux:
+   * **Firewall Blocking**
+       * Ensure your firewall allows traffic on Zap’s port. For Linux:
 
                   sudo ufw allow 8080
 
