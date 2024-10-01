@@ -8,7 +8,7 @@
 
 [Figma link ](https://www.figma.com/design/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=0-1&node-type=canvas&t=Qk72TsueQrnXq7Bz-0)
 
-![](https://drive.google.com/file/d/1pdRXVUEO-GhqlJSpvqcwP_q-MUa2FTPz/view?usp=sharing)
+![Screenshot (15)](https://github.com/user-attachments/assets/146887ed-fd9f-4ec4-938a-c5d89fef11b5)
 
 
 Architectural Diagrams
