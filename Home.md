@@ -27,5 +27,11 @@ The Campus IT Support Chatbot addresses several key problems in managing IT supp
 * User Frustration: Users often experience frustration when they cannot resolve simple IT issues quickly. The chatbot helps users resolve their problems without waiting for human intervention.
 
 ## 4. What Design Principles Underlie Campus IT Support Chatbot?
+ The design of the Campus IT Support Chatbot is based on the following key principles:
 
+- User-Centric Design: The chatbot is designed to provide an intuitive, easy-to-use interface where users can quickly find solutions to their IT problems. It uses natural language processing (NLP) to understand user queries.
+- Efficiency: The system is optimized for speed, ensuring quick responses to user questions and rapid escalations when necessary.
+- Scalability: The chatbot can handle multiple user queries simultaneously and is designed to scale with the increasing number of students or staff using the service.
+- Automation with Human Oversight: While automation is a core feature, the system allows for seamless escalation to human agents when it cannot resolve a problem, ensuring that no issue is left unaddressed.
+- Modularity: The architecture is modular, allowing easy integration of new features or updates to the knowledge base without disrupting the entire system.
 ## 5. How Does Campus IT Support Chatbot Accomplish Its Goals?
