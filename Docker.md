@@ -11,8 +11,7 @@ Welcome to the Docker Wiki Guide. This page covers various topics related to Doc
 
 ## Installation
 
-<details>
-<summary>Click to expand Installation instructions</summary>
+
 
 ### 1. Installing Docker on Windows
 - Download the Docker Desktop for Windows from the [official website](https://www.docker.com/products/docker-desktop).
