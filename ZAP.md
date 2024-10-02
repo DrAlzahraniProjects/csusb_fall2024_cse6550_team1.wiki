@@ -110,7 +110,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 ***
 
-**Optional: Adding Zap to PATH (Linux/Mac)**
+### **Optional: Adding Zap to PATH (Linux/Mac)**
 
  * If Zap is not recognized as a command after installation, you may need to manually add it to your system's PATH:
     * Edit your `.bashrc` or `.zshrc` file and add the path to Zap:
@@ -147,32 +147,37 @@ To enable API access, generate an API key from the Zap UI or retrieve it from th
 # Usage
 # Troubleshooting
 
-## **Common Installation Issues**
-   * For Mac users: **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
-       * Apple Menu>System Settings > Privacy & Security.
-       * Click open and click Open Anyway.
-       * Enter login password and click OK.
-   * For Windows users: **Access Denied**, ZAP might not have the necessary rights to read/write files.
-       * Run as Administrator: Start > Right-Click on ZAP > Run as Administrator.
-       * Navigate to the folder where ZAP is installed. Right-click on the folder > Properties > Security > Full Control.
-   **Permission Errors**
+### **Common Installation Issues**
+   **For Mac users** 
+* **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
+   * Apple Menu>System Settings > Privacy & Security.
+   * Click open and click Open Anyway.
+   * Enter login password and click OK.
+   
+**For Windows users** 
+* **Access Denied**, ZAP might not have the necessary rights to read/write files.
+    * Run as Administrator: Start > Right-Click on ZAP > Run as Administrator.
+    * Navigate to the folder where ZAP is installed. Right-click on the folder > Properties > Security > Full Control.
+   
+**Permission Errors**
    * If you encounter permission errors, run the installer with elevated privileges:
 
 
                sudo ./zap-installer.sh
 
-   **Zap Command Not Found**
+   
+**Zap Command Not Found**
    * If Zap isn’t recognized, add it to your PATH:
      * Linux/Mac:
 
                export PATH=$PATH:/path/to/zap
                source ~/.bashrc  # or ~/.zshrc
 
-     * Windows: Add the Zap directory to your Environment Variables.
-  **Python Version**
-   * If you receive an error about Python, update to Python 3.7+ from [python.org](https://www.python.org/downloads/) and verify:
+      * Windows: Add the Zap directory to your Environment Variables.
+  * **Python Version**
+      * If you receive an error about Python, update to Python 3.7+ from [python.org](https://www.python.org/downloads/) and verify:
 
-      python --version
+               python --version
 
 
 ## Connection Issues
