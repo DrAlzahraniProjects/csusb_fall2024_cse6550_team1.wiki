@@ -15,6 +15,7 @@ Prepared by
 |   Bandaru, Vamsi Krishna | 008771055 |008771055@coyote.csusb.edu |
 |   Bandi, Bhavya Sree | 008445808 | 008445808@coyote.csusb.edu |
 |   Bokka, Sai Ritvik  | 008778413 |008778413@coyote.csusb.edu |
+|   Chanda, Sai Mani Raj  | 008735877 |008735877@coyote.csusb.edu |
 |   Chapala, Dinesh | 008447160 | 008447160@coyote.csusb.edu|
 |   Clement, Michael Glenn | 005514726 | 005514726@coyote.csusb.edu |
 |   Craig, Andrew Ryan| 007104559 | 007104559@coyote.csusb.edu> |
