@@ -192,9 +192,18 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 <img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
 
-### Step 2: Analyzing Results
-## Generating a Report:
-* 
+## Step 2: Analyzing Results
+### Generating a Report:
+* Click on Report menu and select Generate Report 
+![Screenshot 2024-10-04 at 7 56 16 PM](https://github.com/user-attachments/assets/546e4b99-2521-402d-8f8a-ce9957ff4b06)
+
+* Specify the Report Name and Directory where you want to save it.Click Generate Report
+![Screenshot 2024-10-04 at 7 58 09 PM](https://github.com/user-attachments/assets/0b2e5f50-5662-4cc5-93b6-17809a11a91a)
+
+
+### Review Alerts:
+* ZAP will categorize the vulnerabilities detected in the website.
+<img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
 
 
 # Usage
