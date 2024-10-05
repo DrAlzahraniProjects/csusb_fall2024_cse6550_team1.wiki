@@ -54,7 +54,8 @@
 
 <img width="1432" alt="Screenshot 2024-10-04 at 9 18 45 PM" src="https://github.com/user-attachments/assets/fd6ae1b5-5f09-40ae-a077-6cccb380c1a6"><br>
 
-3. install it in your browser's certificate manager
+3. install it in your browser's certificate manager<br>
+
 <img width="1353" alt="Screenshot 2024-10-04 at 9 34 25 PM" src="https://github.com/user-attachments/assets/c9c455cb-c095-468c-bf32-00b37c9fa4fa"><br>
 
 * In the Authorities tab, click Import, select the downloaded Burp CA Certificate, and choose Trust this certificate for identifying websites.<br>
