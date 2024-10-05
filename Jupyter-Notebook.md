@@ -26,7 +26,8 @@ Further installation instructions can be found on the [jupyter notebook](https:/
 ```
 jupyter --version
 ```
-![image](https://github.com/user-attachments/assets/193a00f8-f342-43da-b88e-469b926ffbfe)
+![image](https://github.com/user-attachments/assets/70dad2ee-455b-4b39-9836-00cef6cf3ad5)
+
 
 You should see the Jupyter version along with additional tool versions.
 
@@ -132,6 +133,8 @@ sns.set(style="darkgrid")
 iris = sns.load_dataset("iris")
 sns.pairplot(iris, hue="species")
 ```
+![image](https://github.com/user-attachments/assets/32a4e657-070c-46d3-a7f9-3fbd8c08405a)
+
 ## Exporting as Reports
 * Use `nbconvert` to convert notebooks into reports (PDF, HTML):
 ```
@@ -144,6 +147,10 @@ jupyter nbconvert --to pdf my_notebook.ipynb
 ```
 jupyter notebook --no-browser
 ```
+![image](https://github.com/user-attachments/assets/38b3561c-0c6d-49e7-8f06-b39b81529892)
+
+
+        
    Open the provided link in your browser manually.
 
 2. **Kernel Errors**: Restart the kernel by clicking **Kernel → Restart**.
@@ -153,6 +160,8 @@ jupyter notebook --no-browser
 ```
 pip install <package-name>
 ```
+![image](https://github.com/user-attachments/assets/1345ec8c-882a-4bff-85ed-01461d4d9d6a)
+
 ## Debugging Tips
 * View detailed error logs by navigating to the terminal where Jupyter is running.
 * Use `%debug` magic command to step into any errors within the notebook.
