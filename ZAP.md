@@ -129,20 +129,19 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 
 # Configuration
-This guide covers essential configuration steps for Zap, including setting up the API key, port, logging, webhooks, and resetting configurations.
+### Step 1: Set up ZAP Proxy
+* Open ZAP on your system
+<img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
+* Click on Tools menu and select Options
 
-**API Key Setup**
-To enable API access, generate an API key from the Zap UI or retrieve it from the Zap API Documentation.
+![1 Options](https://github.com/user-attachments/assets/b594ae59-fecf-4914-aaa5-486d31568449)
+* Under Network settings, click on Local Servers/Proxies and make sure that the default proxy port is set.Here we use 8080.
 
- * Configuration in `zap.config`:
+![2 Port](https://github.com/user-attachments/assets/6f882de8-a932-4432-9fec-62489fc0d939)
 
-   * **Windows**: `C:\Program Files\Zap\config\zap.config`
-   * **Linux/Mac:**` /etc/zap/zap.config`
-   * Add the API key:
+* Enter the proxy IP and don't forget to take a note of it
 
-            api.key=YOUR_API_KEY
-
-
+### Step 2:
 # Implementation
 # Usage
 # Troubleshooting
