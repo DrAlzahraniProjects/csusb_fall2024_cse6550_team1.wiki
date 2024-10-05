@@ -28,12 +28,22 @@
 ## Launch Burp Suite
 1.  Launch Burp Suite from the Applications folder and choose "Temporary Project" from the Startup Wizard, then click "Next." 
 <img width="1429" alt="Screenshot 2024-10-04 at 12 54 46 PM" src="https://github.com/user-attachments/assets/2a002186-6036-4d64-a6da-d13293e0c17f">
+
 2.  Select "Use Burp Defaults" and click "Start Burp" to access the main dashboard with tabs like Proxy, Target, and Repeater.
+
 <img width="1428" alt="Screenshot 2024-10-04 at 12 55 57 PM" src="https://github.com/user-attachments/assets/5869103d-605b-42b4-b6ca-107f742bfba7">
+
 ## Setting Up the Proxy
-1. Go to the Proxy tab in Burp Suite, ensure that Intercept is On,
+1. Go to the Proxy tab in Burp Suite, ensure that Intercept is On
 <img width="1427" alt="Screenshot 2024-10-04 at 1 09 25 PM" src="https://github.com/user-attachments/assets/b980471b-3252-4a86-9813-67a368da115d">
+
 2. Under the Options tab, verify the proxy listener is set to 127.0.0.1:8080 to capture traffic between your browser and the web server. This enables Burp Suite to intercept and modify HTTP/HTTPS requests.
+<img width="1427" alt="Screenshot 2024-10-04 at 1 10 13 PM" src="https://github.com/user-attachments/assets/56ba0887-3ba1-4c5e-9bff-5f0c9558c2d0">
+
+## Configuring Browser Proxy
+1. Open your browser's proxy settings and configure the HTTP Proxy to 127.0.0.1 and Port to 8080.
+<img width="1426" alt="Screenshot 2024-10-04 at 1 16 42 PM" src="https://github.com/user-attachments/assets/b4857733-cbc9-4bc2-8062-ff5619ecc104"> 
+<img width="1424" alt="Screenshot 2024-10-04 at 5 51 02 PM" src="https://github.com/user-attachments/assets/8a996430-1da9-43bd-82a4-b451dc4fe363">
 
 # Implementation
 ## Using Burp Suite with Docker on Mac
