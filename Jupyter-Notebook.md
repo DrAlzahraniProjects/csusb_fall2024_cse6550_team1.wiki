@@ -18,12 +18,16 @@ Further installation instructions can be found on the [jupyter notebook](https:/
  ```
  pip install notebook
  ```
+![image](https://github.com/user-attachments/assets/d1ae21c1-9e97-4bf5-bcc7-0b40dcdf171a)
+
 
 2. Verify the installation 
 
 ```
 jupyter --version
 ```
+![image](https://github.com/user-attachments/assets/193a00f8-f342-43da-b88e-469b926ffbfe)
+
 You should see the Jupyter version along with additional tool versions.
 
 3. Launch Jupyter Notebook
@@ -31,7 +35,11 @@ You should see the Jupyter version along with additional tool versions.
 ```
 jupyter notebook
 ```
+![image](https://github.com/user-attachments/assets/8a53aa6c-1c1c-4f9d-a21b-81580da99825)
+
 This will open a browser window where you can create and manage notebooks.
+![image](https://github.com/user-attachments/assets/577a2054-307c-4468-9c15-2a6bdf454c3d)
+
 
 ## Alternative Installation Methods:
 * **Using Anaconda**: Install Jupyter as part of the Anaconda distribution
@@ -53,23 +61,35 @@ docker run -p 8888:8888 jupyter/base-notebook
 ```
 jupyter notebook --generate-config
 ```
+![image](https://github.com/user-attachments/assets/6d5cb065-9552-4e29-a5e4-0e9c6e5ee9c5)
+
 * Set a password
 
 ```
 jupyter notebook password
 ```
+![image](https://github.com/user-attachments/assets/69152bbe-5ea1-4154-bd6c-b865b373adab)
+
 ## Custom Themes & Extensions
 * Install Jupyter themes for a customized interface:
 
 ```
 pip install jupyterthemes
+
+```
+![image](https://github.com/user-attachments/assets/e9b97961-fe22-44dd-9189-5cfc07a24175)
+```
 jt -t <theme-name>
 ```
+![image](https://github.com/user-attachments/assets/4795d24a-e25e-40ce-939c-29e0db91625b)
+
 * Use extensions like JupyterLab for an enhanced experience:
 
 ```
 pip install jupyterlab
 ```
+![image](https://github.com/user-attachments/assets/a7c1d38c-0a80-4113-90e1-74ef860303ca)
+
 # 3. Implementation
 ## Creating a Notebook
 1. Open Jupyter in a browser.
@@ -88,6 +108,8 @@ y = np.sin(x)
 plt.plot(x, y)
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/5646c6bd-c8ec-4e38-a74c-457de3e46bb5)
+
 ## Saving and Exporting Notebooks
 * Save your work by clicking the **Save** button or pressing `Ctrl+S`.
 * Export notebooks as PDFs, HTML, or LaTeX via **File → Download as**.
