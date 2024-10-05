@@ -61,7 +61,7 @@ Enhancing Interactivity: Implement more detailed animations, transitions, and in
 
 
 
-# Architectural Diagrams
+# Infrastructure Design
 
 ![image](https://github.com/user-attachments/assets/2eb7d57a-0bb3-40de-99e4-f8e34bbc8510)
 
