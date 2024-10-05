@@ -167,9 +167,9 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 
 # Implementation
-### Step 1: Scanning Target Website
+## Step 1: Scanning Target Website
 
-## Spider the Website:
+### Spider the Website:
 * Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website
 ![11 URLChecked](https://github.com/user-attachments/assets/f54ad476-a3fc-4326-8e40-a8ed1fa218e6)
 
@@ -218,9 +218,13 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 ### **Common Installation Issues**
    **For Mac users** 
 * **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
+![Screenshot 2024-09-28 at 4 09 16 PM](https://github.com/user-attachments/assets/45e88dbe-4968-4d16-b10b-11bd5fe8dd19)
+
    * Apple Menu>System Settings > Privacy & Security.
    * Click open and click Open Anyway.
    * Enter login password and click OK.
+![Screenshot 2024-09-28 at 4 15 31 PM](https://github.com/user-attachments/assets/e710c99b-8dac-487f-b4f2-b6f074ce7a0e)
+
    
 **For Windows users** 
 * **Access Denied**, ZAP might not have the necessary rights to read/write files.
