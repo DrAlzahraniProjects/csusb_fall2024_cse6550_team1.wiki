@@ -202,9 +202,15 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 
 ### Review Alerts:
+* The report gives every possible information about the alert
+<img width="910" alt="Screenshot 2024-10-05 at 12 01 43 AM" src="https://github.com/user-attachments/assets/abb1f139-0f08-494b-9cbb-9864a5b74d47">
+
 * ZAP will categorize the vulnerabilities detected in the website.
 <img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
+* It also specifies the API call that caused the vulnerability
+<img width="911" alt="Screenshot 2024-10-05 at 12 02 37 AM" src="https://github.com/user-attachments/assets/ea3620f6-2a1f-49b5-b7d2-bdef7931b4fc">
 
+* Wanna have a look how it the report looks like? You can access it [here](////)
 
 # Usage
 # Troubleshooting
