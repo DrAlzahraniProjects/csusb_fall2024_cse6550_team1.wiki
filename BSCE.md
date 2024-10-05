@@ -48,27 +48,38 @@
 # Implementation
 ## Installing Burp's CA Certificate
 1. Download the Burp CA Certificate from the Proxy tab in Burp Suite
-   Configure Docker containers to use Burp Suite as a proxy.
-   ```bash
-   docker run -e http_proxy=http://127.0.0.1:8080 -e https_proxy=http://127.0.0.1:8080 <image_name>
-2. ### Add Target to Burp Suite
-   Go to the "Target" tab, add the application's URL for testing.
-   ```bash
-   http://your-application-url.com
-3. ### Intercept Traffic
-   Burp Suite intercepts traffic from the browser or Docker container. Use the "Proxy" tab to view and manipulate HTTP requests.
+<img width="1432" alt="Screenshot 2024-10-04 at 9 15 00 PM" src="https://github.com/user-attachments/assets/11fce5ba-e4d4-4cc4-896a-6e05f7de210d">
+
+2. Download certificate in DER format
+
+<img width="1432" alt="Screenshot 2024-10-04 at 9 18 45 PM" src="https://github.com/user-attachments/assets/fd6ae1b5-5f09-40ae-a077-6cccb380c1a6"><br>
+
+3. install it in your browser's certificate manager
+<img width="1353" alt="Screenshot 2024-10-04 at 9 34 25 PM" src="https://github.com/user-attachments/assets/c9c455cb-c095-468c-bf32-00b37c9fa4fa"><br>
+
+* In the Authorities tab, click Import, select the downloaded Burp CA Certificate, and choose Trust this certificate for identifying websites.<br>
+
+<img width="1353" alt="Screenshot 2024-10-04 at 9 38 18 PM" src="https://github.com/user-attachments/assets/3f4aef55-d7fc-4b0e-9906-a676b9d8b1f6">
+
+
 # Usage
-1. ### Manual Testing
-   * Use the "Proxy" tab to intercept requests.
-   * Use the "Repeater" tab to modify and resend requests.
-2. ### Saving Projects
-   * Save project data to the following path:
-   ```bash
-   /Users/<YourUsername>/BurpSuiteProjects/
-3. ### Logging
-   Export logs for further analysis from the "Logger" tab.
-   ```bash
-   Export -> Select file format (XML/HTML)
+## Intercept HTTP Requests
+1. Navigate to a vulnerable website while Burp Suite is running and your browser is set to use Burp as a proxy.
+2. View Intercepted Requests
+* In Burp Suite, confirm the Proxy tab is active. Select the Intercept sub-tab. You should see a list of intercepted HTTP requests.
+<img width="1353" alt="Screenshot 2024-10-04 at 9 40 13 PM" src="https://github.com/user-attachments/assets/c7b46512-4e7f-4fdd-8e53-0f7d9a8ab7c9">
+
+## Send Requests to the Repeater
+1. Select an intercepted HTTP request in the Proxy tab, right-click to choose Send to Repeater, then view and modify the request in the Repeater tab for further analysis.
+<img width="1353" alt="Screenshot 2024-10-04 at 9 42 00 PM" src="https://github.com/user-attachments/assets/32078999-2b3c-48b5-bbc0-4361ad08f2b0">
+
+## Modifying and Resending a Request
+1. In the Repeater tab, locate the HTTP request to modify. Adjust parameters, headers, or the HTTP method as needed
+<img width="1353" alt="Screenshot 2024-10-04 at 9 43 09 PM" src="https://github.com/user-attachments/assets/8a1e6b8d-8fd2-4d75-81d4-d652f7ac3ace">
+2. After making your modifications, click the Send button located on the right side of the request panel. The server's response will appear in the Response section, showing the status code, headers, and body.
+<img width="1353" alt="Screenshot 2024-10-04 at 9 45 44 PM" src="https://github.com/user-attachments/assets/0ea52e95-82ca-4f21-b1bc-ecb70ed0e3f5">
+
+
 # Troubleshooting
 1. ### Traffic Not Captured
    * Verify browser proxy settings `127.0.0.1:8080`.
