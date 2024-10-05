@@ -46,8 +46,8 @@
 <img width="1424" alt="Screenshot 2024-10-04 at 5 51 02 PM" src="https://github.com/user-attachments/assets/8a996430-1da9-43bd-82a4-b451dc4fe363">
 
 # Implementation
-## Using Burp Suite with Docker on Mac
-1. ### Set Proxy for Docker
+## Installing Burp's CA Certificate
+1. Download the Burp CA Certificate from the Proxy tab in Burp Suite
    Configure Docker containers to use Burp Suite as a proxy.
    ```bash
    docker run -e http_proxy=http://127.0.0.1:8080 -e https_proxy=http://127.0.0.1:8080 <image_name>
