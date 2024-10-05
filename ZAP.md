@@ -132,8 +132,8 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 ### Step 1: Set up ZAP Proxy
 * Open ZAP on your system
 <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
-* Click on Tools menu and select Options
 
+* Click on Tools menu and select Options
 ![1 Options](https://github.com/user-attachments/assets/b594ae59-fecf-4914-aaa5-486d31568449)
 * Under Network settings, click on Local Servers/Proxies and make sure that the default proxy port is set.Here we use 8080.
 
@@ -141,8 +141,62 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 * Enter the proxy IP and don't forget to take a note of it
 
-### Step 2:
+### Step 2: Configure web browser to use ZAP as a Proxy
+* Open Firefox and open settings
+![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
+
+* Search for Network Settings and click on Settings
+
+![4 Settings](https://github.com/user-attachments/assets/decbf838-ab91-43cb-9feb-08ad120133af)
+
+* You can see the default is set to "Use system proxy settings"
+![5 Port change](https://github.com/user-attachments/assets/a084e1a2-2436-45b6-a685-d79ffd3ee584)
+
+* Now change it to "Manual proxy configuration" 
+![7 Changed_checked](https://github.com/user-attachments/assets/5ffc8565-27c0-4025-a9c0-74542e4b614f)
+
+* Check the box that says: Also use this proxy for HTTPS
+* Click on OK and apply the new settings
+
+### Step 3: Test the Proxy Setup 
+* Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used [http://testfire.net/](http://testfire.net/) 
+<img width="1710" alt="8 Website 2" src="https://github.com/user-attachments/assets/2982e7c5-580c-4e3c-9943-e7d0d0b9da4e">
+
+* Open ZAP and you can see that the traffic is captured in Sites and History log.
+![9 ZAPsite](https://github.com/user-attachments/assets/a54e1246-beaa-4d30-b959-f084902f5fae)
+
+
 # Implementation
+### Step 1: Scanning Target Website
+
+## Spider the Website:
+* Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website
+![11 URLChecked](https://github.com/user-attachments/assets/f54ad476-a3fc-4326-8e40-a8ed1fa218e6)
+
+* We can see ZAP crawling the website and finding all accessible pages
+![14 Active Scan](https://github.com/user-attachments/assets/99ee46f4-76b4-4031-95da-2d194a01413a)
+
+* Click on Spider and we can see the below log
+<img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
+
+## Perform Active Scanning
+* After Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
+<img width="1710" alt="Screenshot 2024-10-04 at 11 28 28 PM" src="https://github.com/user-attachments/assets/ac3679d8-7ede-45ea-b641-a92bd3a79d80">
+
+* We can see ZAP performing vulnerability tests on our website
+<img width="1710" alt="Screenshot 2024-10-04 at 11 34 48 PM" src="https://github.com/user-attachments/assets/328152c2-3a17-4576-ac41-c9faa93977c5">
+
+## Results
+* After scanning, ZAP logs any security issue in the Alerts tab
+* We can also view in detail information regarding each alert which includes level of risk and also a solution
+
+<img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
+
+### Step 2: Analyzing Results
+## Generating a Report:
+* 
+
+
 # Usage
 # Troubleshooting
 
