@@ -75,9 +75,11 @@
 
 ## Modifying and Resending a Request
 1. In the Repeater tab, locate the HTTP request to modify. Adjust parameters, headers, or the HTTP method as needed
-<img width="1353" alt="Screenshot 2024-10-04 at 9 43 09 PM" src="https://github.com/user-attachments/assets/8a1e6b8d-8fd2-4d75-81d4-d652f7ac3ace">
-2. After making your modifications, click the Send button located on the right side of the request panel. The server's response will appear in the Response section, showing the status code, headers, and body.
-<img width="1353" alt="Screenshot 2024-10-04 at 9 45 44 PM" src="https://github.com/user-attachments/assets/0ea52e95-82ca-4f21-b1bc-ecb70ed0e3f5">
+<img width="1353" alt="Screenshot 2024-10-04 at 9 43 09 PM" src="https://github.com/user-attachments/assets/8a1e6b8d-8fd2-4d75-81d4-d652f7ac3ace"><br>
+
+2. After making your modifications, click the Send button located on the right side of the request panel. The server's response will appear in the Response section, showing the status code, headers, and body.<br>
+
+<img width="1353" alt="Screenshot 2024-10-04 at 9 45 44 PM" src="https://github.com/user-attachments/assets/0ea52e95-82ca-4f21-b1bc-ecb70ed0e3f5"><br>
 
 
 # Troubleshooting
