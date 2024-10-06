@@ -131,39 +131,40 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 # Configuration
 ### Step 1: Set up ZAP Proxy
 * Open ZAP on your system
-<img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
+   <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
 
 * Click on Tools menu and select Options
-![1 Options](https://github.com/user-attachments/assets/b594ae59-fecf-4914-aaa5-486d31568449)
+   ![1 Options](https://github.com/user-attachments/assets/b594ae59-fecf-4914-aaa5-486d31568449)
 * Under Network settings, click on Local Servers/Proxies and make sure that the default proxy port is set.Here we use 8080.
 
-![2 Port](https://github.com/user-attachments/assets/6f882de8-a932-4432-9fec-62489fc0d939)
+   ![2 Port](https://github.com/user-attachments/assets/6f882de8-a932-4432-9fec-62489fc0d939)
 
 * Enter the proxy IP and don't forget to take a note of it
 
 ### Step 2: Configure web browser to use ZAP as a Proxy
 * Open Firefox and open settings
-![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
+   ![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
 
 * Search for Network Settings and click on Settings
 
-![4 Settings](https://github.com/user-attachments/assets/decbf838-ab91-43cb-9feb-08ad120133af)
+   ![4 Settings](https://github.com/user-attachments/assets/decbf838-ab91-43cb-9feb-08ad120133af)
 
 * You can see the default is set to "Use system proxy settings"
-![5 Port change](https://github.com/user-attachments/assets/a084e1a2-2436-45b6-a685-d79ffd3ee584)
+   ![5 Port change](https://github.com/user-attachments/assets/a084e1a2-2436-45b6-a685-d79ffd3ee584)
 
 * Now change it to "Manual proxy configuration" 
-![7 Changed_checked](https://github.com/user-attachments/assets/5ffc8565-27c0-4025-a9c0-74542e4b614f)
+   ![7 Changed_checked](https://github.com/user-attachments/assets/5ffc8565-27c0-4025-a9c0-74542e4b614f)
 
 * Check the box that says: Also use this proxy for HTTPS
 * Click on OK and apply the new settings
 
 ### Step 3: Test the Proxy Setup 
 * Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used [http://testfire.net/](http://testfire.net/) 
-<img width="1710" alt="8 Website 2" src="https://github.com/user-attachments/assets/2982e7c5-580c-4e3c-9943-e7d0d0b9da4e">
+   ![8 Website](https://github.com/user-attachments/assets/4abc2986-db64-4c04-b5be-c4c075e5d430)
+
 
 * Open ZAP and you can see that the traffic is captured in Sites and History log.
-![9 ZAPsite](https://github.com/user-attachments/assets/a54e1246-beaa-4d30-b959-f084902f5fae)
+   ![9 ZAPsite](https://github.com/user-attachments/assets/a54e1246-beaa-4d30-b959-f084902f5fae)
 
 
 # Implementation
@@ -171,44 +172,44 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 ### Spider the Website:
 * Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website
-![11 URLChecked](https://github.com/user-attachments/assets/f54ad476-a3fc-4326-8e40-a8ed1fa218e6)
+   ![11 URLChecked](https://github.com/user-attachments/assets/f54ad476-a3fc-4326-8e40-a8ed1fa218e6)
 
 * We can see ZAP crawling the website and finding all accessible pages
-![14 Active Scan](https://github.com/user-attachments/assets/99ee46f4-76b4-4031-95da-2d194a01413a)
+   ![14 Active Scan](https://github.com/user-attachments/assets/99ee46f4-76b4-4031-95da-2d194a01413a)
 
 * Click on Spider and we can see the below log
-<img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
+   <img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
 
 ## Perform Active Scanning
 * After Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
-<img width="1710" alt="Screenshot 2024-10-04 at 11 28 28 PM" src="https://github.com/user-attachments/assets/ac3679d8-7ede-45ea-b641-a92bd3a79d80">
+   <img width="1710" alt="Screenshot 2024-10-04 at 11 28 28 PM" src="https://github.com/user-attachments/assets/ac3679d8-7ede-45ea-b641-a92bd3a79d80">
 
 * We can see ZAP performing vulnerability tests on our website
-<img width="1710" alt="Screenshot 2024-10-04 at 11 34 48 PM" src="https://github.com/user-attachments/assets/328152c2-3a17-4576-ac41-c9faa93977c5">
+   <img width="1710" alt="Screenshot 2024-10-04 at 11 34 48 PM" src="https://github.com/user-attachments/assets/328152c2-3a17-4576-ac41-c9faa93977c5">
 
 ## Results
 * After scanning, ZAP logs any security issue in the Alerts tab
 * We can also view in detail information regarding each alert which includes level of risk and also a solution
 
-<img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
+   <img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
 
 ## Step 2: Analyzing Results
 ### Generating a Report:
 * Click on Report menu and select Generate Report 
-![Screenshot 2024-10-04 at 7 56 16 PM](https://github.com/user-attachments/assets/546e4b99-2521-402d-8f8a-ce9957ff4b06)
+   ![Screenshot 2024-10-04 at 7 56 16 PM](https://github.com/user-attachments/assets/546e4b99-2521-402d-8f8a-ce9957ff4b06)
 
 * Specify the Report Name and Directory where you want to save it.Click Generate Report
-![Screenshot 2024-10-04 at 7 58 09 PM](https://github.com/user-attachments/assets/0b2e5f50-5662-4cc5-93b6-17809a11a91a)
 
+   ![Reportzz](https://github.com/user-attachments/assets/7149d1a4-1553-4073-aedf-f1e85e6cd2dc)
 
 ### Review Alerts:
 * The report gives every possible information about the alert
-<img width="910" alt="Screenshot 2024-10-05 at 12 01 43 AM" src="https://github.com/user-attachments/assets/abb1f139-0f08-494b-9cbb-9864a5b74d47">
+   <img width="910" alt="Screenshot 2024-10-05 at 12 01 43 AM" src="https://github.com/user-attachments/assets/abb1f139-0f08-494b-9cbb-9864a5b74d47">
 
 * ZAP will categorize the vulnerabilities detected in the website.
-<img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
+   <img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
 * It also specifies the API call that caused the vulnerability
-<img width="911" alt="Screenshot 2024-10-05 at 12 02 37 AM" src="https://github.com/user-attachments/assets/ea3620f6-2a1f-49b5-b7d2-bdef7931b4fc">
+   <img width="911" alt="Screenshot 2024-10-05 at 12 02 37 AM" src="https://github.com/user-attachments/assets/ea3620f6-2a1f-49b5-b7d2-bdef7931b4fc">
 
 * Wanna have a look how it the report looks like? You can access it [here](////)
 
@@ -218,12 +219,12 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 ### **Common Installation Issues**
    **For Mac users** 
 * **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
-![Screenshot 2024-09-28 at 4 09 16 PM](https://github.com/user-attachments/assets/45e88dbe-4968-4d16-b10b-11bd5fe8dd19)
+   ![Screenshot 2024-09-28 at 4 09 16 PM](https://github.com/user-attachments/assets/45e88dbe-4968-4d16-b10b-11bd5fe8dd19)
 
    * Apple Menu>System Settings > Privacy & Security.
    * Click open and click Open Anyway.
    * Enter login password and click OK.
-![Screenshot 2024-09-28 at 4 15 31 PM](https://github.com/user-attachments/assets/e710c99b-8dac-487f-b4f2-b6f074ce7a0e)
+   ![Screenshot 2024-09-28 at 4 15 31 PM](https://github.com/user-attachments/assets/e710c99b-8dac-487f-b4f2-b6f074ce7a0e)
 
    
 **For Windows users** 
