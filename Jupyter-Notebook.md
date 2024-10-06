@@ -18,7 +18,8 @@ Further installation instructions can be found on the [jupyter notebook](https:/
  ```
  pip install notebook
  ```
-![image](https://github.com/user-attachments/assets/4955ff53-641a-43e4-bb65-73767a8f03ef)
+![image](https://github.com/user-attachments/assets/d9dd13ee-d9a6-415b-9a1d-be94f91ca97f)
+
 
 
 
