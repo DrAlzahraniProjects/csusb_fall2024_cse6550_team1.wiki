@@ -99,7 +99,8 @@ pip install jupyterthemes
 jt -t <theme-name>
 ```
 ![image](https://github.com/user-attachments/assets/a2973375-b885-48e0-9e02-187c09d7dbda)
-![6](https://github.com/user-attachments/assets/7a16d8e1-fd83-4bca-970a-bd9900dc6937)
+![097](https://github.com/user-attachments/assets/f7f158be-4f53-45ec-ba38-0320e6cd3ad9)
+
 
 
 
