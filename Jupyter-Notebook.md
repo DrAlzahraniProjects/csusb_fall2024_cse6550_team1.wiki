@@ -18,7 +18,8 @@ Further installation instructions can be found on the [jupyter notebook](https:/
  ```
  pip install notebook
  ```
-![image](https://github.com/user-attachments/assets/d1ae21c1-9e97-4bf5-bcc7-0b40dcdf171a)
+![image](https://github.com/user-attachments/assets/4955ff53-641a-43e4-bb65-73767a8f03ef)
+
 
 
 2. Verify the installation 
@@ -26,7 +27,9 @@ Further installation instructions can be found on the [jupyter notebook](https:/
 ```
 jupyter --version
 ```
-![image](https://github.com/user-attachments/assets/70dad2ee-455b-4b39-9836-00cef6cf3ad5)
+![image](https://github.com/user-attachments/assets/8c3bc41a-8c0c-4f3f-817c-fbdbc35041bc)
+
+
 
 
 You should see the Jupyter version along with additional tool versions.
@@ -36,10 +39,13 @@ You should see the Jupyter version along with additional tool versions.
 ```
 jupyter notebook
 ```
-![image](https://github.com/user-attachments/assets/8a53aa6c-1c1c-4f9d-a21b-81580da99825)
+![Untitled](https://github.com/user-attachments/assets/9de4fa80-938f-40dd-854c-6e50c48bf265)
+
 
 This will open a browser window where you can create and manage notebooks.
-![image](https://github.com/user-attachments/assets/577a2054-307c-4468-9c15-2a6bdf454c3d)
+![Untitled 2](https://github.com/user-attachments/assets/f16498d4-92ce-4b35-aee7-f17187cfdeda)
+
+
 
 
 ## Alternative Installation Methods:
@@ -62,14 +68,17 @@ docker run -p 8888:8888 jupyter/base-notebook
 ```
 jupyter notebook --generate-config
 ```
-![image](https://github.com/user-attachments/assets/6d5cb065-9552-4e29-a5e4-0e9c6e5ee9c5)
+![image](https://github.com/user-attachments/assets/543aa686-e2d2-4b19-9cfd-6daf5a13f0fb)
+
+
 
 * Set a password
 
 ```
 jupyter notebook password
 ```
-![image](https://github.com/user-attachments/assets/69152bbe-5ea1-4154-bd6c-b865b373adab)
+![image](https://github.com/user-attachments/assets/4eae385d-da1f-4fcb-af75-56b87e11acd5)
+
 
 ## Custom Themes & Extensions
 * Install Jupyter themes for a customized interface:
@@ -78,18 +87,23 @@ jupyter notebook password
 pip install jupyterthemes
 
 ```
-![image](https://github.com/user-attachments/assets/e9b97961-fe22-44dd-9189-5cfc07a24175)
+![Untitled 3](https://github.com/user-attachments/assets/75efcde5-0bc2-48ce-a46d-1dd6dc9c4cca)
+
 ```
 jt -t <theme-name>
 ```
-![image](https://github.com/user-attachments/assets/4795d24a-e25e-40ce-939c-29e0db91625b)
+![image](https://github.com/user-attachments/assets/a2973375-b885-48e0-9e02-187c09d7dbda)
+![6](https://github.com/user-attachments/assets/7a16d8e1-fd83-4bca-970a-bd9900dc6937)
+
+
 
 * Use extensions like JupyterLab for an enhanced experience:
 
 ```
 pip install jupyterlab
 ```
-![image](https://github.com/user-attachments/assets/a7c1d38c-0a80-4113-90e1-74ef860303ca)
+![Untitled 5](https://github.com/user-attachments/assets/9314426c-b1b3-4343-bc26-c54c726c6d1e)
+
 
 # 3. Implementation
 ## Creating a Notebook
@@ -109,7 +123,8 @@ y = np.sin(x)
 plt.plot(x, y)
 plt.show()
 ```
-![image](https://github.com/user-attachments/assets/5646c6bd-c8ec-4e38-a74c-457de3e46bb5)
+![Untitled 7](https://github.com/user-attachments/assets/579cf526-c5e0-4fe5-a494-d8f0cfec1035)
+
 
 ## Saving and Exporting Notebooks
 * Save your work by clicking the **Save** button or pressing `Ctrl+S`.
@@ -147,7 +162,9 @@ jupyter nbconvert --to pdf my_notebook.ipynb
 ```
 jupyter notebook --no-browser
 ```
-![image](https://github.com/user-attachments/assets/38b3561c-0c6d-49e7-8f06-b39b81529892)
+![8](https://github.com/user-attachments/assets/d1d8c64a-bc71-45e1-83e2-cb62f8f59042)
+
+
 
 
         
@@ -160,7 +177,8 @@ jupyter notebook --no-browser
 ```
 pip install <package-name>
 ```
-![image](https://github.com/user-attachments/assets/1345ec8c-882a-4bff-85ed-01461d4d9d6a)
+![image](https://github.com/user-attachments/assets/b5e24165-56f7-4482-ba17-0f50c9340b28)
+
 
 ## Debugging Tips
 * View detailed error logs by navigating to the terminal where Jupyter is running.
