@@ -109,7 +109,8 @@ jt -t <theme-name>
 ```
 pip install jupyterlab
 ```
-![Untitled 5](https://github.com/user-attachments/assets/9314426c-b1b3-4343-bc26-c54c726c6d1e)
+![149](https://github.com/user-attachments/assets/a93eaa92-60da-4162-a538-74ae512079e9)
+
 
 
 # 3. Implementation
