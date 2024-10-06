@@ -172,7 +172,8 @@ jupyter nbconvert --to pdf my_notebook.ipynb
 ```
 jupyter notebook --no-browser
 ```
-![8](https://github.com/user-attachments/assets/d1d8c64a-bc71-45e1-83e2-cb62f8f59042)
+![786](https://github.com/user-attachments/assets/4194b374-f852-4dd3-9ccb-e323c2f41b0f)
+
 
 
 
