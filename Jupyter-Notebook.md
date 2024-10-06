@@ -188,7 +188,8 @@ jupyter notebook --no-browser
 ```
 pip install <package-name>
 ```
-![image](https://github.com/user-attachments/assets/b5e24165-56f7-4482-ba17-0f50c9340b28)
+![image](https://github.com/user-attachments/assets/95f39029-0efe-4600-b9cd-b673da218bbd)
+
 
 
 ## Debugging Tips
