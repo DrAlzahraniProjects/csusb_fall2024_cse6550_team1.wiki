@@ -129,7 +129,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 
 # Configuration
-### Step 1: Set up ZAP Proxy
+## Step 1: Set up ZAP Proxy
 * Open ZAP on your system
    <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
 
@@ -139,9 +139,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
    ![2 Port](https://github.com/user-attachments/assets/6f882de8-a932-4432-9fec-62489fc0d939)
 
-* Enter the proxy IP and don't forget to take a note of it
-
-### Step 2: Configure web browser to use ZAP as a Proxy
+## Step 2: Configure web browser to use ZAP as a Proxy
 * Open Firefox and open settings
    ![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
 
@@ -152,9 +150,9 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * You can see the default is set to "Use system proxy settings"
    ![5 Port change](https://github.com/user-attachments/assets/a084e1a2-2436-45b6-a685-d79ffd3ee584)
 
-* Now change it to "Manual proxy configuration" 
+* Now change it to "Manual proxy configuration"and enter the proxy IP 
    ![7 Changed_checked](https://github.com/user-attachments/assets/5ffc8565-27c0-4025-a9c0-74542e4b614f)
-
+* Don't forget to take a note of entered Proxy IP.
 * Check the box that says: Also use this proxy for HTTPS
 * Click on OK and apply the new settings
 
