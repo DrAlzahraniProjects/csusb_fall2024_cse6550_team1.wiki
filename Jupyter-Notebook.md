@@ -82,7 +82,8 @@ jupyter notebook --generate-config
 ```
 jupyter notebook password
 ```
-![image](https://github.com/user-attachments/assets/4eae385d-da1f-4fcb-af75-56b87e11acd5)
+![image](https://github.com/user-attachments/assets/700328e8-622c-4cc0-8364-84e66e9f29b4)
+
 
 
 ## Custom Themes & Extensions
