@@ -147,7 +147,7 @@ sns.set(style="darkgrid")
 iris = sns.load_dataset("iris")
 sns.pairplot(iris, hue="species")
 ```
-![89](https://github.com/user-attachments/assets/86d513ea-765d-42fd-8224-6e2b86ee95a1)
+![892](https://github.com/user-attachments/assets/450035d5-767d-41c0-96b8-9903be9ce5f2)
 
 
 ## Exporting as Reports
