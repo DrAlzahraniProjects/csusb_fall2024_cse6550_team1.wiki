@@ -28,7 +28,8 @@ Further installation instructions can be found on the [jupyter notebook](https:/
 ```
 jupyter --version
 ```
-![image](https://github.com/user-attachments/assets/8c3bc41a-8c0c-4f3f-817c-fbdbc35041bc)
+![image](https://github.com/user-attachments/assets/8622710e-75ac-419e-a5e1-ed6286e3be11)
+
 
 
 
