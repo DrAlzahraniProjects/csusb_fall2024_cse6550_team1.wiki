@@ -41,7 +41,8 @@ You should see the Jupyter version along with additional tool versions.
 ```
 jupyter notebook
 ```
-![Untitled](https://github.com/user-attachments/assets/9de4fa80-938f-40dd-854c-6e50c48bf265)
+![147](https://github.com/user-attachments/assets/6dcb656f-de0a-4555-be40-21c2ed4c6023)
+
 
 
 This will open a browser window where you can create and manage notebooks.
