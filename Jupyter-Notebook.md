@@ -123,7 +123,8 @@ y = np.sin(x)
 plt.plot(x, y)
 plt.show()
 ```
-![Untitled 7](https://github.com/user-attachments/assets/579cf526-c5e0-4fe5-a494-d8f0cfec1035)
+![879](https://github.com/user-attachments/assets/eb8b5ba1-3ba2-4032-a904-1eede0e4ef0e)
+
 
 
 ## Saving and Exporting Notebooks
