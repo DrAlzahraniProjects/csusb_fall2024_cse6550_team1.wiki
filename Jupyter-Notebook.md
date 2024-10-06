@@ -92,7 +92,8 @@ jupyter notebook password
 ```
 pip install jupyterthemes
 ```
-![Untitled 3](https://github.com/user-attachments/assets/75efcde5-0bc2-48ce-a46d-1dd6dc9c4cca)
+![980](https://github.com/user-attachments/assets/c1573346-5561-4699-8a4a-9f5f5a0650ab)
+
 
 ```
 jt -t <theme-name>
