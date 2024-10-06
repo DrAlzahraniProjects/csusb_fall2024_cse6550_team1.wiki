@@ -43,7 +43,8 @@ jupyter notebook
 
 
 This will open a browser window where you can create and manage notebooks.
-![Untitled 2](https://github.com/user-attachments/assets/f16498d4-92ce-4b35-aee7-f17187cfdeda)
+![Untitled 102](https://github.com/user-attachments/assets/02c8a594-b91c-491b-8069-87903d437c56)
+
 
 
 
