@@ -72,7 +72,8 @@ docker run -p 8888:8888 jupyter/base-notebook
 ```
 jupyter notebook --generate-config
 ```
-![image](https://github.com/user-attachments/assets/543aa686-e2d2-4b19-9cfd-6daf5a13f0fb)
+![image](https://github.com/user-attachments/assets/92726275-6f39-4da9-8bbd-0daa1f0b8826)
+
 
 
 
