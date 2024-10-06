@@ -36,7 +36,7 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 * After the completion of download navigate to downloads folder double click on the `.exe` file.
 * You can see the ZAP preparing install4Wizard for setup process.
 * Now go to Start Menu > Search ZAP > Click Enter to launch it.
-* You will see the Welcome page of page.
+* You will see the Welcome page of ZAP.
 * ZAP is installed successfully in your system.
 
 
@@ -129,17 +129,21 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 
 # Configuration
-## Step 1: Set up ZAP Proxy
+## Step 1: Launch ZAP
 * Open ZAP on your system
    <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
-
+* You will be asked to persist the session.Choose accordingly and click Start or just close it.
+   ![Persist](https://github.com/user-attachments/assets/61430e27-47e3-4164-adb9-d5894195b1d8)
+* Now you will see a list of Add-ons for update.You can update all or just update the ones you need for now or just click Cancel.
+   ![Add Ons](https://github.com/user-attachments/assets/fb9e9e8b-f941-4b2a-8ce7-41b9e9e11c71)
+## Step 2: Set up ZAP Proxy
 * Click on Tools menu and select Options
    ![1 Options](https://github.com/user-attachments/assets/b594ae59-fecf-4914-aaa5-486d31568449)
 * Under Network settings, click on Local Servers/Proxies and make sure that the default proxy port is set.Here we use 8080.
 
    ![2 Port](https://github.com/user-attachments/assets/6f882de8-a932-4432-9fec-62489fc0d939)
 
-## Step 2: Configure web browser to use ZAP as a Proxy
+## Step 3: Configure web browser to use ZAP as a Proxy
 * Open Firefox and open settings
    ![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
 
@@ -156,7 +160,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Check the box that says: Also use this proxy for HTTPS
 * Click on OK and apply the new settings
 
-### Step 3: Test the Proxy Setup 
+### Step 4: Test the Proxy Setup 
 * Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used [http://testfire.net/](http://testfire.net/) 
    ![8 Website](https://github.com/user-attachments/assets/4abc2986-db64-4c04-b5be-c4c075e5d430)
 
