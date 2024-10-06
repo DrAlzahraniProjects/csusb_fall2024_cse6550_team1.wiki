@@ -85,7 +85,6 @@ jupyter notebook password
 
 ```
 pip install jupyterthemes
-
 ```
 ![Untitled 3](https://github.com/user-attachments/assets/75efcde5-0bc2-48ce-a46d-1dd6dc9c4cca)
 
@@ -148,7 +147,8 @@ sns.set(style="darkgrid")
 iris = sns.load_dataset("iris")
 sns.pairplot(iris, hue="species")
 ```
-![image](https://github.com/user-attachments/assets/32a4e657-070c-46d3-a7f9-3fbd8c08405a)
+![89](https://github.com/user-attachments/assets/86d513ea-765d-42fd-8224-6e2b86ee95a1)
+
 
 ## Exporting as Reports
 * Use `nbconvert` to convert notebooks into reports (PDF, HTML):
