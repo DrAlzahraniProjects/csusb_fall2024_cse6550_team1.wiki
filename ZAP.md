@@ -131,6 +131,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 # Configuration
 ## Step 1: Launch ZAP
 * Navigate to Launchad and click on ZAP.It will launch ZAP
+
    <img width="427" alt="Launching" src="https://github.com/user-attachments/assets/7d9a4e3e-1045-4ec4-a1b2-1803937f07f7">
 * You will see the homepage of ZAP
    <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
@@ -150,7 +151,6 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
    ![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
 
 * Search for Network Settings and click on Settings
-
    ![4 Settings](https://github.com/user-attachments/assets/decbf838-ab91-43cb-9feb-08ad120133af)
 
 * You can see the default is set to "Use system proxy settings"
@@ -162,7 +162,8 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Check the box that says: Also use this proxy for HTTPS
 * Click on OK and apply the new settings
 
-## Step 4: Test the Proxy Setup 
+# Implementation
+## Step 1: Test the Proxy Setup 
 * Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used [http://testfire.net/](http://testfire.net/) 
    ![8 Website](https://github.com/user-attachments/assets/4abc2986-db64-4c04-b5be-c4c075e5d430)
 
@@ -170,9 +171,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Open ZAP and you can see that the traffic is captured in Sites and History log.
    ![9 ZAPsite](https://github.com/user-attachments/assets/a54e1246-beaa-4d30-b959-f084902f5fae)
 
-
-# Implementation
-## Step 1: Scanning Target Website
+## Step 2: Scanning Target Website
 
 ### Spider the Website:
 * Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website
@@ -184,7 +183,8 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Click on Spider and we can see the below log
    <img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
 
-### Perform Active Scanning
+# Usage
+## Step 1: Active Scanning
 * After Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
    <img width="1710" alt="Screenshot 2024-10-04 at 11 28 28 PM" src="https://github.com/user-attachments/assets/ac3679d8-7ede-45ea-b641-a92bd3a79d80">
 
@@ -215,9 +215,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * It also specifies the API call that caused the vulnerability
    <img width="911" alt="Screenshot 2024-10-05 at 12 02 37 AM" src="https://github.com/user-attachments/assets/ea3620f6-2a1f-49b5-b7d2-bdef7931b4fc">
 
-* Wanna have a look how it the report looks like? You can access it [here](////)
-
-# Usage
+* Wanna have a look how a report looks like? You can access it [here](////)
 # Troubleshooting
 
 ## **Common Installation Issues**
