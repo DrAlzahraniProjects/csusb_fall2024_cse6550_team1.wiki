@@ -130,7 +130,9 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 # Configuration
 ## Step 1: Launch ZAP
-* Open ZAP on your system
+* Navigate to Launchad and click on ZAP.It will launch ZAP
+   <img width="427" alt="Launching" src="https://github.com/user-attachments/assets/7d9a4e3e-1045-4ec4-a1b2-1803937f07f7">
+* You will see the homepage of ZAP
    <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
 * You will be asked to persist the session.Choose accordingly and click Start or just close it.
    ![Persist](https://github.com/user-attachments/assets/61430e27-47e3-4164-adb9-d5894195b1d8)
@@ -201,8 +203,8 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
    ![Screenshot 2024-10-04 at 7 56 16 PM](https://github.com/user-attachments/assets/546e4b99-2521-402d-8f8a-ce9957ff4b06)
 
 * Specify the Report Name and Directory where you want to save it.Click Generate Report
+   ![Report Labelled](https://github.com/user-attachments/assets/68fbe239-a224-425d-b056-be909bb21d0e)
 
-   ![Reportzz](https://github.com/user-attachments/assets/7149d1a4-1553-4073-aedf-f1e85e6cd2dc)
 
 ### Review Alerts:
 * The report gives every possible information about the alert
