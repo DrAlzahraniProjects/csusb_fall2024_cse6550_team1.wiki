@@ -65,7 +65,7 @@
 
 # Usage
 ## Intercept HTTP Requests
-1. Navigate to a vulnerable website while Burp Suite is running and your browser is set to use Burp as a proxy.
+1. Navigate to a vulnerable website. we have used an website www.dvwa.co.uk for sample vulnerable check.
 2. View Intercepted Requests
 * In Burp Suite, confirm the Proxy tab is active. Select the Intercept sub-tab. You should see a list of intercepted HTTP requests.
 <img width="1353" alt="Screenshot 2024-10-04 at 9 40 13 PM" src="https://github.com/user-attachments/assets/c7b46512-4e7f-4fdd-8e53-0f7d9a8ab7c9">
