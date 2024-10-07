@@ -162,7 +162,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Check the box that says: Also use this proxy for HTTPS
 * Click on OK and apply the new settings
 
-### Step 4: Test the Proxy Setup 
+## Step 4: Test the Proxy Setup 
 * Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used [http://testfire.net/](http://testfire.net/) 
    ![8 Website](https://github.com/user-attachments/assets/4abc2986-db64-4c04-b5be-c4c075e5d430)
 
