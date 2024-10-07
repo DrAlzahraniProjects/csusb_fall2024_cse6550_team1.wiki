@@ -184,14 +184,14 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Click on Spider and we can see the below log
    <img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
 
-## Perform Active Scanning
+### Perform Active Scanning
 * After Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
    <img width="1710" alt="Screenshot 2024-10-04 at 11 28 28 PM" src="https://github.com/user-attachments/assets/ac3679d8-7ede-45ea-b641-a92bd3a79d80">
 
 * We can see ZAP performing vulnerability tests on our website
    <img width="1710" alt="Screenshot 2024-10-04 at 11 34 48 PM" src="https://github.com/user-attachments/assets/328152c2-3a17-4576-ac41-c9faa93977c5">
 
-## Results
+### Results
 * After scanning, ZAP logs any security issue in the Alerts tab
 * We can also view in detail information regarding each alert which includes level of risk and also a solution
 
