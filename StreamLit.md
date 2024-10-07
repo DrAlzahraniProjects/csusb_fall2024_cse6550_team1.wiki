@@ -5,3 +5,13 @@
 3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/StreamLit#implmentation)
 4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/StreamLit#usage)
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/StreamLit#troubleshooting)
+
+# Installation
+
+# Configuration
+
+# Implementation
+
+# Usage
+
+# Troubleshooting
