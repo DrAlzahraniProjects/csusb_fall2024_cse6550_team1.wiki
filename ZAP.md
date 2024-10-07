@@ -220,7 +220,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 # Usage
 # Troubleshooting
 
-### **Common Installation Issues**
+## **Common Installation Issues**
    **For Mac users** 
 * **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
    ![Screenshot 2024-09-28 at 4 09 16 PM](https://github.com/user-attachments/assets/45e88dbe-4968-4d16-b10b-11bd5fe8dd19)
