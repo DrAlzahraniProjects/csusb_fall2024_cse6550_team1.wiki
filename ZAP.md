@@ -175,7 +175,8 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 ### Spider the Website:
 * Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website
-   ![11 URLChecked](https://github.com/user-attachments/assets/f54ad476-a3fc-4326-8e40-a8ed1fa218e6)
+   ![11 URLChecked](https://github.com/user-attachments/assets/af06ae7a-64da-4dd0-93e0-1d4bee230b22)
+
 
 * We can see ZAP crawling the website and finding all accessible pages
    ![14 Active Scan](https://github.com/user-attachments/assets/99ee46f4-76b4-4031-95da-2d194a01413a)
