@@ -30,9 +30,25 @@ Prepared by
 
 ## Contents
 1. [introduction](#1-introduction)
+- 1.1 Document Purpose
+- 1.2 Product Scope
+- 1.3 Intended Audience and Document Overview
+- 1.4 Definitions, Acronyms, and Abbreviations
+- 1.5 Document Conventions
+- 1.6 References and Acknowledgments
 2. [overall-description](#2-overall-description)
+- 2.1 Product Overview
+- 2.2 Product Functionality
+- 2.3 Design and Implementation Constraints
+- 2.4 Assumptions and Dependencies
 3. [specific-requirements](#3-specific-requirements)
+- 3.1 External Interface Requirements
+- 3.2 Functional Requirements
+- 3.3 Use Case Model
 4. [other-non-functional-requirements](#4-other-non-functional-requirements)
+- 4.1 Performance Requirements
+- 4.2 Safety and Security Requirements
+- 4.3 Software Quality Attributes
 5. [Validation-and-Verification](#5-Validation-and-Verification)
 6. [Appendix-Group Log](#6-appendix)
 
@@ -63,6 +79,14 @@ This document is intended for developers, project managers, testers, and the cli
 - **FR**: Functional Requirement
 - **DoS**: Denial of Service
 
+### 1.5 Document Conventions
+This document uses IEEE SRS guidelines for format and structure. Headings are indicated by # for markdown compatibility.
+
+### 1.6 References and Acknowledgments
+
+- [CSUSB](https://www.csusb.edu/)
+
+- [IEEE SRS Standards](https://ieeexplore.ieee.org/document/748830)
 ---
 
 # 2 Overall Description
@@ -81,18 +105,21 @@ The IT support chatbot will function as a web-based service that streamline IT s
 - It should be developed using Python and deployable on a cloud platform.
 - User data must be handled in compliance with university data protection policies.
 
+
+### 2.4 Assumptions and Dependencies
+
+- The university's databases and APIs will be accessible for integration.
+- The chatbot will be deployed using Python and Streamlit.
+- Users will have a reliable internet connection to interact with the chatbot.
 ---
 
 # 3 Specific Requirements
 ### 3.1 External Interface Requirements
-#### 3.1.1 User Interfaces
-The chatbot will have a web-based interface accessible through the university portal. Users will interact through a chat window that supports text input and button selections such as like and dislike the response.
+- **User Interfaces:** The chatbot will have a web-based interface accessible through the university portal. Users will interact through a chat window that supports text input and button selections such as like and dislike the response.
 
-#### 3.1.2 Hardware Interfaces
-The system will operate on standard web servers and will not require specific hardware interfaces beyond standard hosting capabilities.
+- **Hardware Interfaces:** The system will operate on standard web servers and will not require specific hardware interfaces beyond standard hosting capabilities.
 
-#### 3.1.3 Software Interfaces
-The chatbot will connect with the university's databases to fetch information and manage user queries.
+- **Software Interfaces:** The chatbot will connect with the university's databases to fetch information and manage user queries.
 
 ### 3.2 Functional Requirements
 | ID  | Requirement                                   | Priority |
@@ -118,10 +145,24 @@ The chatbot will connect with the university's databases to fetch information an
 ---
 
 # 4 Other Non-functional Requirements
-- **Performance**: The system must handle 100 concurrent users.
-- **Security**: Implement DoS protection.
-- **Usability**: Should be simple, intuitive, and similar to modern chatbot interfaces
-- **Maintainability**: The codebase should be modular to allow for easy updates and maintenance.
+
+## 4.1 Performance Requirements
+
+- The system should respond to user queries within 2-3 seconds.
+- The system must handle 100 concurrent users without any performance degradation.
+
+## 4.2 Safety and Security Requirements
+
+- The system must comply with FERPA regulations for handling student data.
+- Implement DoS protection.
+
+## 4.3 Software Quality Attributes
+
+- **Reliability**: The system must ensure 99.9% uptime during critical academic periods, such as course registration and advising sessions.
+
+- **Maintainability**: The codebase should be modular, well-documented, and commented to allow for easy updates and bug fixes. Continuous integration and automated testing will be utilized to maintain system stability during updates.
+
+- **Usability**: Should be simple, intuitive, and similar to modern chatbot interfaces.
 
 ---
 # 5 Validation and Verification
