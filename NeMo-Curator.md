@@ -29,7 +29,7 @@ FROM python:3.10-slim
      * `\` allows the command to continue on the next line
      * `build-essential` collection of meta packages
      * `python3-dev` necessary header files and static libraries 
-     * `rm -rf /var/lib/apt/lists/*` removes the caches package files
+     * `rm -rf /var/lib/apt/lists/*` removes the cached package files
 ```
  RUN apt-get update && apt-get install -y \
     build-essential \
