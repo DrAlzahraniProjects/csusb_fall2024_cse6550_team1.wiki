@@ -184,8 +184,24 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
    <img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
 
 # Usage
-## Step 1: Active Scanning
-* After Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
+## Step 1: Scanning
+* Scanning helps identify security vulnerabilities in web applications
+* ZAP provides two main types of scanning methods
+### Passive Scanning
+* Passive scanning is an automatic, non-intrusive process that analyzes HTTP traffic without interacting directly with the target application
+* Passive Scanning runs in the background as you browse or use the application and helps detect issues such as:
+   * Weak HTTP headers (e.g., missing security headers)
+   * Insecure cookie attributes
+   * Information leakage in responses
+* Since passive scanning doesn't send additional requests, it's a safe method for gathering preliminary information in production environments
+### Active Scanning
+* Active scanning is a manual, intrusive process where OWASP ZAP sends additional requests to probe for deeper vulnerabilities. This scan method is useful for detecting high-risk issues such as:
+   * SQL Injection
+   * Cross-Site Scripting (XSS)
+   * File inclusion vulnerabilities
+* Active scanning should be used after passive scanning, especially in testing or staging environments, as it can affect the target system's performance or trigger security alerts
+
+* Back to ZAP, after Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
    <img width="1710" alt="Screenshot 2024-10-04 at 11 28 28 PM" src="https://github.com/user-attachments/assets/ac3679d8-7ede-45ea-b641-a92bd3a79d80">
 
 * We can see ZAP performing vulnerability tests on our website
