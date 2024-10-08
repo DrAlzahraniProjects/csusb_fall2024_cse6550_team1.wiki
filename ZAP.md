@@ -18,7 +18,7 @@ Zed Attack Proxy(ZAP) is world's most widely used free and open-source security 
 * You'll see two variants for Mac OS and choose whichever suits your system.
   * Intel-  amd64
   * Apple Silicon - aarch64
-* If you're not sure about your system just follow the instructions in [Mac OS Support](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor.)
+* If you're not sure about your system just follow the instructions in [Mac OS Support](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor).
 * Click on download button to download the `.dmg` file
 * After the completion of download double click on the `.dmg` file.
 * Drag the ZAP icon into the applications folder in the same window.
@@ -130,41 +130,41 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 # Configuration
 ## Step 1: Launch ZAP
-* Navigate to Launchad and click on ZAP.It will launch ZAP
+* Navigate to Launchad and click on ZAP.It will launch ZAP.
 
    <img width="427" alt="Launching" src="https://github.com/user-attachments/assets/7d9a4e3e-1045-4ec4-a1b2-1803937f07f7">
-* You will see the homepage of ZAP
+* You will see the homepage of ZAP.
    <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
 * You will be asked to persist the session.Choose accordingly and click Start or just close it.
    ![Persist](https://github.com/user-attachments/assets/61430e27-47e3-4164-adb9-d5894195b1d8)
 * Now you will see a list of Add-ons for update.You can update all or just update the ones you need for now or just click Cancel.
    ![Add Ons](https://github.com/user-attachments/assets/fb9e9e8b-f941-4b2a-8ce7-41b9e9e11c71)
 ## Step 2: Set up ZAP Proxy
-* Click on Tools menu and select Options
+* Click on Tools menu and select Options.
    ![1 Options](https://github.com/user-attachments/assets/b594ae59-fecf-4914-aaa5-486d31568449)
 * Under Network settings, click on Local Servers/Proxies and make sure that the default proxy port is set.Here we use 8080.
 
    ![2 Port](https://github.com/user-attachments/assets/6f882de8-a932-4432-9fec-62489fc0d939)
 
 ## Step 3: Configure web browser to use ZAP as a Proxy
-* Open Firefox and open settings
+* Open Firefox and open settings.
    ![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
 
-* Search for Network Settings and click on Settings
+* Search for Network Settings and click on Settings.
    ![4 Settings](https://github.com/user-attachments/assets/decbf838-ab91-43cb-9feb-08ad120133af)
 
-* You can see the default is set to "Use system proxy settings"
+* You can see the default is set to "Use system proxy settings".
    ![5 Port change](https://github.com/user-attachments/assets/a084e1a2-2436-45b6-a685-d79ffd3ee584)
 
-* Now change it to "Manual proxy configuration"and enter the proxy IP 
+* Now change it to "Manual proxy configuration"and enter the proxy IP.
    ![7 Changed_checked](https://github.com/user-attachments/assets/5ffc8565-27c0-4025-a9c0-74542e4b614f)
 * Don't forget to take a note of entered Proxy IP.
-* Check the box that says: Also use this proxy for HTTPS
-* Click on OK and apply the new settings
+* Check the box that says: Also use this proxy for HTTPS.
+* Click on OK and apply the new settings.
 
 # Implementation
 ## Step 1: Test the Proxy Setup 
-* Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used [http://testfire.net/](http://testfire.net/) 
+* Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used [http://testfire.net/](http://testfire.net/).
    ![8 Website](https://github.com/user-attachments/assets/4abc2986-db64-4c04-b5be-c4c075e5d430)
 
 
@@ -174,24 +174,24 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 ## Step 2: Scanning Target Website
 
 ### Spider the Website:
-* Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website
+* Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website.
    ![11 URLChecked](https://github.com/user-attachments/assets/af06ae7a-64da-4dd0-93e0-1d4bee230b22)
 
 
-* We can see ZAP crawling the website and finding all accessible pages
+* We can see ZAP crawling the website and finding all accessible pages.
    ![14 Active Scan](https://github.com/user-attachments/assets/99ee46f4-76b4-4031-95da-2d194a01413a)
 
-* Click on Spider and we can see the below log
+* Click on Spider and we can see the below log.
    <img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
 
 # Usage
 ## Step 1: Scanning
-* Scanning helps identify security vulnerabilities in web applications
-* ZAP provides two main types of scanning methods
+* Scanning helps identify security vulnerabilities in web applications.
+* ZAP provides two main types of scanning methods.
 ### Passive Scanning
-* Passive scanning is an automatic, non-intrusive process that analyzes HTTP traffic without interacting directly with the target application
-* Passive scanning doesn't need any explicit initiation but we can set rules
-   * Tools > Options > Passive Scanner
+* Passive scanning is an automatic, non-intrusive process that analyzes HTTP traffic without interacting directly with the target application.
+* Passive scanning doesn't need any explicit initiation but we can set rules.
+   * Tools > Options > Passive Scanner.
    <img width="753" alt="Passive Scanner" src="https://github.com/user-attachments/assets/8dda70d4-7d91-46bf-8d52-35b004f4c597">
 
 
@@ -199,45 +199,45 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
    * Weak HTTP headers (e.g., missing security headers)
    * Insecure cookie attributes
    * Information leakage in responses
-* Since passive scanning doesn't send additional requests, it's a safe method for gathering preliminary information in production environments
+* Since passive scanning doesn't send additional requests, it's a safe method for gathering preliminary information in production environments.
 ### Active Scanning
 * Active scanning is a manual, intrusive process where OWASP ZAP sends additional requests to probe for deeper vulnerabilities. This scan method is useful for detecting high-risk issues such as:
    * SQL Injection
    * Cross-Site Scripting (XSS)
    * File inclusion vulnerabilities
-* Active scanning should be used after passive scanning, especially in testing or staging environments, as it can affect the target system's performance or trigger security alerts
+* Active scanning should be used after passive scanning, especially in testing or staging environments, as it can affect the target system's performance or trigger security alerts.
 
 * Back to ZAP, after Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
    <img width="1710" alt="Screenshot 2024-10-04 at 11 28 28 PM" src="https://github.com/user-attachments/assets/ac3679d8-7ede-45ea-b641-a92bd3a79d80">
 
-* We can see ZAP performing vulnerability tests on our website
+* We can see ZAP performing vulnerability tests on our website.
    <img width="1710" alt="Screenshot 2024-10-04 at 11 34 48 PM" src="https://github.com/user-attachments/assets/328152c2-3a17-4576-ac41-c9faa93977c5">
 
 ### Results
-* After scanning, ZAP logs any security issue in the Alerts tab
-* We can also view in detail information regarding each alert which includes level of risk and also a solution
+* After scanning, ZAP logs any security issue in the Alerts tab.
+* We can also view in detail information regarding each alert which includes level of risk and also a solution.
 
    <img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
 
 ## Step 2: Analyzing Results
 ### Generating a Report:
-* Click on Report menu and select Generate Report 
+* Click on Report menu and select Generate Report.
    ![Screenshot 2024-10-04 at 7 56 16 PM](https://github.com/user-attachments/assets/546e4b99-2521-402d-8f8a-ce9957ff4b06)
 
-* Specify the Report Name and Directory where you want to save it.Click Generate Report
+* Specify the Report Name and Directory where you want to save it.Click Generate Report.
    ![Report Labelled](https://github.com/user-attachments/assets/68fbe239-a224-425d-b056-be909bb21d0e)
 
 
 ### Review Alerts:
-* The report gives every possible information about the alert
+* The report gives every possible information about the alert.
    <img width="910" alt="Screenshot 2024-10-05 at 12 01 43 AM" src="https://github.com/user-attachments/assets/abb1f139-0f08-494b-9cbb-9864a5b74d47">
 
 * ZAP will categorize the vulnerabilities detected in the website.
    <img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
-* It also specifies the API call that caused the vulnerability
+* It also specifies the API call that caused the vulnerability.
    <img width="911" alt="Screenshot 2024-10-05 at 12 02 37 AM" src="https://github.com/user-attachments/assets/ea3620f6-2a1f-49b5-b7d2-bdef7931b4fc">
 
-* Wanna have a look how a report looks like? You can access it [here](////)
+* Wanna have a look how a report looks like? You can access it [here](////).
 # Troubleshooting
 
 ## **Common Installation Issues**
@@ -332,7 +332,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 **API Call Errors**
    * Ensure the API endpoint and API key are correct.
-   * For more help, visit the [ZAP API Troubleshoot](https://www.zaproxy.org/docs/api/#troubleshooting)
+   * For more help, visit the [ZAP API Troubleshoot](https://www.zaproxy.org/docs/api/#troubleshooting).
 
 **Support**
    * If you face any other issues visit [ZAP FAQs](https://www.zaproxy.org/faq/somethings-not-working-what-should-i-do/).
