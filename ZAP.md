@@ -190,6 +190,11 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * ZAP provides two main types of scanning methods
 ### Passive Scanning
 * Passive scanning is an automatic, non-intrusive process that analyzes HTTP traffic without interacting directly with the target application
+* Passive scanning doesn't need any explicit initiation but we can set rules
+   * Tools > Options > Passive Scanner
+   <img width="753" alt="Passive Scanner" src="https://github.com/user-attachments/assets/8dda70d4-7d91-46bf-8d52-35b004f4c597">
+
+
 * Passive Scanning runs in the background as you browse or use the application and helps detect issues such as:
    * Weak HTTP headers (e.g., missing security headers)
    * Insecure cookie attributes
