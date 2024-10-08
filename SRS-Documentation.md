@@ -38,6 +38,11 @@ Prepared by
 
 ---
 
+## Revisions
+
+| Version | Primary Author(s) | Description of Version | Date Completed |
+|---------|-------------------|------------------------|----------------|
+
 # 1 Introduction
 
 ### 1.1 Document Purpose
