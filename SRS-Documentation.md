@@ -158,6 +158,6 @@ The chatbot will connect with the university's databases to fetch information an
 | chatWindowState | State of the chat window | Enum: ‘Open’, ‘Closed’ | Tracks whether the user is actively engaged in a chat session. |
 | userLanguage | Language preference for chatbot responses | Enum: ‘English’, ‘Spanish’, ‘French’, etc. | Provides localized responses based on user preference. |
 
-## Appendix B - Group Log
+# Appendix B - Group Log
 **Meeting Hours:**
 - Every Monday and Friday from 12:00pm(PST) to 1:00pm(PST)
