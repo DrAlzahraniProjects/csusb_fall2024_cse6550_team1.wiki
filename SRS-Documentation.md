@@ -104,7 +104,7 @@ The chatbot will connect with the university's databases to fetch information an
 
 ---
 
-### 3.3 System Models
+### 3.3 USE CASE MODEL
 
 #### 3.3.1 Use case
 
