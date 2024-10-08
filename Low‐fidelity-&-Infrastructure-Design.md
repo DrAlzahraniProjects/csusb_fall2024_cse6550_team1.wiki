@@ -54,14 +54,26 @@ Enhancing Interactivity: Implement more detailed animations, transitions, and in
 * **Early Validation:** Allows stakeholders to give feedback on the layout and functionality early in the design process.
 * **Clear Communication:** Ensures developers, designers, and team members have a shared understanding of the interface.
 * **Iterative Design:** Enables quick changes and iterations without needing detailed designs early on.
+
 ## Low-fidelity diagram:
-[Figma link ](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&node-type=canvas&t=0V2kJtHunxcsGLMp-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
 
-![Screenshot (17)](https://github.com/user-attachments/assets/57e1d86a-525e-4312-90c5-e66b8cff2337)
+Figma link
+```
+https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0
+```
 
-
+![image](https://github.com/user-attachments/assets/98a4310c-ad0b-4512-bf63-fe38eb2c5303)
 
 # Infrastructure Design
 
-![image](https://github.com/user-attachments/assets/2eb7d57a-0bb3-40de-99e4-f8e34bbc8510)
+![image](https://github.com/user-attachments/assets/ac180e5b-2a4b-45f5-bd73-1e4b8bf7c736)
+
+# Architecture Diagram
+
+Figma link
+```
+https://www.figma.com/design/dIbZfW0tBjoGv3Lnm6TnH4/Architecture-Diagram?node-id=0-1&node-type=canvas
+```
+
+![image](https://github.com/user-attachments/assets/74313222-0c28-4348-98a0-99fb1e8a0b70)
 
