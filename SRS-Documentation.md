@@ -7,22 +7,7 @@ Prepared by
 
 | Name           | Student # | E-mail                  |
 |----------------|-----------|-------------------------|
-|   Adina, Surya Siva Veera Bhadra Rao  | 008785446 | 008785446@coyote.csusb.edu|
-|  Aenala, Sai Vigneshwar Reddy  | 008784796 | 008784796@coyote.csusb.edu|
-|   Ajjada, Jagadeesh | 008456715 | 008456715@coyote.csusb.edu|
-|   Ashbaugh, Logan | 007247156 | 007247156@coyote.csusb.edu |
-|   Bandaru, Dinesh | 008772420 | 008772420@coyote.csusb.edu |
-|   Bandaru, Vamsi Krishna | 008771055 |008771055@coyote.csusb.edu |
-|   Bandi, Bhavya Sree | 008445808 | 008445808@coyote.csusb.edu |
-|   Bokka, Sai Ritvik  | 008778413 |008778413@coyote.csusb.edu |
-|   Chanda, Sai Mani Raj  | 008735877 |008735877@coyote.csusb.edu |
 |   Chapala, Dinesh | 008447160 | 008447160@coyote.csusb.edu|
-|   Clement, Michael Glenn | 005514726 | 005514726@coyote.csusb.edu |
-|   Craig, Andrew Ryan| 007104559 | 007104559@coyote.csusb.edu> |
-|   Dabhi, Jenil Pravinbhai | 008744860 |008744860@coyote.csusb.edu |
-|   Dendukuri, Ahlad | 008471860 | 008471860@coyote.csusb.edu |
-|   Devarapalli, Tejaswiramireddy | 008481142 |008481142@coyote.csusb.edu |
-
 
 **Instructor:** - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
 
