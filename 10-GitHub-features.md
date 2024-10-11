@@ -135,6 +135,8 @@ Pull Requests allow for peer review and collaboration on code changes before mer
 
 ### Setup
 1. Go to the Pull Requests tab in your repository.
+![Screenshot 2024-10-10 220351](https://github.com/user-attachments/assets/2a92dbae-2c11-4416-82dc-643dc67e68d9)
+
 1. Click New Pull Request and select the branch to merge from.
 1. Review code and request approval from peers.
 
