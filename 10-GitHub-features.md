@@ -136,6 +136,7 @@ Pull Requests allow for peer review and collaboration on code changes before mer
 ### Setup
 1. Go to the Pull Requests tab in your repository.
 1. Click New Pull Request and select the branch to merge from.
+     https://1drv.ms/i/c/b795ea24b5c6a7e7/EV02dANJFqhAlmcWxKRsGYMB6tBy016A9FyJ31bQ_ljydw?e=wHNg1W
 1. Review code and request approval from peers.
 
            https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/pulls
