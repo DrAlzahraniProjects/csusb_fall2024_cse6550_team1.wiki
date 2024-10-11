@@ -1,5 +1,5 @@
 # Contents
-
+LangChain is a framework that simplifies building applications using large language models by integrating them with external data, tools, and APIs. It allows for modular development, enabling tasks like data retrieval, summarization, and question-answering.
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/LangChain#installation)
 2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/LangChain#configuration)
 3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/LangChain#implementation)
