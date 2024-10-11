@@ -16,6 +16,11 @@ Further installation instructions can be found on the [LangChain](https://python
 ```
 python -m ensurepip --upgrade
 ```
+2.Setup the virtual environment `venv` that is required
+```
+python -m venv chatbot-env
+chatbot-env\Scripts\activate
+```
 
 # Configuration
 
