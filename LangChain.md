@@ -12,6 +12,10 @@ Further installation instructions can be found on the [LangChain](https://python
 * Python 3.8 or later
 * pip (Python package manager)
 ## Installation Steps
+1.Check whether the python is added to path 
+```
+python -m ensurepip --upgrade
+```
 
 # Configuration
 
