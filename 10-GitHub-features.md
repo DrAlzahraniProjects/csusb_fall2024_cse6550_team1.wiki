@@ -120,6 +120,8 @@ GitHub Issues allow for task creation, assignment, and tracking of project progr
 ### Setup
 1. Navigate to the Issues tab in your repository.
 1. Click New Issue to create a task.
+![Screenshot 2024-10-10 221807](https://github.com/user-attachments/assets/024000ba-da9c-4f4c-860c-af409f7bc82b)
+
 1. Use labels, milestones, and assignees to manage tasks.
 
           https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/issues
@@ -135,9 +137,9 @@ Pull Requests allow for peer review and collaboration on code changes before mer
 
 ### Setup
 1. Go to the Pull Requests tab in your repository.
+1. Click New Pull Request and select the branch to merge from.
 ![Screenshot 2024-10-10 220351](https://github.com/user-attachments/assets/2a92dbae-2c11-4416-82dc-643dc67e68d9)
 
-1. Click New Pull Request and select the branch to merge from.
 1. Review code and request approval from peers.
 
            https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/pulls
