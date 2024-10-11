@@ -34,6 +34,8 @@ The Wiki feature is used for documenting project-related information like Softwa
 ### Setup
 1. Go to the Wiki tab in your repository.
 1. Create a new Wiki page and structure your content using Markdown.
+![Screenshot 2024-10-10 225818](https://github.com/user-attachments/assets/dbb5885a-aea9-43b9-a2d3-e93c49c67807)
+
 1. Organize the documentation into sections such as SRS, architecture, and low-fidelity prototypes.
 
             https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki
