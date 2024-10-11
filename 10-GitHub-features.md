@@ -111,7 +111,9 @@ GitHub Discussions is a forum-like feature that helps teams and communities enga
 
 ### Setup
 1. Go to the Discussions tab in your repository.
-1. Enable Discussions if not already active.
+1. Enable Discussions if already active.
+![Screenshot 2024-10-10 231316](https://github.com/user-attachments/assets/691c312e-32c6-4f5d-b33c-4edc66c47cd2)
+
 1. Create categories and organize discussions accordingly.
 
          https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/discussions
