@@ -91,9 +91,14 @@ GitHub Projects provides Kanban-style boards to manage tasks, track progress, an
 ### Setup
 1. Navigate to the Projects tab in your repository.
 1. Create a new project board.
+![Screenshot 2024-10-10 230845](https://github.com/user-attachments/assets/4ff99f23-1812-4b68-8d31-0c90f9c7fe74)
+
 1. Add columns (e.g., To Do, In Progress, Done) and assign tasks to each column.
 
          https://github.com/orgs/DrAlzahraniProjects/projects/2
+
+![Screenshot 2024-10-10 230829](https://github.com/user-attachments/assets/210da549-218a-40cb-8623-9be664890f6d)
+
 
 ### Usage
 * Use boards to track the status of tasks and milestones.
