@@ -11,9 +11,9 @@
 To set up Streamlit in a Docker container, create a Dockerfile with these steps:
 * Add Python Packages and Requirements
 
-Start by copying the requirements.txt file to the container and installing the required Python packages:
+Start by copying the `requirements.txt` file to the container and installing the required Python packages:
 
-`COPY requirements.txt /app/requirements.txt`
+```COPY requirements.txt /app/requirements.txt```
 
 `RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y`
 
