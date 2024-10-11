@@ -7,6 +7,11 @@ LangChain is a framework that simplifies building applications using large langu
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/LangChain#troubleshooting)
 
 # Installation
+Further installation instructions can be found on the [LangChain](https://python.langchain.com/v0.1/docs/get_started/installation/)
+## Prerequisites
+* Python 3.8 or later
+* pip (Python package manager)
+## Installation Steps
 
 # Configuration
 
