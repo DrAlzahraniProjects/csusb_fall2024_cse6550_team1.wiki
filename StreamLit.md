@@ -9,38 +9,111 @@
 # Installation
 ## Inside the Dockerfile
 To set up Streamlit in a Docker container, create a Dockerfile with these steps:
-* Add Python Packages and Requirements
+* ### Add Python Packages and Requirements
 
 Start by copying the `requirements.txt` file to the container and installing the required Python packages:
 
-```COPY requirements.txt /app/requirements.txt```
+```
+COPY requirements.txt /app/requirements.txt
 
-`RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y`
+RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
+```
 
-* Streamlit Server Setup
+* ### Streamlit Server Setup
 
 Set up environment variables for running the Streamlit server, customizing the URL path and port as needed:
-`ENV STREAMLIT_SERVER_BASEURLPATH=/team1`
+```
+ENV STREAMLIT_SERVER_BASEURLPATH=/team1
 
-`ENV STREAMLIT_SERVER_PORT=5001`
+ENV STREAMLIT_SERVER_PORT=5001
+```
 
-* Run Streamlit Application
+* ### Run Streamlit Application
+Expose the port that Streamlit will run on
+
+```
+# Streamlit port
+EXPOSE 5001
+```
 
 Define the command to run the Streamlit app on startup:
 
-`ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH`
+```
+ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH
 
-`ENTRYPOINT ["python"]`
+ENTRYPOINT ["python"]
 
-`CMD ["app.py"]`
+CMD ["app.py"]
+```
+Once running, the app will be accessible at:
 
-
-
+* http://localhost:5001/team1 
+*  http://127.0.0.1:5001/team1
 
 # Configuration
+* ###  Add CSS for Styling
+
+To add custom styling, load the `style.css` file within `app.p`y:
+```
+ def load_css(file_name):
+        try:
+            with open(file_name) as f:
+                st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
+        except FileNotFoundError:
+            st.error(f"css file '{file_name}' not found.")
+
+    # Load the CSS file
+    load_css("assets/style.css")
+```
 
 # Implementation
+
+* ### Import Streamlit and Other Packages
+
+Import Streamlit and other necessary libraries in `app.py`:
+
+```
+import streamlit as st
+import os
+import subprocess
+from RAG import *
+```
 
 # Usage
 
 # Troubleshooting
+Here are some common issues and solutions:
+## 1. Port Conflicts
+* **Symptom:** You get an error indicating the port is already in use.
+* **Solution:** Change the port by updating the Dockerfile’s port setting or using the command line when starting the container:
+``` 
+docker run -p 5002:5001 <your_image>
+```
+## 2. Environment Path Issues
+* **Symptom:** Streamlit can’t find installed libraries, even though they’re in the container.
+* **Solution:** Ensure the environment’s bin directory is correctly added to the PATH in your Dockerfile.
+```
+ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH
+```
+## 3. Application Fails to Start
+* **Symptom:** The app crashes immediately upon running.
+* **Solution:** Check the following:
+> * Ensure `requirements.txt` includes all necessary packages, including Streamlit.
+> * Verify any syntax errors in `app.py`.
+> * Use `docker logs <container_id>` to view logs and identify the issue.
+## 4. Access Issues from Web Browser
+* **Symptom:** You can’t access the app at the specified URL.
+* **Solution:**
+>* Confirm that Docker Desktop or Docker Engine is running.
+> *  Verify that you’re accessing the correct port (e.g., `5001`) as configured in the Dockerfile.
+> *  Check that no other applications are using the same port.
+## 5. Application Not Updating Changes
+* **Symptom:** Changes to `app.py` don’t appear when you reload the page.
+* **Solution:** Restart the Docker container to apply changes. Alternatively, use Streamlit’s development mode by running the app locally before pushing updates to the Docker container:
+```
+streamlit run app.py
+```
+## 6.Style and Formatting Issues
+* **Symptom:** CSS styling or themes are not applying as expected.
+* **Solution:** Ensure that the CSS file is in the correct path and loaded with st.markdown. Use absolute paths if necessary.
+
