@@ -48,7 +48,7 @@ CMD ["app.py"]
 Once running, the app will be accessible at:
 
 * http://localhost:5001/team1 
-*  http://127.0.0.1:5001/team1
+* http://127.0.0.1:5001/team1
 
 # Configuration
 * ###  Add CSS for Styling
@@ -80,6 +80,21 @@ from RAG import *
 ```
 
 # Usage
+## 1. Starting the Application
+Run the Docker container containing your Streamlit app, and it should automatically launch the application on the specified port (e.g., `5001`). You can access it via:
+* `http://localhost:5001/team1 `
+* `http://127.0.0.1:5001/team1`
+## Interacting with the Chatbot:
+Users can enter questions and receive responses from the chatbot, navigating through the app's features.
+Here are some basic widgets and elements commonly used in Streamlit:
+
+*  Sidebar for chat history and statistics
+ `st.sidebar.title("10 Statistics Reports")`
+* Handle user input
+`st.chat_input("Message Team1 support chatbot")`
+*  Display statistics in the sidebar
+ `st.sidebar.write(stat)`
+
 
 # Troubleshooting
 Here are some common issues and solutions:
