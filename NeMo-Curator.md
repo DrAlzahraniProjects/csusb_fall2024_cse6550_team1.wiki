@@ -55,3 +55,13 @@ RUN pip install -qU nemo-curator
 # Implementation
 
 # Usage
+
+# Troubleshooting
+
+### Maximum recursion depth exceeded error
+1. Check for conflicts of the `pydantic` package with MistralAI
+2. Try installing a earlier version of Pydantic via `requirements.txt` 
+     * Add `pydantic==1.0` to `requirements.txt`
+     * Build Docker image
+3. If conflict still exists install newer version of Pydantic
+     * i.e. Add `pydantic==2.5.2` to `requirements.txt`
