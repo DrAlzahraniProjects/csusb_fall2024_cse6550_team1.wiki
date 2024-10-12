@@ -79,7 +79,7 @@
 * The server is rejecting WebSocket requests that come from origins other than the expected one
 * This is a form of protection against Cross-Site WebSocket Hijacking (CSWSH), ensuring that only WebSocket requests from allowed origins can establish a connection
 
-5. Response from the server for the original request 
+5. Original request response
 
 ![Screenshot 2024-10-12 010234](https://github.com/user-attachments/assets/c25654bb-461d-4410-9298-50e33f976e87)
 
