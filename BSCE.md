@@ -69,7 +69,7 @@
 3. In the Repeater tab, changed the Origin header to another domain, changed cookie header, Changed the value of Sec-WebSocket-Key, Removed Sec-WebSocket-Protocol header
 * To perform the test, send the request and observe if the connection upgrade is successful or if the server denies the request
 
-![Screenshot 2024-10-12 010136](https://github.com/user-attachments/assets/cdd62caf-5bb4-450d-a60b-e53861d405f4)
+![Screenshot 2024-10-12 010136](https://github.com/user-attachments/assets/7b26ebd1-4d76-4e4a-81f6-f2304d1b7924)
 
 4. Response from the server will be displayed at the right side
 
