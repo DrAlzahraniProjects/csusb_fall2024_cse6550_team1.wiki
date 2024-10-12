@@ -68,7 +68,7 @@ To add custom styling, load the `style.css` file within `app.p`y:
 
 # Implementation
 
-* ### Import Streamlit and Other Packages
+* ## Import Streamlit and Other Packages
 
 Import Streamlit and other necessary libraries in `app.py`:
 
@@ -78,7 +78,72 @@ import os
 import subprocess
 from RAG import *
 ```
+* ## Define the Main Application Logic
 
+The main application logic is encapsulated within the `main()` function, which sets up the Streamlit interface, loads custom CSS, handles user input, and displays responses.
+* ## Load Custom CSS
+
+The `load_css()` function loads an external CSS file (`assets/style.css`) to style the chatbot's appearance. This enhances UI elements and customizes button styles.
+```
+def load_css(file_name):
+    try:
+        with open(file_name) as f:
+            st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
+    except FileNotFoundError:
+        st.error(f"CSS file '{file_name}' not found.")
+```
+* ## Interface Design with Streamlit Widgets
+* ### Headers and Layout
+Streamlit containers are used to define the chatbot’s title and layout. Additionally, custom CSS is added for styling assistant and feedback messages:
+```
+header = st.container()
+header.write("""<div class='chat-title'>Team 1 Support Chatbot</div>""", unsafe_allow_html=True)
+header.write("""<div class='fixed-header'/>""", unsafe_allow_html=True)
+```
+* ### Sidebar for Statistics
+A sidebar shows various statistics related to the chatbot’s performance, such as user engagement metrics and accuracy rate:
+```
+st.sidebar.title("10 Statistics Reports")
+statistics = [
+    "Number of questions", "Number of correct answers", "Number of incorrect answers",
+    "User engagement metrics", "Response time analysis", "Accuracy rate",
+    "Common topics or keywords", "User satisfaction ratings", "Improvement over time",
+    "Feedback summary", "Statistics per day and overall"
+]
+for stat in statistics:
+    st.sidebar.write(stat)
+```
+* ### User Input and Assistant Response Handling
+User messages are input using the Streamlit `st.chat_input` widget, which stores messages in `st.session_state` to enable persistent storage across reruns. The chatbot retrieves the response through the `query_rag` function and displays it alongside user messages:
+```
+if prompt := st.chat_input("Message Team1 support chatbot"):
+    st.session_state.messages.append({"role": "user", "content": prompt})
+    response_placeholder = st.empty()
+    with response_placeholder.container():
+        with st.spinner('Generating Response'):
+            answer = query_rag(prompt)
+        st.session_state.messages.append({"role": "assistant", "content": answer})
+        response_placeholder.markdown(f"<div class='assistant-message'>{answer}</div>", unsafe_allow_html=True)
+```
+* ### Feedback Functionality
+Each response includes "like" and "dislike" feedback buttons to gather user sentiment on assistant messages. This feature uses `handle_feedback()` to update message feedback in `st.session_state`:
+```
+def handle_feedback(message_index, feedback_type):
+    if feedback_type == "like":
+        st.session_state.messages[message_index]["feedback"] = "like"
+    elif feedback_type == "dislike":
+        st.session_state.messages[message_index]["feedback"] = "dislike"
+```
+* ### App Execution and Environment Check
+Finally, the main function runs the Streamlit app with a specified server configuration. The environment variable `STREAMLIT_RUNNING` ensures that only a single instance is initiated, and a specified port and server address are set for deployment:
+```
+if __name__ == "__main__":
+    if os.environ.get("STREAMLIT_RUNNING") == "1":
+        main()
+    else:
+        os.environ["STREAMLIT_RUNNING"] = "1"
+        subprocess.run(["streamlit", "run", __file__, "--server.port=5001", "--server.address=0.0.0.0", "--server.baseUrlPath=/team1"])
+```
 # Usage
 ## 1. Starting the Application
 Run the Docker container containing your Streamlit app, and it should automatically launch the application on the specified port (e.g., `5001`). You can access it via:
