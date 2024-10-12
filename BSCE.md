@@ -81,11 +81,7 @@
 
 
 # Troubleshooting
-1. ### Traffic Not Captured
-   * Verify browser proxy settings `127.0.0.1:8080`.
-   * Ensure Burp's "Intercept" is enabled.
-   * Check if the Burp CA certificate is installed.
-2. ### Unable to Launch Burp Suite
+1. ### Unable to Launch Burp Suite
    * Verify Java is installed.
    ```bash
    java -version
