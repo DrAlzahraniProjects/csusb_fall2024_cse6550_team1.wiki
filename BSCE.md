@@ -16,14 +16,6 @@
    Run the installer script to set up Burp Suite.
    ```bash
    burpsuite_community_installer.sh
-3. ### Move Burp Suite to Applications
-   Move Burp Suite to the Applications folder.
-   ```bash
-   mv /path/to/downloaded/BurpSuite /Applications/
-4. ### Delete Installer
-   Remove the installer file.
-   ```bash
-   rm burpsuite_community_installer.sh
 # Configuration
 ## Launch Burp Suite
 1.  Launch Burp Suite from the Applications folder and choose "Temporary Project" from the Startup Wizard, then click "Next." 
@@ -33,54 +25,59 @@
 
 <img width="1428" alt="Screenshot 2024-10-04 at 12 55 57 PM" src="https://github.com/user-attachments/assets/5869103d-605b-42b4-b6ca-107f742bfba7">
 
-## Setting Up the Proxy
-1. Go to the Proxy tab in Burp Suite, ensure that Intercept is On
-<img width="1427" alt="Screenshot 2024-10-04 at 1 09 25 PM" src="https://github.com/user-attachments/assets/b980471b-3252-4a86-9813-67a368da115d">
+3. Select the proxy tab and turn on intercept, to intercept the HTTP request as you load the page
 
-2. Under the Options tab, verify the proxy listener is set to 127.0.0.1:8080 to capture traffic between your browser and the web server. This enables Burp Suite to intercept and modify HTTP/HTTPS requests.
-<img width="1427" alt="Screenshot 2024-10-04 at 1 10 13 PM" src="https://github.com/user-attachments/assets/56ba0887-3ba1-4c5e-9bff-5f0c9558c2d0">
+![Screenshot 2024-10-12 002816](https://github.com/user-attachments/assets/76a33e91-c82f-422d-aff2-0cc5ed490ce2)
 
-## Configuring Browser Proxy
-1. Open your browser's proxy settings and configure the HTTP Proxy to 127.0.0.1 and Port to 8080.
-<img width="1426" alt="Screenshot 2024-10-04 at 1 16 42 PM" src="https://github.com/user-attachments/assets/b4857733-cbc9-4bc2-8062-ff5619ecc104"> 
-<img width="1424" alt="Screenshot 2024-10-04 at 5 51 02 PM" src="https://github.com/user-attachments/assets/8a996430-1da9-43bd-82a4-b451dc4fe363">
 
 # Implementation
-## Installing Burp's CA Certificate
-1. Download the Burp CA Certificate from the Proxy tab in Burp Suite
-<img width="1432" alt="Screenshot 2024-10-04 at 9 15 00 PM" src="https://github.com/user-attachments/assets/11fce5ba-e4d4-4cc4-896a-6e05f7de210d">
+## Capturing HTTP Requests
+1. click on the open browser inside the proxy tab
+![Screenshot 2024-10-12 002845](https://github.com/user-attachments/assets/9a757d1d-bbba-4d06-92d3-2070577ee74a)
 
-2. Download certificate in DER format
+2. In burp browser search with the team project url
 
-<img width="1432" alt="Screenshot 2024-10-04 at 9 18 45 PM" src="https://github.com/user-attachments/assets/fd6ae1b5-5f09-40ae-a077-6cccb380c1a6"><br>
+![Screenshot 2024-10-12 002927](https://github.com/user-attachments/assets/000dd012-096a-43d9-af9a-222cd2c8a6c2)
 
-3. install it in your browser's certificate manager<br>
 
-<img width="1353" alt="Screenshot 2024-10-04 at 9 34 25 PM" src="https://github.com/user-attachments/assets/c9c455cb-c095-468c-bf32-00b37c9fa4fa"><br>
+3. Burp Suite intercepted the HTTP requests
 
-* In the Authorities tab, click Import, select the downloaded Burp CA Certificate, and choose Trust this certificate for identifying websites.<br>
+![Screenshot 2024-10-12 002940](https://github.com/user-attachments/assets/836380e5-84d9-4628-91a8-96ca16b93e58)
 
-<img width="1353" alt="Screenshot 2024-10-04 at 9 38 18 PM" src="https://github.com/user-attachments/assets/3f4aef55-d7fc-4b0e-9906-a676b9d8b1f6">
+4. Click Forward to allow the requests to pass through while monitoring the traffic and select http history option
+
+![Screenshot 2024-10-12 003439](https://github.com/user-attachments/assets/9dc859d6-3490-4807-ad47-255941c5430f)
+
 
 
 # Usage
-## Intercept HTTP Requests
-1. Navigate to a vulnerable website. we have used an website www.dvwa.co.uk for sample vulnerable check.
-2. View Intercepted Requests
-* In Burp Suite, confirm the Proxy tab is active. Select the Intercept sub-tab. You should see a list of intercepted HTTP requests.
-<img width="1353" alt="Screenshot 2024-10-04 at 9 40 13 PM" src="https://github.com/user-attachments/assets/c7b46512-4e7f-4fdd-8e53-0f7d9a8ab7c9">
+## Using Repeater for Testing
+1. Selected WebSocket request to test for vulnerabilities in a WebSocket request, send this to repeater and view the request in the repeater tab
 
-## Send Requests to the Repeater
-1. Select an intercepted HTTP request in the Proxy tab, right-click to choose Send to Repeater, then view and modify the request in the Repeater tab for further analysis.
-<img width="1353" alt="Screenshot 2024-10-04 at 9 42 00 PM" src="https://github.com/user-attachments/assets/32078999-2b3c-48b5-bbc0-4361ad08f2b0">
+![Screenshot 2024-10-12 005241](https://github.com/user-attachments/assets/689873b2-2b34-42b6-9a70-355831b35372)
 
-## Modifying and Resending a Request
-1. In the Repeater tab, locate the HTTP request to modify. Adjust parameters, headers, or the HTTP method as needed
-<img width="1353" alt="Screenshot 2024-10-04 at 9 43 09 PM" src="https://github.com/user-attachments/assets/8a1e6b8d-8fd2-4d75-81d4-d652f7ac3ace"><br>
 
-2. After making your modifications, click the Send button located on the right side of the request panel. The server's response will appear in the Response section, showing the status code, headers, and body.<br>
+* The request is attempting to upgrade the connection to a WebSocket.
+* We focus on testing how the server responds to unexpected modifications in Host, Connection, Sec-WebSocket-Key, Sec-WebSocket-Version and Origin
 
-<img width="1353" alt="Screenshot 2024-10-04 at 9 45 44 PM" src="https://github.com/user-attachments/assets/0ea52e95-82ca-4f21-b1bc-ecb70ed0e3f5"><br>
+
+2. View Request in repeater tab
+
+![Screenshot 2024-10-12 010039](https://github.com/user-attachments/assets/6e283942-976c-4fba-acfc-fcdf2f06f03e)
+
+
+3. In the Repeater tab, changed the Origin header to another domain, changed cookie header, Changed the value of Sec-WebSocket-Key, Removed Sec-WebSocket-Protocol header
+* To perform the test, send the request and observe if the connection upgrade is successful or if the server denies the request
+
+![Screenshot 2024-10-12 010136](https://github.com/user-attachments/assets/cdd62caf-5bb4-450d-a60b-e53861d405f4)
+
+4. Response from the server will be displayed at the right side
+
+![Screenshot 2024-10-12 005857](https://github.com/user-attachments/assets/c45389cc-463d-4b2a-9c57-642805dda3e7)
+
+* The response we received is "Cross origin websockets not allowed", indicates that the server has protection mechanisms in place to prevent Cross-Origin WebSocket connections. It prevents WebSocket connections from unauthorized origins.
+* The server is rejecting WebSocket requests that come from origins other than the expected one (in this case, http://evil.com is considered unauthorized).
+* This is a form of protection against Cross-Site WebSocket Hijacking (CSWSH), ensuring that only WebSocket requests from allowed origins can establish a connection.
 
 
 # Troubleshooting
