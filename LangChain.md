@@ -28,7 +28,8 @@ import os
 os.environ["MISTRALAI_API_KEY"] = "your_mistralai_api_key"
 print("MistralAI API key configured.")
 ```
-![image](https://github.com/user-attachments/assets/a76c0f15-a4f0-41fd-8efe-ff822ab5cbca)
+![image](https://github.com/user-attachments/assets/d75586c2-b7dd-4211-a49d-e0ff08bee563)
+
 ## Step 2: Set Up Milvus Connection
 Configure a connection to Milvus, which will serve as the vector database:
 ```
@@ -47,8 +48,8 @@ def configure_milvus_connection(uri: str = MILVUS_URI):
 
 
 # Implementation
-Creating a Milvus Collection and Inserting Data
-To store vectors in Milvus, create a collection and insert vectors:
+## Example:Creating a Milvus Collection and Inserting Data
+* To store vectors in Milvus, create a collection and insert vectors:
 ```
 from pymilvus import Collection, FieldSchema, CollectionSchema, DataType
 
@@ -67,8 +68,8 @@ import numpy as np
 vectors = np.random.random((1000, 128)).tolist()  # Example vector data
 
 # Insert into the collection
-1. collection.insert([vectors])
-print("Data inserted into Milvus collection.")
+ collection.insert([vectors])
+ print("Data inserted into Milvus collection.")
 ```
 ![image](https://github.com/user-attachments/assets/f9254f66-68c6-4635-be04-d1557dd233ff)
 
