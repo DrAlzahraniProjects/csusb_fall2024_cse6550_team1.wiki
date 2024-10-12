@@ -15,7 +15,8 @@ Further installation instructions can be found on the [LangChain](https://python
 ```
 pip install langchain
 ```
-![image](https://github.com/user-attachments/assets/7e2910a2-8b86-4568-b731-d959b30f2efc)
+![image](https://github.com/user-attachments/assets/4ab39599-e271-499e-a730-5b023b4afa90)
+
 
 
 # Configuration
