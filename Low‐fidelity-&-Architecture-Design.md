@@ -70,7 +70,7 @@ https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-f
 
 # Architecture Diagram
 
-https://www.figma.com/design/hyUd6mPOT4oZKEF1ToqEgl/architectural-diagrams?node-id=0-1&t=vn2oxoFvg57kB4jX-1
+[Figma link ](https://www.figma.com/design/hyUd6mPOT4oZKEF1ToqEgl/architectural-diagrams?node-id=0-1&t=vn2oxoFvg57kB4jX-1)
 
 ![Screenshot (39)](https://github.com/user-attachments/assets/4ed9bb5a-d126-44e3-ada4-822f059d87ee)
 
