@@ -18,6 +18,8 @@ COPY requirements.txt /app/requirements.txt
 
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
+<img width="1052" alt="Screenshot 2024-10-13 at 4 50 15 PM" src="https://github.com/user-attachments/assets/1b8d7993-8842-4e57-a8e8-d46ecfd18409">
+
 
 * ### Streamlit Server Setup
 
@@ -44,7 +46,10 @@ ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH
 ENTRYPOINT ["python"]
 
 CMD ["app.py"]
+
 ```
+<img width="1087" alt="Screenshot 2024-10-13 at 4 52 43 PM" src="https://github.com/user-attachments/assets/67601053-cb40-46cc-b7a3-843057fc7610">
+
 Once running, the app will be accessible at:
 
 * http://localhost:5001/team1 
