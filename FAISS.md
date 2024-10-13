@@ -12,7 +12,8 @@ FAISS (Facebook AI Similarity Search) is a powerful library for performing effic
 
 # Installation
 
-FAISS is a python library so for installation, first your system should have python installed already and then you need to go to command prompt then use this command "pip install faiss-cpu" it will be added to your pytohon
+FAISS is a python library so for installation, first your system should have python installed already and then you need to go to command prompt then use this command "pip install faiss-cpu" this command is for CPU version for GPU version you can use "pip install faiss-gpu" after these commands the library is ready to be used
+
 
 # Configuration
 
