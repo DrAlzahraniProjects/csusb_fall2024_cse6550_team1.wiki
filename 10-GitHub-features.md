@@ -49,6 +49,9 @@ Copilot Chat provides real-time coding assistance through an interactive chat wi
 1. Install the GitHub Copilot extension in Visual Studio Code.
 1. Enable Copilot Chat under the extension settings.
 1. Use the chat window to interact with Copilot.
+
+![Screenshot 2024-10-14 124854](https://github.com/user-attachments/assets/87aea8b3-0376-40de-ac58-4250dd6bcfe6)
+
 ### Usage
 * Ask questions directly in the Copilot Chat pane.
 * Get real-time coding suggestions, explanations, or debugging help.
