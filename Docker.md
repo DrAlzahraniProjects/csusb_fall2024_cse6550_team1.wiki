@@ -1,4 +1,4 @@
-Welcome to the Docker Wiki Guide. This page covers various topics related to Docker, including installation, configuration, implementation, usage, and troubleshooting. Use the navigation below to jump to the relevant section.
+
 
 ## Table of Contents
 1. [Installation](#installation)
