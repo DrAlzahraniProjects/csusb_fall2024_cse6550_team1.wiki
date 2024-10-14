@@ -136,8 +136,8 @@
 - Start a container:
   ```bash
   docker start <container_id>
+  ![start png](https://github.com/user-attachments/assets/c9b1be74-7b4f-4f1b-9530-493bdfd3bb06)
   ```
-![start png](https://github.com/user-attachments/assets/c9b1be74-7b4f-4f1b-9530-493bdfd3bb06)
 
 - Stop a container:
   ```bash
