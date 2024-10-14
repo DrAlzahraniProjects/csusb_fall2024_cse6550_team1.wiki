@@ -137,24 +137,33 @@
   ```bash
   docker start <container_id>
   ```
+![start png](https://github.com/user-attachments/assets/c9b1be74-7b4f-4f1b-9530-493bdfd3bb06)
+
 - Stop a container:
   ```bash
   docker stop <container_id>
   ```
+![start png](https://github.com/user-attachments/assets/a7fe155d-2920-488c-8380-7da48017ede8)
+
 - Remove a container:
   ```bash
   docker rm <container_id>
   ```
+![start png](https://github.com/user-attachments/assets/d1dea320-dbd7-4492-94a7-28f95144f295)
 
 ### 2. Managing Containers
 - List all containers:
   ```bash
   docker ps -a
   ```
+![start png](https://github.com/user-attachments/assets/6336bbe7-f560-4225-9594-4129e59411bb)
+
 - Inspect a container:
   ```bash
   docker inspect <container_id>
   ```
+![inspect png](https://github.com/user-attachments/assets/fc70bc77-e78b-4f95-8e38-6e0261abf305)
+
 
 ### 3. Connecting Containers
 - Use Docker networks to connect containers. Create a network and connect containers to it:
