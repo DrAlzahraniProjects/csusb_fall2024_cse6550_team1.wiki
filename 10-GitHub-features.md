@@ -75,6 +75,9 @@ GitHub Actions is a CI/CD tool that automates workflows directly in your reposit
 1. Create a .github/workflows directory in your repository.
 1. Define workflows using YAML files.
 1. Set triggers for workflows based on events such as pushes, pull requests, or scheduled tasks.
+
+![Screenshot 2024-10-14 120917](https://github.com/user-attachments/assets/11e1222c-7fba-4869-85e8-8f750070d1bd)
+
 ### Usage
 * Automate tasks like running tests, building code, or deploying applications.
 * Integrate with third-party actions from the GitHub Marketplace.
