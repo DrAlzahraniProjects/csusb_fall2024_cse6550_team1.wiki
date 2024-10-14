@@ -143,20 +143,21 @@
   ```bash
   docker stop <container_id>
   ```
-![start png](https://github.com/user-attachments/assets/a7fe155d-2920-488c-8380-7da48017ede8)
+![stop png](https://github.com/user-attachments/assets/d10525a9-6499-4c05-8295-9b42ba1223de)
 
 - Remove a container:
   ```bash
   docker rm <container_id>
   ```
-![start png](https://github.com/user-attachments/assets/d1dea320-dbd7-4492-94a7-28f95144f295)
+![rm png](https://github.com/user-attachments/assets/cfa0ddca-7721-4656-9e7d-e59f1ae5f114)
 
 ### 2. Managing Containers
 - List all containers:
   ```bash
   docker ps -a
   ```
-![start png](https://github.com/user-attachments/assets/6336bbe7-f560-4225-9594-4129e59411bb)
+![ps png](https://github.com/user-attachments/assets/ad3c8122-2cca-4c5e-925e-e08d9b25fd6c)
+
 
 - Inspect a container:
   ```bash
