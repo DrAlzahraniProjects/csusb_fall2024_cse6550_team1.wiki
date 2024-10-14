@@ -32,6 +32,9 @@ Zed attack proxy(ZAP) is world's most widely used free and open-source security 
 * You'll see two variants for Mac OS and choose whichever suits your system.
   * Windows(64) Installer
   * Windows(32) Installer
+
+![Screenshot 2024-10-14 120342](https://github.com/user-attachments/assets/cdc87565-2fba-441b-a9fd-8a1c69ea163c)
+
 * Click the download button to download an executable file like ZAP_Version_windows`.exe.`
 * After the completion of download navigate to downloads folder double click on the `.exe` file.
 * You can see the ZAP preparing install4Wizard for setup process.
