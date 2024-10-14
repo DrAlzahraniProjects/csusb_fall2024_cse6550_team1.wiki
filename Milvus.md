@@ -50,8 +50,13 @@
    <img width="1710" alt="Screenshot 2024-10-11 at 8 36 53 PM" src="https://github.com/user-attachments/assets/5f786fd9-b2f9-42e0-a61c-d5bec443f5d5">
 ## Step 2: Removing and Restarting the Milvus Container
 * Ensure you remove the current container and restart it to apply the changes. Run the following commands:
-     docker-compose down
-     docker-compose up -d
+
+      docker-compose down
+   <img width="1703" alt="Screenshot 2024-10-11 at 8 12 30 PM" src="https://github.com/user-attachments/assets/05b0d54b-b01f-41ef-a0c4-badf28d902bc">
+
+      docker-compose up -d
+   <img width="1709" alt="Screenshot 2024-10-11 at 8 13 07 PM" src="https://github.com/user-attachments/assets/cc956a89-8a70-4fbd-b07c-8331eab79e4c">
+
 # Implementation
 
 # Usage
