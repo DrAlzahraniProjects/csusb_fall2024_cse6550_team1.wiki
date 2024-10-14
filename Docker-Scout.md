@@ -62,11 +62,14 @@ Docker Scout is a powerful tool for enhancing container security and managing th
   - Docker Scout can be integrated with Docker Desktop, Docker Hub, the Docker CLI, and the Docker Scout Dashboard.
   - It also facilitates integrations with third-party systems, such as container registries and CI platforms.
 
+
 # Usage
 ## **CLI Commands**:
   - Use the CLI documentation available in the repository to learn about Docker Scout commands.
 ## **Dashboard**:
   - The web interface for Docker Scout provides a comprehensive view of your image analysis.
+<img width="962" alt="Screenshot 2024-10-14 133539" src="https://github.com/user-attachments/assets/f4c7d856-110d-4ed3-9aa5-8b586dff9061">
+<img width="960" alt="Screenshot 2024-10-14 134622" src="https://github.com/user-attachments/assets/cf342850-b176-452a-942a-39fa9bab2bfe">
 
 # Troubleshooting
 ## **Common Issues**:
