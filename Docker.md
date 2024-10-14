@@ -139,31 +139,31 @@
   ```
  ![start png](https://github.com/user-attachments/assets/e61ea4b0-666c-4e4f-a676-6be89c576e60)
 
-- Stop a container:
+ Stop a container:
   ```bash
   docker stop <container_id>
   ```
-![stop png](https://github.com/user-attachments/assets/d10525a9-6499-4c05-8295-9b42ba1223de)
+ ![stop png](https://github.com/user-attachments/assets/d10525a9-6499-4c05-8295-9b42ba1223de)
 
-- Remove a container:
+ Remove a container:
   ```bash
   docker rm <container_id>
   ```![start png](https://github.com/user-attachments/assets/c9b1be74-7b4f-4f1b-9530-493bdfd3bb06)
-![rm png](https://github.com/user-attachments/assets/cfa0ddca-7721-4656-9e7d-e59f1ae5f114)
+ ![rm png](https://github.com/user-attachments/assets/cfa0ddca-7721-4656-9e7d-e59f1ae5f114)
 
 ### 2. Managing Containers
-- List all containers:
+ List all containers:
   ```bash
   docker ps -a
   ```
-![ps png](https://github.com/user-attachments/assets/ad3c8122-2cca-4c5e-925e-e08d9b25fd6c)
+ ![ps png](https://github.com/user-attachments/assets/ad3c8122-2cca-4c5e-925e-e08d9b25fd6c)
 
 
-- Inspect a container:
+ Inspect a container:
   ```bash
   docker inspect <container_id>
   ```
-![inspect png](https://github.com/user-attachments/assets/fc70bc77-e78b-4f95-8e38-6e0261abf305)
+ ![inspect png](https://github.com/user-attachments/assets/fc70bc77-e78b-4f95-8e38-6e0261abf305)
 
 
 ### 3. Connecting Containers
