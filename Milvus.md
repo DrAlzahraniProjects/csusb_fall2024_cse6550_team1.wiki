@@ -64,6 +64,80 @@
       pip install pymilvus
 ## Step 2: Connecting to Milvus and Creating Collections
 
+      from pymilvus import connections, Collection, FieldSchema, CollectionSchema, DataType
+
+      #Establish a connection to Milvus
+      connections.connect("default", host="localhost", port="19530")
+
+      #Define the schema for a collection
+      schema = CollectionSchema([
+      FieldSchema(name="id", dtype=DataType.INT64, is_primary=True),
+      FieldSchema(name="vector", dtype=DataType.FLOAT_VECTOR, dim=128)
+      ])
+
+      #Create a collection
+      collection = Collection(name="example_collection", schema=schema)
+ 
+      #Insert random data into the collection
+      import random
+
+      #Generate 1000 IDs
+     ids = [i for i in range(1000)]
+
+      #Generate 1000 vectors, each with 128 dimensions
+      vectors = [[random.random() for _ in range(128)] for _ in range(1000)]
+
+      #Insert both ids and vectors into the collection
+      collection.insert([ids, vectors])
+
+      print("Data inserted successfully into Milvus.")
+
+   <img width="1014" alt="Screenshot 2024-10-11 at 9 03 05 PM" src="https://github.com/user-attachments/assets/ebaa6969-6987-41e4-820b-8e13af23a1e6">
+
 # Usage
+## Perform Vector Searches in Milvus
+* Once data is inserted into the Milvus collection, you can perform vector similarity searches to find the nearest vectors. Milvus supports various similarity metrics, such as L2 (Euclidean distance), IP (Inner Product), and others.
+
+      from pymilvus import connections, Collection, DataType 
+      import random
+
+      #Establish a connection to Milvus
+      connections.connect("default", host="localhost", port="19530")
+
+      #Load the collection you created earlier
+      collection = Collection("example_collection")
+
+      #Create an index on the 'vector' field of the collection
+      index_params = {
+          "index_type": "IVF_FLAT",  # You can choose other types like IVF_SQ8, HNSW, etc.
+          "metric_type": "L2",  # L2 distance metric for similarity
+          "params": {"nlist": 128}
+      }
+
+      #Build the index
+      collection.create_index(field_name="vector", index_params=index_params)
+
+      #Load the collection into memory
+      collection.load()
+
+      #Define query data for the search (first 10 random vectors)
+      query_data = [[random.random() for _ in range(128)] for _ in range(10)]  # Generate 10  random vectors
+
+      #Perform a similarity search in Milvus
+      search_params = {"metric_type": "L2", "params": {"nprobe": 10}}
+
+      #Search for the top 5 vectors similar to the query data
+      results = collection.search(query_data, "vector", search_params, limit=5)
+ 
+      #Display the search results
+      for i, result in enumerate(results):
+          print(f"Results for query vector {i}:")
+          for match in result:
+              print(f"  - ID: {match.id}, Distance: {match.distance}")
+
+   <img width="1133" alt="Screenshot 2024-10-11 at 9 05 38 PM" src="https://github.com/user-attachments/assets/528823ac-317f-481c-8d19-15dc131e15f9">
+
+   <img width="837" alt="Screenshot 2024-10-11 at 9 05 15 PM" src="https://github.com/user-attachments/assets/b437265b-6bd7-465f-b155-40e0dc556e89">
+
 
 # Troubleshooting
