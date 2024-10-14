@@ -58,6 +58,11 @@
    <img width="1709" alt="Screenshot 2024-10-11 at 8 13 07 PM" src="https://github.com/user-attachments/assets/cc956a89-8a70-4fbd-b07c-8331eab79e4c">
 
 # Implementation
+## Step 1: Install the Milvus Python Client
+* To interact with Milvus programmatically, you need to install the Milvus Python SDK (pymilvus):
+
+      pip install pymilvus
+## Step 2: Connecting to Milvus and Creating Collections
 
 # Usage
 
