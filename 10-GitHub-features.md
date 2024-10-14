@@ -63,8 +63,13 @@ Copilot X is an advanced code completion tool that provides contextual suggestio
 
 ### Setup
 1. Enable Copilot X in your GitHub settings.
+![Screenshot 2024-10-14 124215](https://github.com/user-attachments/assets/15951f0b-3714-404f-bff8-39f771c0c948)
+
 1. Install the GitHub Copilot extension for Visual Studio Code.
 1. Start typing in your code editor, and Copilot X will provide inline suggestions.
+
+![Screenshot 2024-10-14 124150](https://github.com/user-attachments/assets/9c6f898c-e43e-4403-85ad-a65eca20e4cf)
+
 ### Usage
 * Accept or modify suggestions provided by Copilot X.
 * Works seamlessly with various programming languages and frameworks.
