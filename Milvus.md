@@ -41,7 +41,17 @@
    <img width="1709" alt="Screenshot 2024-10-11 at 8 02 56 PM" src="https://github.com/user-attachments/assets/5aa98385-03b9-4623-92fa-000121af0458">
 
 # Configuration
+## Step 1: Customizing millvus environment
+* To customize Milvus settings, you can either modify the docker-compose.yml file or provide environment variables when launching the container.
+* For example, to adjust Milvus's cache capacity, you can update the environment variables in the docker-compose.yml file as shown below:
 
+      #Example environment variable to set cache capacity
+      export MILVUS_CACHE_CAPACITY=16GB
+   <img width="1710" alt="Screenshot 2024-10-11 at 8 36 53 PM" src="https://github.com/user-attachments/assets/5f786fd9-b2f9-42e0-a61c-d5bec443f5d5">
+## Step 2: Removing and Restarting the Milvus Container
+* Ensure you remove the current container and restart it to apply the changes. Run the following commands:
+     docker-compose down
+     docker-compose up -d
 # Implementation
 
 # Usage
