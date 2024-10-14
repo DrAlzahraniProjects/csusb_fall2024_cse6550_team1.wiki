@@ -133,11 +133,11 @@
 
 
 ### 1. Common Commands
-- Start a container:
+ Start a container:
   ```bash
   docker start <container_id>
   ```
-- ![start png](https://github.com/user-attachments/assets/e61ea4b0-666c-4e4f-a676-6be89c576e60)
+ ![start png](https://github.com/user-attachments/assets/e61ea4b0-666c-4e4f-a676-6be89c576e60)
 
 - Stop a container:
   ```bash
