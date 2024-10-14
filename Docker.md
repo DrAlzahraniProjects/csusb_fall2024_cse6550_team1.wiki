@@ -148,7 +148,7 @@
  Remove a container:
   ```bash
   docker rm <container_id>
-  ```![start png](https://github.com/user-attachments/assets/c9b1be74-7b4f-4f1b-9530-493bdfd3bb06)
+  ```
  ![rm png](https://github.com/user-attachments/assets/cfa0ddca-7721-4656-9e7d-e59f1ae5f114)
 
 
