@@ -135,15 +135,15 @@
 ### 1. Common Commands
 - Start a container:
   ```bash
-  docker start container_id
+  docker start <container_id>
   ```
 - Stop a container:
   ```bash
-  docker stop container_id
+  docker stop <container_id>
   ```
 - Remove a container:
   ```bash
-  docker rm container_id
+  docker rm <container_id>
   ```
 
 ### 2. Managing Containers
@@ -153,7 +153,7 @@
   ```
 - Inspect a container:
   ```bash
-  docker inspect container_id
+  docker inspect <container_id>
   ```
 
 ### 3. Connecting Containers
@@ -186,7 +186,7 @@
 ### 2. Debugging
 - Check Docker logs for detailed error information:
   ```bash
-  docker logs container_id
+  docker logs <container_id>
   ```
 
 ### 3. Performance Optimization
@@ -195,7 +195,7 @@
 ### 4. Logs and Monitoring
 - Access container logs using:
   ```bash
-  docker logs container_id
+  docker logs <container_id>
   ```
 - Use monitoring tools like `cAdvisor` or `Prometheus` to monitor container performance.
 
