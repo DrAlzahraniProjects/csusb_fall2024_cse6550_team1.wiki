@@ -141,19 +141,22 @@ Can confirm the docker container running in docker app
   ```bash
   docker start <container_id>
   ```
- ![start png](https://github.com/user-attachments/assets/e61ea4b0-666c-4e4f-a676-6be89c576e60)
+ 
+![start](https://github.com/user-attachments/assets/52aa687a-41a7-46f5-b28e-23303da52110)
 
  Stop a container:
   ```bash
   docker stop <container_id>
   ```
- ![stop png](https://github.com/user-attachments/assets/d10525a9-6499-4c05-8295-9b42ba1223de)
+ 
+![stop](https://github.com/user-attachments/assets/111aded5-5b31-480a-96bc-16cc54755e08)
 
  Remove a container:
   ```bash
   docker rm <container_id>
   ```
- ![rm png](https://github.com/user-attachments/assets/cfa0ddca-7721-4656-9e7d-e59f1ae5f114)
+ 
+![rm](https://github.com/user-attachments/assets/2299ff81-8969-416f-b38a-1579bbb07501)
 
 
 ### Managing Containers
@@ -161,14 +164,16 @@ Can confirm the docker container running in docker app
   ```bash
   docker ps -a
   ```
- ![ps png](https://github.com/user-attachments/assets/ad3c8122-2cca-4c5e-925e-e08d9b25fd6c)
+ 
+![ps](https://github.com/user-attachments/assets/1ba44d7d-1584-49be-9b72-13a197a288ee)
 
 
  Inspect a container:
   ```bash
   docker inspect <container_id>
   ```
- ![inspect png](https://github.com/user-attachments/assets/fc70bc77-e78b-4f95-8e38-6e0261abf305)
+ 
+![inspect](https://github.com/user-attachments/assets/79bb1796-aa82-49e3-acc6-989df4d19bab)
 
 
 ### Connecting Containers
