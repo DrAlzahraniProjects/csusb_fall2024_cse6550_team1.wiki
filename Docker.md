@@ -205,28 +205,29 @@ making the application accessible via http://localhost:5001/team1/
 ## Troubleshooting
 
 
-### 1. Common Issues
-- **Issue:** Docker daemon not starting.
-  - **Solution:** Restart the Docker service:
-    ```bash
-    sudo systemctl restart docker
-    ```
+### Common Issues
+**Issue:** Docker daemon not starting.
+**Solution:** Restart the Docker service:
+```bash
+sudo systemctl restart docker
+```
 
-### 2. Debugging
-- Check Docker logs for detailed error information:
-  ```bash
-  docker logs <container_id>
-  ```
+### Debugging
+Check Docker logs for detailed error information:
+```bash
+docker logs <container_id>
+```
 
-### 3. Performance Optimization
-- Allocate more resources to Docker in the Docker Desktop settings.
+### Performance Optimization
+Allocate more resources to Docker in the Docker Desktop settings.
 
-### 4. Logs and Monitoring
-- Access container logs using:
-  ```bash
-  docker logs <container_id>
-  ```
-- Use monitoring tools like `cAdvisor` or `Prometheus` to monitor container performance.
+### Logs and Monitoring
+Access container logs using:
+```bash
+docker logs <container_id>
+```
+![logs](https://github.com/user-attachments/assets/41c5321d-2b36-4e49-8a8b-6e4210232ae1)
+
 
 
 ---
