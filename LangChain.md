@@ -114,7 +114,7 @@ input_text = "Explain the benefits of using Milvus for vector search."
 response = chain({"text": input_text})
 print("LLM Response:", response["response"])
 ```
-How we actually implemented in the project is listed below
+
 ![fgh](https://github.com/user-attachments/assets/5ece2aee-f7a3-4c31-90d6-deb3ffd4dbbf)
 
 
