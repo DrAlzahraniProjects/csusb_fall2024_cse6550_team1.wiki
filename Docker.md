@@ -98,24 +98,24 @@
 Creating a Dockerfile The Dockerfile defines how your application runs inside a container. Here's an example for a basic Python application:
 ![img png](https://github.com/user-attachments/assets/0ec36163-6904-44b1-a911-8912198519af)
 
-- A `Dockerfile` is a script that contains instructions on how to build a Docker image.
-- Example `Dockerfile` for a Node.js application:
-  ```dockerfile
-  # Use Python as the base image
-  FROM python:3.10-slim
+A `Dockerfile` is a script that contains instructions on how to build a Docker image.
 
-  # Set the working directory in the container
-  WORKDIR /app
+```dockerfile
+ # Use Python as the base image
+ FROM python:3.10-slim
 
-  # Install the dependencies
-  RUN pip install --no-cache-dir -r requirements.txt
+ # Set the working directory in the container
+ WORKDIR /app
 
-  # Streamlit port
-  EXPOSE 5001
+ # Install the dependencies
+ RUN pip install --no-cache-dir -r requirements.txt
 
-  ENTRYPOINT ["python"]
-  CMD ["python", "app.py"]
-  ```
+ # Streamlit port
+ EXPOSE 5001
+
+ ENTRYPOINT ["python"]
+ CMD ["python", "app.py"]
+ ```
 
 Building and Running Containers Build the image:
   ```bash
@@ -132,6 +132,11 @@ Building and Running Containers Build the image:
 
 
 Can confirm the docker container running in docker app
+![DD](https://github.com/user-attachments/assets/ae7a127b-437c-4b1e-8d88-57d4117226ae)
+
+making the application accessible via http://localhost:5001/team1/
+![app](https://github.com/user-attachments/assets/517738c6-dabf-4236-b03c-4eb054b31cb0)
+
 
 
 ---
