@@ -62,6 +62,8 @@ def configure_milvus_connection(uri: str = MILVUS_URI):
     print(f"Connected to Milvus at {uri}")
 ```
 ![yui](https://github.com/user-attachments/assets/bfdccb79-c060-478d-a38a-4087188425d1)
+![image](https://github.com/user-attachments/assets/de4f23e7-4b7f-449f-bcd5-987f510dcc7f)
+
 
 
 
