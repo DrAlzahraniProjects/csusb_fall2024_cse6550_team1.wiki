@@ -114,7 +114,7 @@ A `Dockerfile` is a script that contains instructions on how to build a Docker i
  EXPOSE 5001
 
  ENTRYPOINT ["python"]
- CMD ["python", "app.py"]
+ CMD ["app.py"]
  ```
 
 Building and Running Containers Build the image:
