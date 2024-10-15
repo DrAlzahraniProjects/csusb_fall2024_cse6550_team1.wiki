@@ -185,20 +185,6 @@ making the application accessible via http://localhost:5001/team1/
 ![inspect](https://github.com/user-attachments/assets/79bb1796-aa82-49e3-acc6-989df4d19bab)
 
 
-### Connecting Containers
-- Use Docker networks to connect containers. Create a network and connect containers to it:
-  ```bash
-  docker network create my-network
-  docker network connect my-network container1
-  docker network connect my-network container2
-  ```
-
-### Deploying Applications
-- Deploy a web application using Docker Compose:
-  ```bash
-  docker-compose up -d
-  ```
-
 
 ---
 
