@@ -95,7 +95,7 @@
 
 
 
-### 1. Creating a Dockerfile
+Creating a Dockerfile
 ![img png](https://github.com/user-attachments/assets/0ec36163-6904-44b1-a911-8912198519af)
 
 - A `Dockerfile` is a script that contains instructions on how to build a Docker image.
