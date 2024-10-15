@@ -121,11 +121,15 @@ Building and Running Containers Build the image:
   ```bash
   docker build -t team1_app:latest .
   ```
+  ![build](https://github.com/user-attachments/assets/a16432b0-4b45-4019-b476-7e4f92fc0bca)
+
 
 
   ```bash
   docker run -d -p 5001:5001 team1_app
   ```
+  ![run](https://github.com/user-attachments/assets/fdd83e45-af59-4561-a70e-c327083bf1f5)
+
 
 Can confirm the docker container running in docker app
 
