@@ -23,7 +23,11 @@ pip install transformers
 pip install torch
 ```
 ![wer](https://github.com/user-attachments/assets/7a1ba8f2-c6b1-4d7b-8069-75a868028833)
+
+
 ![ert](https://github.com/user-attachments/assets/1a54831e-45cc-4989-ad31-6f0f6c469a13)
+
+
 ![rty](https://github.com/user-attachments/assets/524811c9-8699-409b-8a9b-9f095840e747)
 
 
