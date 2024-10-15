@@ -132,4 +132,5 @@ Make sure the collection exists and is loaded before performing searches:
 if utility.has_collection("IT_support"):
         print("Collection already exists. Loading existing Vector Store.")
 ```
-![image](https://github.com/user-attachments/assets/2fa6a734-55dc-4fea-ad67-889c643c04b3)
+![image](https://github.com/user-attachments/assets/7652f10d-a900-4d33-80e0-69ffc593384e)
+
