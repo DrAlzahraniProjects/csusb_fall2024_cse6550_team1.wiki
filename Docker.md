@@ -53,39 +53,23 @@ Docker Desktop simplifies Docker installation and management. It is available fo
 
 
 
-### 1. Configuring Docker Network
-- Docker uses a bridge network by default. You can create custom networks to connect containers:
-  ```bash
-  docker network create my-network
-  ```
+### Configuring Docker Network
+Docker uses a bridge network by default. You can create custom networks to connect containers:
+```bash
+docker network create my-network
+```
 
-### 2. Configuring Docker Volumes
-- Docker volumes are used to persist data between container restarts. Create a volume using:
-  ```bash
-  docker volume create my-volume
-  ```
+### Configuring Docker Volumes
+Docker volumes are used to persist data between container restarts. Create a volume using:
+```bash
+docker volume create my-volume
+```
 
-### 3. Environment Variables
-- Pass environment variables to containers using the `-e` option:
-  ```bash
-  docker run -e MY_VARIABLE=value my-container
-  ```
-
-### 4. Docker Compose Configuration
-- Docker Compose uses a YAML file to define multi-container applications.
-- Create a `docker-compose.yml` file with the following structure:
-  ```yaml
-  version: '3'
-  services:
-    web:
-      image: nginx
-      ports:
-        - "80:80"
-    db:
-      image: mysql
-      environment:
-        MYSQL_ROOT_PASSWORD: example
-  ```
+### Environment Variables
+Pass environment variables to containers using the `-e` option:
+```bash
+docker run -e MY_VARIABLE=value my-container
+```
 
 
 
