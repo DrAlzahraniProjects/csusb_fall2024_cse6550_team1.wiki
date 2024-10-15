@@ -12,10 +12,21 @@ Further installation instructions can be found on the [LangChain](https://python
 * Python 3.8 or later
 * pip (Python package manager)
 ## Installation Steps
+* Install Langchain using pip
 ```
 pip install langchain
 ```
-![image](https://github.com/user-attachments/assets/4ab39599-e271-499e-a730-5b023b4afa90)
+![qwe](https://github.com/user-attachments/assets/330c207c-7ad1-4595-befe-bcba78247ba8)
+* Install additional dependencies using pip
+```
+pip install transformers
+pip install torch
+```
+![wer](https://github.com/user-attachments/assets/7a1ba8f2-c6b1-4d7b-8069-75a868028833)
+![ert](https://github.com/user-attachments/assets/1a54831e-45cc-4989-ad31-6f0f6c469a13)
+![rty](https://github.com/user-attachments/assets/524811c9-8699-409b-8a9b-9f095840e747)
+
+
 
 
 
@@ -29,7 +40,8 @@ import os
 os.environ["MISTRALAI_API_KEY"] = "your_mistralai_api_key"
 print("MistralAI API key configured.")
 ```
-![image](https://github.com/user-attachments/assets/d75586c2-b7dd-4211-a49d-e0ff08bee563)
+![tyu](https://github.com/user-attachments/assets/fe8d50ea-63cc-46d2-8071-e50dc8ad6b8c)
+
 
 ## Step 2: Set Up Milvus Connection
 Configure a connection to Milvus, which will serve as the vector database:
@@ -45,7 +57,8 @@ def configure_milvus_connection(uri: str = MILVUS_URI):
     connections.connect("default", uri=uri)
     print(f"Connected to Milvus at {uri}")
 ```
-![image](https://github.com/user-attachments/assets/2994bb6a-389f-4f58-83d4-cbaa7e060179)
+![yui](https://github.com/user-attachments/assets/bfdccb79-c060-478d-a38a-4087188425d1)
+
 
 
 # Implementation
@@ -72,7 +85,8 @@ vectors = np.random.random((1000, 128)).tolist()  # Example vector data
  collection.insert([vectors])
  print("Data inserted into Milvus collection.")
 ```
-![image](https://github.com/user-attachments/assets/f9254f66-68c6-4635-be04-d1557dd233ff)
+![ioa](https://github.com/user-attachments/assets/35cd486f-cca3-4879-8a02-bce5da8879a7)
+
 
 
 # Usage
@@ -97,7 +111,9 @@ response = chain({"text": input_text})
 print("LLM Response:", response["response"])
 ```
 How we actually implemented in the project is listed below
-![image](https://github.com/user-attachments/assets/e1b1293c-0236-41a0-b57b-faf0906eb2b9)
+![fgh](https://github.com/user-attachments/assets/5ece2aee-f7a3-4c31-90d6-deb3ffd4dbbf)
+
+
 
 
 # Troubleshooting
