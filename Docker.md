@@ -13,37 +13,37 @@
 
 
 
-### 1. Installing Docker on Windows
-- Download the Docker Desktop for Windows from the [official website](https://www.docker.com/products/docker-desktop).
-- Run the installer and follow the on-screen instructions.
-- After installation, verify Docker is working by opening a command prompt and typing:
-  ```bash
-  docker --version
-  ```
+### Installing Docker on Windows
+Download the Docker Desktop for Windows from the [official website](https://www.docker.com/products/docker-desktop).
+Run the installer and follow the on-screen instructions.
+After installation, verify Docker is working by opening a command prompt and typing:
+```bash
+docker --version
+```
 
-### 2. Installing Docker on Mac
-- Download Docker Desktop for Mac from the [Docker website](https://www.docker.com/products/docker-desktop).
-- Open the downloaded `.dmg` file and drag Docker to the Applications folder.
-- Start Docker, and run the following command in Terminal to verify the installation:
-  ```bash
-  docker --version
-  ```
+### Installing Docker on Mac
+Download Docker Desktop for Mac from the [Docker website](https://www.docker.com/products/docker-desktop).
+Open the downloaded `.dmg` file and drag Docker to the Applications folder.
+Start Docker, and run the following command in Terminal to verify the installation:
+```bash
+docker --version
+```
 
-### 3. Installing Docker on Linux
-- Use the following commands to install Docker on a Debian-based system:
-  ```bash
-  sudo apt-get update
-  sudo apt-get install -y docker.io
-  ```
-- To verify Docker installation, type:
-  ```bash
-  docker --version
-  ```
-- For other Linux distributions, refer to the [Docker Linux Installation Guide](https://docs.docker.com/engine/install/).
+### Installing Docker on Linux
+Use the following commands to install Docker on a Debian-based system:
+```bash
+sudo apt-get update
+sudo apt-get install -y docker.io
+```
+To verify Docker installation, type:
+```bash
+docker --version
+```
+For other Linux distributions, refer to the [Docker Linux Installation Guide](https://docs.docker.com/engine/install/).
 
-### 4. Using Docker Desktop
-- Docker Desktop simplifies Docker installation and management. It is available for both Windows and Mac.
-- [Read more about Docker Desktop](https://docs.docker.com/desktop/).
+### Using Docker Desktop
+Docker Desktop simplifies Docker installation and management. It is available for both Windows and Mac.
+[Read more about Docker Desktop](https://docs.docker.com/desktop/).
 
 
 
