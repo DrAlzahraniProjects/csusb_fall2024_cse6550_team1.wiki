@@ -95,35 +95,39 @@
 
 
 
-Creating a Dockerfile
+Creating a Dockerfile The Dockerfile defines how your application runs inside a container. Here's an example for a basic Python application:
 ![img png](https://github.com/user-attachments/assets/0ec36163-6904-44b1-a911-8912198519af)
 
 - A `Dockerfile` is a script that contains instructions on how to build a Docker image.
 - Example `Dockerfile` for a Node.js application:
   ```dockerfile
-  FROM node:14
+  # Use Python as the base image
+  FROM python:3.10-slim
+
+  # Set the working directory in the container
   WORKDIR /app
-  COPY . .
-  RUN npm install
-  CMD ["node", "index.js"]
+
+  # Install the dependencies
+  RUN pip install --no-cache-dir -r requirements.txt
+
+  # Streamlit port
+  EXPOSE 5001
+
+  ENTRYPOINT ["python"]
+  CMD ["python", "app.py"]
   ```
 
-### 2. Building Images
-- Use the `docker build` command to build an image:
+Building and Running Containers Build the image:
   ```bash
-  docker build -t my-node-app .
+  docker build -t team1_app:latest .
   ```
 
-### 3. Running Containers
-- Run containers using `docker run`:
+
   ```bash
-  docker run -d -p 8080:8080 my-node-app
+  docker run -d -p 5001:5001 team1_app
   ```
 
-### 4. Best Practices
-- Use small base images (e.g., `alpine`).
-- Minimize the number of layers in a Dockerfile.
-- Use multi-stage builds to reduce image size.
+Can confirm the docker container running in docker app
 
 
 ---
@@ -132,7 +136,7 @@ Creating a Dockerfile
 
 
 
-### 1. Common Commands
+### Common Commands
  Start a container:
   ```bash
   docker start <container_id>
@@ -152,7 +156,7 @@ Creating a Dockerfile
  ![rm png](https://github.com/user-attachments/assets/cfa0ddca-7721-4656-9e7d-e59f1ae5f114)
 
 
-### 2. Managing Containers
+### Managing Containers
  List all containers:
   ```bash
   docker ps -a
@@ -167,7 +171,7 @@ Creating a Dockerfile
  ![inspect png](https://github.com/user-attachments/assets/fc70bc77-e78b-4f95-8e38-6e0261abf305)
 
 
-### 3. Connecting Containers
+### Connecting Containers
 - Use Docker networks to connect containers. Create a network and connect containers to it:
   ```bash
   docker network create my-network
@@ -175,7 +179,7 @@ Creating a Dockerfile
   docker network connect my-network container2
   ```
 
-### 4. Deploying Applications
+### Deploying Applications
 - Deploy a web application using Docker Compose:
   ```bash
   docker-compose up -d
