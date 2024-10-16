@@ -20,6 +20,10 @@ Further installation instructions can be found on the [miniforge repository](htt
 ```
 RUN wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh" -O mambaforge.sh
 ```
+* _Your output should be blank:_
+
+![image](https://github.com/user-attachments/assets/0162a87f-30fd-47f0-9ceb-5f4a6a782fb6)
+
 
 ### Run Mamba installer
 * Runs the installer
@@ -28,6 +32,10 @@ RUN wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/M
 ```
 RUN bash mambaforge.sh -b -p /opt/mambaforge
 ```
+* _Your output should look similar to this:_
+
+![image](https://github.com/user-attachments/assets/4baa74cf-8653-496d-b6c0-b6bc75627481)
+
 
 ### Remove Mamba installer file
 * Removes installation file
@@ -35,6 +43,10 @@ RUN bash mambaforge.sh -b -p /opt/mambaforge
 ```
 RUN rm mambaforge.sh
 ```
+* _Your output should be blank:_
+
+![image](https://github.com/user-attachments/assets/24db1942-9827-4a3a-959c-b162232b75ef)
+
 
 # Configuration
 
@@ -53,6 +65,10 @@ ENV PATH=/opt/mambaforge/bin:$PATH
 ```
 RUN mamba create -n team1_env python=3.10 -y
 ```
+* _Your output should look similar to this:_
+
+![image](https://github.com/user-attachments/assets/005102a4-c9c5-4181-b747-f3ba3cfbff1f)
+
 
 ### Copy Mamba requirements
 * Copies the `requirements.txt` file to Docker image
@@ -60,6 +76,10 @@ RUN mamba create -n team1_env python=3.10 -y
 ```
 COPY requirements.txt /app/requirements.txt
 ```
+* _Your output will look like this:_
+
+![image](https://github.com/user-attachments/assets/b80a70ff-fc5d-430e-8a2f-c635a0965b4d)
+
 
 ### Install requirements with Mamba environment
 * Installs all requirements from `requirements.txt`
@@ -68,6 +88,10 @@ COPY requirements.txt /app/requirements.txt
 ```
 RUN mamba install -y --file requirements.txt
 ```
+* _Your output should look similar to this:_
+
+![image](https://github.com/user-attachments/assets/af918a14-ac10-434c-b967-5facb8ad2b52)
+
 
 ### Activate Mamba environment
 * Sets Docker RUN command to use specified Mamba environment
@@ -83,6 +107,10 @@ SHELL ["mamba", "run", "-n", "team1_env", "/bin/bash", "-c"]
 ```
 RUN mamba clean --all -f -y
 ```
+* _Your output should look similar to this:_
+
+![image](https://github.com/user-attachments/assets/a36a432e-ea9d-4883-802d-eda29ac77f8e)
+
 
 ### Add Mamba environment to system PATH
 * Adds Mamba base environment to PATH
@@ -121,6 +149,10 @@ COPY config/nginx.conf /etc/nginx/nginx.conf
 
 ENV PATH=/opt/mambaforge/envs/team1_env/bin:$PATH
 ```
+* _The application successfully build if your output looks like:_
+
+![image](https://github.com/user-attachments/assets/f7ae3946-6ef0-4698-aa17-5a258f49115b)
+
 
 # Usage
 
