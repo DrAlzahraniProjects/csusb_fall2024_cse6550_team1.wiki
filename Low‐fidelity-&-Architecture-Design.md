@@ -64,9 +64,6 @@ https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-f
 
 ![image](https://github.com/user-attachments/assets/98a4310c-ad0b-4512-bf63-fe38eb2c5303)
 
-# Infrastructure Design
-
-![image](https://github.com/user-attachments/assets/ac180e5b-2a4b-45f5-bd73-1e4b8bf7c736)
 
 # Architecture Diagram
 
