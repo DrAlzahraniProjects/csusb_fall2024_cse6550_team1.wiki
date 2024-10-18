@@ -14,7 +14,7 @@ Prepared by
 **Course:** CSE 6550: Software Engineer Concepts - Fall 2024  
 
 ## Contents
-1. [introduction](#1-introduction)
+1. [Introduction](#1-introduction)
 - 1.1 Document Purpose
 - 1.2 Product Scope
 - 1.3 Intended Audience and Document Overview
