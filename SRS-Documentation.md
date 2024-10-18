@@ -160,12 +160,13 @@ By implementing these safety and security measures, the Campus IT Support Chatbo
 
 
 ## 4.3 Software Quality Attributes
+The Campus IT Support Chatbot will be developed with a focus on several key software quality attributes to ensure a high-quality user experience and robust performance. Reliability is a primary attribute, with a target uptime of 99.9% during critical academic periods, such as course registration and advising sessions. This reliability is essential to guarantee that users can access support whenever needed without interruptions, enhancing trust in the system.
 
-- **Reliability**: The system must ensure 99.9% uptime during critical academic periods, such as course registration and advising sessions.
+Maintainability is another crucial quality attribute, as the chatbot's codebase will be structured in a modular fashion, promoting ease of updates and bug fixes. The code will be thoroughly documented and commented to facilitate future modifications by the development team or new developers. The use of continuous integration and automated testing will be emphasized to maintain system stability during updates, ensuring that new features do not compromise existing functionalities.
 
-- **Maintainability**: The codebase should be modular, well-documented, and commented to allow for easy updates and bug fixes. Continuous integration and automated testing will be utilized to maintain system stability during updates.
+Usability will also be prioritized, with the chatbot designed to provide a simple and intuitive interface that mirrors modern chatbot interactions. The aim is to minimize the learning curve for users, enabling them to quickly navigate the system and obtain the support they need. User feedback will be actively solicited to refine the chatbot’s interface and functionality, ensuring it meets the evolving needs of the university community.
 
-- **Usability**: Should be simple, intuitive, and similar to modern chatbot interfaces.
+By focusing on these software quality attributes—reliability, maintainability, and usability—the Campus IT Support Chatbot seeks to deliver an effective and user-centric support solution for students and staff at the university.
 
 ---
 # 5 Validation and Verification
