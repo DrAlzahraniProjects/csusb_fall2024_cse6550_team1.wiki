@@ -100,6 +100,8 @@ Another key assumption is that the chatbot will be developed using Python and de
 It is also assumed that users interacting with the chatbot will have a reliable internet connection, as the system’s performance and responsiveness depend on consistent network connectivity. Dependencies include third-party libraries and frameworks for natural language processing and machine learning, which will be used to enhance the chatbot’s ability to understand and respond to user queries effectively. Additionally, regular maintenance and updates to these libraries will be required to ensure compatibility with new technologies and to address any security vulnerabilities.
 
 These assumptions and dependencies are fundamental to guiding the project's implementation, ensuring that the chatbot functions as intended within the university's IT environment and meets the needs of its users.
+
+
 ---
 
 # 3 Specific Requirements
