@@ -86,11 +86,11 @@ In situations where the chatbot is unable to resolve complex issues, it will aut
 It will also support multi-modal interaction, allowing users to engage with the chatbot via text input or selection-based responses, such as "like" or "dislike" buttons, for rating the relevance and accuracy of the answers provided. This feedback mechanism will be crucial in refining the chatbot's performance and accuracy over time.
 
 ### 2.3 Design and Implementation Constraints
+The development of the Campus IT Support Chatbot is subject to several design and implementation constraints to ensure seamless integration and optimal performance within the university's IT infrastructure. One of the primary constraints is the requirement for compatibility with the existing university IT systems and databases, which necessitates a thorough understanding of the current technology stack and data structures in use. The chatbot will be developed using Python, leveraging its robust ecosystem for machine learning and natural language processing capabilities. Furthermore, the deployment of the chatbot must be on a scalable cloud platform to support peak usage times and provide reliable service to a large user base.
 
-- The chatbot must be compatible with existing university IT systems.
-- It should be developed using Python and deployable on a cloud platform.
-- User data must be handled in compliance with university data protection policies.
+Data security and privacy are critical considerations, given the sensitive nature of student and staff information. All user data must be handled in compliance with the university's data protection policies and relevant legal frameworks, such as the Family Educational Rights and Privacy Act (FERPA). The chatbot's design will also need to incorporate encryption techniques for data transmission and storage to prevent unauthorized access and ensure user confidentiality.
 
+Additionally, the system must be designed to accommodate potential limitations in internet connectivity for end-users, ensuring that the chatbot's performance remains efficient even under varying network conditions. The chatbot's architecture should be modular and extensible to facilitate future updates, feature enhancements, and integration with new technologies without significant re-engineering. These constraints will guide the overall design and development strategy, ensuring that the chatbot is both scalable and secure while meeting the specific needs of the university's IT support services.
 
 ### 2.4 Assumptions and Dependencies
 
