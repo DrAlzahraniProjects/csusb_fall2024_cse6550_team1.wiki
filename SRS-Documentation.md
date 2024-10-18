@@ -59,10 +59,7 @@ The Campus IT Support Chatbot aims to provide a user-friendly interface for stud
 This document is intended for developers, project managers, testers, and the client (university staff). The SRS is organized into sections detailing the overall product description, specific functional and non-functional requirements, and appendices containing a data dictionary and group log. Readers are encouraged to start with the overall description to understand the context before delving into specific requirements
 
 ### 1.4 Definitions, Acronyms and Abbreviations
-- **SRS**: Software Requirements Specification
-- **AI**: Artificial Intelligence
-- **FR**: Functional Requirement
-- **DoS**: Denial of Service
+The key definitions, acronyms, and abbreviations used throughout the Software Requirements Specification (SRS) document for the Campus IT Support Chatbot are  SRS stands for Software Requirements Specification, which is a comprehensive description of the intended purpose and environment for the chatbot system. AI refers to Artificial Intelligence, encompassing technologies that enable the chatbot to process natural language and provide intelligent responses to user queries. The acronym FR signifies Functional Requirement, which describes a specific behavior or function the system must exhibit. DoS, or Denial of Service, denotes a type of security threat that aims to make a service unavailable to its intended users by overwhelming it with requests. These definitions and abbreviations serve as a foundational reference to ensure that all stakeholders, including developers, project managers, testers, and university staff, have a consistent understanding of the terminology employed in this document.
 
 ### 1.5 Document Conventions
 This document uses IEEE SRS guidelines for format and structure. Headings are indicated by # for markdown compatibility.
