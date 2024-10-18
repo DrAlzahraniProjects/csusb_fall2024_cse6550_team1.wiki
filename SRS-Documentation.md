@@ -172,9 +172,14 @@ By focusing on these software quality attributes—reliability, maintainability,
 # 5 Validation and Verification
 
 ## 5.1 Testing Methods
-- **Performance Testing**: Ensure response times meet specified criteria.
-- **Usability Testing**: Conduct user feedback sessions to gather insights on interface and functionality.
-- **Security Testing**: Utilize tools like Burp Suite and Zed Attack Proxy to identify and fix vulnerabilities.
+The testing of the Campus IT Support Chatbot will encompass a comprehensive suite of methodologies to ensure that the system meets its functional and non-functional requirements effectively. Performance testing will be conducted to verify that the chatbot responds to user queries within the specified threshold of two to three seconds, even under high load conditions. This testing will involve simulating multiple concurrent users interacting with the chatbot to assess its scalability and responsiveness.
+
+Usability testing will be integral to the development process, involving real users from the university community who will engage with the chatbot to provide feedback on its interface and overall functionality. This feedback will be crucial in identifying areas for improvement, ensuring that the chatbot is intuitive and meets user expectations. The testing will include observational studies and structured surveys to gather qualitative and quantitative data regarding user satisfaction.
+
+To address security concerns, security testing will utilize tools such as Burp Suite and OWASP Zed Attack Proxy to identify vulnerabilities within the chatbot's architecture and data handling processes. This testing will include penetration testing and vulnerability assessments to ensure that the system adheres to security best practices and complies with regulations such as FERPA.
+
+Overall, these testing methods will be essential in validating the effectiveness, reliability, and security of the Campus IT Support Chatbot, ensuring it is well-prepared for deployment and capable of serving the university community effectively
+
 
 ## 5.2 Acceptance Criteria
 - All functional requirements must be implemented and verified.
