@@ -21,16 +21,16 @@ Prepared by
 - 1.4 Definitions, Acronyms, and Abbreviations
 - 1.5 Document Conventions
 - 1.6 References and Acknowledgments
-2. [Overall-description](#2-overall-description)
+2. [Overall-Description](#2-overall-description)
 - 2.1 Product Overview
 - 2.2 Product Functionality
 - 2.3 Design and Implementation Constraints
 - 2.4 Assumptions and Dependencies
-3. [Specific-requirements](#3-specific-requirements)
+3. [Specific-Requirements](#3-specific-requirements)
 - 3.1 External Interface Requirements
 - 3.2 Functional Requirements
 - 3.3 Use Case Model
-4. [Other-non-functional-requirements](#4-other-non-functional-requirements)
+4. [Other-Non-Functional-Requirements](#4-other-non-functional-requirements)
 - 4.1 Performance Requirements
 - 4.2 Safety and Security Requirements
 - 4.3 Software Quality Attributes
