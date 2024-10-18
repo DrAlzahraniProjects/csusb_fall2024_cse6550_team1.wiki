@@ -111,6 +111,9 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
  * If Python isn't installed, visit [Python's official website](https://www.python.org/downloads/) and download the latest version for your system.
 
+![Screenshot 2024-10-17 225545](https://github.com/user-attachments/assets/ebd1f0bf-0e21-4b23-9aa1-d6b074582437)
+
+
 ***
 
 ### **Optional: Adding Zap to PATH (Linux/Mac)**
