@@ -141,9 +141,12 @@ These external interface requirements are designed to ensure that the chatbot de
 # 4 Other Non-functional Requirements
 
 ## 4.1 Performance Requirements
+The Campus IT Support Chatbot is designed to meet specific performance requirements that ensure a high-quality user experience. The primary performance requirement is that the system must respond to user queries within 2-3 seconds. This response time is critical for maintaining user engagement and satisfaction, particularly in an academic environment where users often require immediate assistance. The chatbot will be engineered to handle a minimum of 100 concurrent users without any degradation in performance, ensuring that multiple users can interact with the system simultaneously during peak usage periods, such as during registration or exam weeks.
 
-- The system should respond to user queries within 2-3 seconds.
-- The system must handle 100 concurrent users without any performance degradation.
+To achieve these performance benchmarks, the system will employ efficient algorithms and optimized data retrieval methods, reducing latency during interactions. Additionally, the chatbot's architecture will incorporate load-balancing techniques to distribute user requests evenly across available resources, further enhancing its capacity to manage high traffic. Regular performance testing will be conducted to verify that the system consistently meets these response time and concurrency requirements, allowing for proactive identification and resolution of potential bottlenecks.
+
+By adhering to these performance requirements, the Campus IT Support Chatbot aims to deliver a responsive, reliable, and efficient service to students and staff, ultimately enhancing the overall effectiveness of the university's IT support services
+
 
 ## 4.2 Safety and Security Requirements
 
