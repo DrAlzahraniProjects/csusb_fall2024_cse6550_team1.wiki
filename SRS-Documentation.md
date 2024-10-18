@@ -93,10 +93,13 @@ Data security and privacy are critical considerations, given the sensitive natur
 Additionally, the system must be designed to accommodate potential limitations in internet connectivity for end-users, ensuring that the chatbot's performance remains efficient even under varying network conditions. The chatbot's architecture should be modular and extensible to facilitate future updates, feature enhancements, and integration with new technologies without significant re-engineering. These constraints will guide the overall design and development strategy, ensuring that the chatbot is both scalable and secure while meeting the specific needs of the university's IT support services.
 
 ### 2.4 Assumptions and Dependencies
+The successful development and deployment of the Campus IT Support Chatbot rely on several critical assumptions and dependencies that are expected to remain stable throughout the project's lifecycle. It is assumed that the university's databases and APIs will be accessible for seamless integration with the chatbot, allowing it to retrieve and update information relevant to IT support inquiries. The availability and stability of these APIs are crucial for the chatbot's ability to deliver accurate and timely responses to users.
 
-- The university's databases and APIs will be accessible for integration.
-- The chatbot will be deployed using Python and Streamlit.
-- Users will have a reliable internet connection to interact with the chatbot.
+Another key assumption is that the chatbot will be developed using Python and deployed on a cloud platform that supports scalability to handle varying user loads, especially during peak periods like exam seasons or registration days. This deployment strategy assumes that the university’s IT infrastructure will support cloud-based services and that any required permissions or network configurations will be in place.
+
+It is also assumed that users interacting with the chatbot will have a reliable internet connection, as the system’s performance and responsiveness depend on consistent network connectivity. Dependencies include third-party libraries and frameworks for natural language processing and machine learning, which will be used to enhance the chatbot’s ability to understand and respond to user queries effectively. Additionally, regular maintenance and updates to these libraries will be required to ensure compatibility with new technologies and to address any security vulnerabilities.
+
+These assumptions and dependencies are fundamental to guiding the project's implementation, ensuring that the chatbot functions as intended within the university's IT environment and meets the needs of its users.
 ---
 
 # 3 Specific Requirements
