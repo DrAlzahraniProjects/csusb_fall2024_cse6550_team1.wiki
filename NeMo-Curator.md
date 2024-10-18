@@ -19,6 +19,7 @@ Further installation instructions can be found on the [NeMo Curator repository](
 ```
 FROM python:3.10-slim
 ```
+![image](https://github.com/user-attachments/assets/fc72d640-121c-4ef5-a38b-0ef2ac649328)
 
 ### Run the essential packages
 * Prepares the Dockerfile by installing essential packages for NeMo Curator
@@ -36,6 +37,8 @@ FROM python:3.10-slim
     python3-dev \
     && rm -rf /var/lib/apt/lists/*
 ```
+![image](https://github.com/user-attachments/assets/61add1ba-f7d9-4b16-bc63-6c387ce1e80c)
+
 ### Run the Cython installer
 * Run the installer
      * `-q` reduces output during installation
@@ -43,6 +46,8 @@ FROM python:3.10-slim
 ```
 RUN pip install -qU cython
 ```
+![image](https://github.com/user-attachments/assets/16f35464-e924-4e68-b6e2-2a6c94da3144)
+
 ### Run the NeMo Curator installer
 * Run the installer
      * `-q` reduces output during installation
@@ -50,6 +55,8 @@ RUN pip install -qU cython
 ```
 RUN pip install -qU nemo-curator
 ```
+![image](https://github.com/user-attachments/assets/20901798-975a-457f-a4fe-35233c4a007c)
+
 # Configuration
 
 # Implementation
