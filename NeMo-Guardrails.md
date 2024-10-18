@@ -19,7 +19,7 @@ Further installation instructions can be found on the [NeMo Guardrails repositor
 ```
 FROM python:3.10-slim
 ```
-
+![image](https://github.com/user-attachments/assets/fc72d640-121c-4ef5-a38b-0ef2ac649328)
 ### Run the essential packages
 * Prepares the Dockerfile by installing essential packages for NeMo Curator
      * `RUN apt-get update` updates the package index
@@ -36,6 +36,9 @@ FROM python:3.10-slim
     python3-dev \
     && rm -rf /var/lib/apt/lists/*
 ```
+
+![image](https://github.com/user-attachments/assets/61add1ba-f7d9-4b16-bc63-6c387ce1e80c)
+
 ### Run the NeMo Guardrails installer
 * Run the installer
      * `-q` reduces output during installation
@@ -43,6 +46,7 @@ FROM python:3.10-slim
 ```
 RUN pip install -qU nemoguardrails
 ```
+![image](https://github.com/user-attachments/assets/20901798-975a-457f-a4fe-35233c4a007c)
 # Configuration
 
 # Implementation
