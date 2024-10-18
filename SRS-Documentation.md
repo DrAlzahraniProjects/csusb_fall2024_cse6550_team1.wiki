@@ -182,9 +182,12 @@ Overall, these testing methods will be essential in validating the effectiveness
 
 
 ## 5.2 Acceptance Criteria
-- All functional requirements must be implemented and verified.
-- Response times must consistently meet the 3-second threshold.
-- User ratings and engagement metrics must be collected and reported accurately
+The acceptance criteria for the Campus IT Support Chatbot will establish clear benchmarks that the system must meet to be considered ready for deployment. First and foremost, all functional requirements outlined in the Software Requirements Specification (SRS) must be fully implemented and verified, ensuring that the chatbot performs as intended in responding to user queries and handling various support scenarios. This includes confirming that the chatbot can provide accurate information within the designated response time of two to three seconds under standard operating conditions.
+
+Additionally, the system must consistently achieve the specified performance metrics, including maintaining a response time of less than three seconds and supporting at least 100 concurrent users without performance degradation. User engagement metrics, such as the collection of feedback ratings and interaction statistics, will be monitored to validate that the chatbot is effectively meeting user needs and enhancing satisfaction.
+
+Furthermore, usability testing results must demonstrate that users find the chatbot interface intuitive and easy to navigate, with a high percentage of users reporting positive experiences in surveys conducted during testing phases. Lastly, all security requirements must be verified, including successful completion of security assessments that identify and mitigate potential vulnerabilities. By meeting these acceptance criteria, the Campus IT Support Chatbot will be positioned to deliver a reliable, user-friendly, and secure support experience for the university community.
+
 
 ---
 
