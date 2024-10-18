@@ -106,11 +106,14 @@ These assumptions and dependencies are fundamental to guiding the project's impl
 
 # 3 Specific Requirements
 ### 3.1 External Interface Requirements
-- **User Interfaces:** The chatbot will have a web-based interface accessible through the university portal. Users will interact through a chat window that supports text input and button selections such as like and dislike the response.
+The Campus IT Support Chatbot will include various external interface requirements to ensure a seamless interaction experience for users. The primary user interface will be a web-based chat window that can be accessed through the university's portal. This interface will support text input, allowing users to type their queries directly into the chat window, and will also provide options for selection-based responses, such as buttons for "like" or "dislike" to rate the chatbot's answers. The design will focus on user-friendliness, with a clean layout that adapts to different devices, including desktops, laptops, tablets, and smartphones, providing a consistent experience across all platforms.
 
-- **Hardware Interfaces:** The system will operate on standard web servers and will not require specific hardware interfaces beyond standard hosting capabilities.
+The chatbot's hardware interfaces will be minimal, relying on standard web servers and cloud infrastructure without requiring specialized hardware beyond the university’s existing hosting capabilities. It is expected that the system will operate efficiently on the current IT infrastructure, leveraging the university's existing servers and storage solutions.
 
-- **Software Interfaces:** The chatbot will connect with the university's databases to fetch information and manage user queries.
+On the software interface side, the chatbot will integrate directly with the university's databases and IT management systems to fetch relevant data and provide context-aware responses to user inquiries. This integration will rely on RESTful APIs to communicate with the backend systems, ensuring secure and efficient data exchange. Additionally, the chatbot will need to connect with third-party services for functionalities like natural language processing and machine learning, utilizing frameworks and libraries that enhance its ability to interpret user inputs accurately.
+
+These external interface requirements are designed to ensure that the chatbot delivers a responsive, reliable, and user-centric experience while maintaining seamless connectivity with the university's IT infrastructure
+
 
 ### 3.2 Functional Requirements
 | ID  | Requirement                                   | Priority |
