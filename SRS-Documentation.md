@@ -150,8 +150,14 @@ By adhering to these performance requirements, the Campus IT Support Chatbot aim
 
 ## 4.2 Safety and Security Requirements
 
-- The system must comply with FERPA regulations for handling student data.
-- Implement DoS protection.
+The safety and security of user data are paramount in the development of the Campus IT Support Chatbot. The system must comply with the Family Educational Rights and Privacy Act (FERPA) and other relevant regulations governing the handling of student information. This compliance ensures that the chatbot protects sensitive data and maintains user privacy during interactions. To safeguard user information, all data transmission between the chatbot and users will be encrypted using industry-standard protocols such as HTTPS, preventing unauthorized access and interception of sensitive information.
+
+In addition to data encryption, the chatbot will implement robust access controls to ensure that only authorized personnel can access sensitive data and administrative functionalities. User authentication measures, such as Single Sign-On (SSO) integration with the university's existing authentication system, will be utilized to verify user identities securely.
+
+To mitigate potential security threats, the chatbot will include protections against Denial of Service (DoS) attacks, which could disrupt its availability. This will involve employing rate-limiting techniques to restrict the number of requests from a single user within a specified time frame, thereby preventing abuse of the system. Regular security assessments and vulnerability testing will be conducted to identify and address potential weaknesses in the system, ensuring continuous improvement and adaptation to evolving security threats.
+
+By implementing these safety and security measures, the Campus IT Support Chatbot aims to provide a trustworthy and secure environment for users, fostering confidence in the technology and its ability to protect sensitive information.
+
 
 ## 4.3 Software Quality Attributes
 
