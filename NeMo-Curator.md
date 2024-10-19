@@ -76,8 +76,38 @@ preprocess:
 
 
 # Implementation
+## NeMo Curator Dockerfile implementation 
+* Copy existing configuration file
+`COPY ./curator_config.yaml /app/curator_config.yaml`
+
+![image](https://github.com/user-attachments/assets/f83a4582-e9d6-49b8-82cd-0d5fada71013)
 
 # Usage
+## NeMo Curator data cleaning and preprocessing
+* Import necessary library and function
+     * Import `TextCleaningProcessor` function
+     * From `nemo.collections.nlp.data.preprocessors` library
+```
+from nemo.collections.nlp.data.preprocessors import TextCleaningProcessor
+```
+
+![image](https://github.com/user-attachments/assets/942c4420-d49c-4917-8a15-d0fd8361a7df)
+
+* Clean the imported web documents
+     * Create instance of `TextCleaningProcessor`class
+          * `processor = TextCleaningProcessor()`
+     * Clean the documents and store in a clean list
+          * `cleaned_docs = [processor.clean(document.page_content) for document in documents]`
+     * Return the cleaned documents
+          * `return cleaned_docs`
+```
+processor = TextCleaningProcessor()
+cleaned_docs = [processor.clean(document.page_content) for document in documents]
+return cleaned_docs
+```
+
+![image](https://github.com/user-attachments/assets/320239b0-d069-4676-af05-9995a2f19bc9)
+
 
 # Troubleshooting
 
