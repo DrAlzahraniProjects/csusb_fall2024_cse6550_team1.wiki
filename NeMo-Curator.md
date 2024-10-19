@@ -58,6 +58,22 @@ RUN pip install -qU nemo-curator
 ![image](https://github.com/user-attachments/assets/20901798-975a-457f-a4fe-35233c4a007c)
 
 # Configuration
+## NeMo Curator Dockerfile configuration
+* Set environment variables, `ENV` 
+```
+ENV CURATOR_CONFIG=/app/curator.config.yaml
+```
+![image](https://github.com/user-attachments/assets/6d680141-bf6b-4fd7-8381-994df495e70a)
+
+* Set up configuration file
+```
+preprocess:
+  steps:
+    - "custom_cleaner"
+  custom_cleaner:
+    path: "/path/to/custom_cleaner.py"
+```
+
 
 # Implementation
 
