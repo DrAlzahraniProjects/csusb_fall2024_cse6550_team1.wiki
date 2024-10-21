@@ -61,7 +61,7 @@ RUN pip install -qU nemo-curator
 ## NeMo Curator Dockerfile configuration
 * Set environment variables, `ENV` 
 ```
-ENV CURATOR_CONFIG=/app/curator.config.yaml
+ENV CURATOR_CONFIG=/app/curator_config.yaml
 ```
 ![image](https://github.com/user-attachments/assets/6d680141-bf6b-4fd7-8381-994df495e70a)
 
