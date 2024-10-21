@@ -106,6 +106,14 @@ logging:
 
 # Implementation
 
+## NeMo Curator Dockerfile implementation 
+
+* Copy existing configuration file
+
+`COPY ./guardrails_config.yaml /app/guardrails_config.yaml`
+
+![image](https://github.com/user-attachments/assets/ebe32fc7-eeef-460e-a9f9-894d61b4439a)
+
 # Usage
 
 # Troubleshooting
