@@ -49,6 +49,61 @@ RUN pip install -qU nemoguardrails
 ![image](https://github.com/user-attachments/assets/20901798-975a-457f-a4fe-35233c4a007c)
 # Configuration
 
+## NeMo Guardrails Dockerfile configuration
+
+* Set environment variables, `ENV` 
+
+```
+ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
+```
+
+* Set up configuration file
+
+
+![image](https://github.com/user-attachments/assets/3d65ba75-e713-4222-ae8a-72dcd33fda3d)
+
+```
+# guardrails_config.yml
+
+version: 1.0
+
+# Define the conversational rules (guardrails)
+rules:
+  - name: "polite_conversation"
+    description: "Ensure the bot responds politely."
+    input_patterns:
+      - ".*"
+    output_patterns:
+      - "please"
+      - "thank you"
+    response_fallback: "Sorry, could you please rephrase?"
+
+  - name: "prevent_harmful_statements"
+    description: "Block any inappropriate or harmful responses."
+    input_patterns:
+      - ".*(hate|kill|violence|offensive).*"
+    output_patterns:
+      - "I'm sorry, I cannot engage in that conversation."
+    response_fallback: "This topic is not allowed."
+
+# Define behavior for unanswered queries
+fallback_responses:
+  - "I'm not sure about that, but I can look it up."
+  - "I don't have the answer right now, but let's try something else."
+  - "Can you please ask in a different way?"
+
+# Time-out settings for long conversation
+timeouts:
+  conversation_timeout: 300  # Timeout after 5 minutes of inactivity
+  input_timeout: 60          # Wait for 60 seconds for a user input
+
+# Logging setup
+logging:
+  level: "INFO"
+  log_to_file: true
+  log_file_path: "/logs/guardrails.log"
+```
+
 # Implementation
 
 # Usage
