@@ -26,10 +26,11 @@ Prepared by
 - 2.2 Product Functionality
 - 2.3 Design and Implementation Constraints
 - 2.4 Assumptions and Dependencies
-3. [Specific-Requirements](#3-specific-requirements)
-- 3.1 External Interface Requirements
-- 3.2 Functional Requirements
-- 3.3 Use Case Model
+3. [External Interface Requirements](#3-external-interface-requirements)
+- 3.1 User Interfaces
+- 3.2 Hardware Interfaces
+- 3.3 Software Interfaces
+- 3.4 Communication Interfaces
 4. [Other-Non-Functional-Requirements](#4-other-non-functional-requirements)
 - 4.1 Performance Requirements
 - 4.2 Safety and Security Requirements
@@ -101,43 +102,37 @@ These assumptions and dependencies are fundamental to guiding the project's impl
 
 ---
 
-# 3 Specific Requirements
-### 3.1 External Interface Requirements
-The Campus IT Support Chatbot will include various external interface requirements to ensure a seamless interaction experience for users. The primary user interface will be a web-based chat window that can be accessed through the university's portal. This interface will support text input, allowing users to type their queries directly into the chat window, and will also provide options for selection-based responses, such as buttons for "like" or "dislike" to rate the chatbot's answers. The design will focus on user-friendliness, with a clean layout that adapts to different devices, including desktops, laptops, tablets, and smartphones, providing a consistent experience across all platforms.
+# 3 External Interface Requirements
 
-The chatbot's hardware interfaces will be minimal, relying on standard web servers and cloud infrastructure without requiring specialized hardware beyond the university’s existing hosting capabilities. It is expected that the system will operate efficiently on the current IT infrastructure, leveraging the university's existing servers and storage solutions.
+### 3.1 User Interfaces
 
-On the software interface side, the chatbot will integrate directly with the university's databases and IT management systems to fetch relevant data and provide context-aware responses to user inquiries. This integration will rely on RESTful APIs to communicate with the backend systems, ensuring secure and efficient data exchange. Additionally, the chatbot will need to connect with third-party services for functionalities like natural language processing and machine learning, utilizing frameworks and libraries that enhance its ability to interpret user inputs accurately.
+The Campus IT Support Chatbot features an intuitive and user-friendly interface, designed to accommodate users with varying levels of technical expertise. Built using Streamlit, the interface allows users to submit text-based queries related to IT support, receive immediate responses, and utilize various features like providing feedback on the accuracy of the responses.
 
-These external interface requirements are designed to ensure that the chatbot delivers a responsive, reliable, and user-centric experience while maintaining seamless connectivity with the university's IT infrastructure
+In addition to query handling, the user interface displays key feedback statistics, including the number of queries submitted, response accuracy rates, and commonly asked topics or keywords. A performance dashboard gives a comprehensive view of the chatbot’s efficiency, showcasing metrics such as response times and user satisfaction. This dashboard is updated daily, enabling administrators to access up-to-date system performance data.
 
+### 3.2 Hardware Interfaces
 
-### 3.2 Functional Requirements
-| ID  | Requirement                                   | Priority |
-|-----|-----------------------------------------------|----------|
-| FR-1| Chatbot shall respond to queries in less than 3 seconds. | High     |
-| FR-2| Chatbot shall provide citations for answers.  | Medium   |
-| FR-3| Chatbot shall allow users to rate answers (right/wrong) in the form of like and dislike. | Medium   |
-| FR-4| Chatbot shall generate a 10-statistic report. | High     |
+The Campus IT Support Chatbot is designed to run on standard web-based servers or cloud infrastructure without requiring specialized hardware. Docker containers manage the environment, ensuring easy deployment and scalability. The servers need sufficient memory and processing power to handle up to 100 concurrent users while ensuring a fast response time of under 3 seconds.
 
----
+The system's scalable architecture allows it to handle fluctuations in user traffic, especially during peak times like the beginning of a semester or during major campus events. The hardware must also comply with the university’s data protection policies to ensure secure handling and storage of any sensitive data collected during chatbot interactions.
 
-### 3.3 Use Case Model
+### 3.3 Software Interfaces
 
-#### 3.3.1 Use case
+The chatbot integrates several software tools to ensure efficient operation. LangChain handles the natural language processing (NLP) component, while FAISS manages fast vector-based document retrieval, enabling the system to quickly respond to user queries. Docker packages the entire system into a lightweight container, ensuring consistent performance across different environments.
 
-![Use Case Diagram for Support Chatbot](https://github.com/user-attachments/assets/fbca09c9-e8c4-4d48-9a11-60a91787ac55)
+The chatbot communicates with users through HTTP/HTTPS protocols, with real-time interaction supported by WebSockets or similar technologies, ensuring fast response times within the 3-second benchmark. Security is a key concern, with tools such as Burp Suite Community Edition (BSCE) and Zed Attack Proxy (ZAP) being used to detect and fix system vulnerabilities. Additionally, Docker Scout helps identify vulnerabilities within the containerized environment to ensure the overall security and scalability of the system.
 
----
+### 3.4 Communication Interfaces
 
-#### 3.3.2 Data Flow Diagram
-![Chatbot data flow driagram](https://github.com/user-attachments/assets/10a30ff8-fe37-443b-a7fa-ceda3538e216)
+The Campus IT Support Chatbot communicates with users over standard HTTP/HTTPS protocols and provides an API for handling user queries and delivering responses. Real-time interaction is achieved using WebSockets or equivalent real-time communication methods, ensuring users receive fast and interactive responses.
+
+Secure communication is maintained through encryption standards to protect user privacy and data. The chatbot’s backend services, such as FAISS and LangChain, communicate via optimized internal APIs to facilitate fast and efficient data retrieval and processing. This architecture ensures smooth communication between different layers of the system, contributing to the chatbot’s overall efficiency and responsiveness.
 
 ---
 
 # 4 Other Non-functional Requirements
 
-## 4.1 Performance Requirements
+### 4.1 Performance Requirements
 The Campus IT Support Chatbot is designed to meet specific performance requirements that ensure a high-quality user experience. The primary performance requirement is that the system must respond to user queries within 2-3 seconds. This response time is critical for maintaining user engagement and satisfaction, particularly in an academic environment where users often require immediate assistance. The chatbot will be engineered to handle a minimum of 100 concurrent users without any degradation in performance, ensuring that multiple users can interact with the system simultaneously during peak usage periods, such as during registration or exam weeks.
 
 To achieve these performance benchmarks, the system will employ efficient algorithms and optimized data retrieval methods, reducing latency during interactions. Additionally, the chatbot's architecture will incorporate load-balancing techniques to distribute user requests evenly across available resources, further enhancing its capacity to manage high traffic. Regular performance testing will be conducted to verify that the system consistently meets these response time and concurrency requirements, allowing for proactive identification and resolution of potential bottlenecks.
@@ -145,7 +140,7 @@ To achieve these performance benchmarks, the system will employ efficient algori
 By adhering to these performance requirements, the Campus IT Support Chatbot aims to deliver a responsive, reliable, and efficient service to students and staff, ultimately enhancing the overall effectiveness of the university's IT support services
 
 
-## 4.2 Safety and Security Requirements
+### 4.2 Safety and Security Requirements
 
 The safety and security of user data are paramount in the development of the Campus IT Support Chatbot. The system must comply with the Family Educational Rights and Privacy Act (FERPA) and other relevant regulations governing the handling of student information. This compliance ensures that the chatbot protects sensitive data and maintains user privacy during interactions. To safeguard user information, all data transmission between the chatbot and users will be encrypted using industry-standard protocols such as HTTPS, preventing unauthorized access and interception of sensitive information.
 
@@ -156,7 +151,7 @@ To mitigate potential security threats, the chatbot will include protections aga
 By implementing these safety and security measures, the Campus IT Support Chatbot aims to provide a trustworthy and secure environment for users, fostering confidence in the technology and its ability to protect sensitive information.
 
 
-## 4.3 Software Quality Attributes
+### 4.3 Software Quality Attributes
 The Campus IT Support Chatbot will be developed with a focus on several key software quality attributes to ensure a high-quality user experience and robust performance. Reliability is a primary attribute, with a target uptime of 99.9% during critical academic periods, such as course registration and advising sessions. This reliability is essential to guarantee that users can access support whenever needed without interruptions, enhancing trust in the system.
 
 Maintainability is another crucial quality attribute, as the chatbot's codebase will be structured in a modular fashion, promoting ease of updates and bug fixes. The code will be thoroughly documented and commented to facilitate future modifications by the development team or new developers. The use of continuous integration and automated testing will be emphasized to maintain system stability during updates, ensuring that new features do not compromise existing functionalities.
@@ -168,7 +163,7 @@ By focusing on these software quality attributes—reliability, maintainability,
 ---
 # 5 Validation and Verification
 
-## 5.1 Testing Methods
+### 5.1 Testing Methods
 The testing of the Campus IT Support Chatbot will encompass a comprehensive suite of methodologies to ensure that the system meets its functional and non-functional requirements effectively. Performance testing will be conducted to verify that the chatbot responds to user queries within the specified threshold of two to three seconds, even under high load conditions. This testing will involve simulating multiple concurrent users interacting with the chatbot to assess its scalability and responsiveness.
 
 Usability testing will be integral to the development process, involving real users from the university community who will engage with the chatbot to provide feedback on its interface and overall functionality. This feedback will be crucial in identifying areas for improvement, ensuring that the chatbot is intuitive and meets user expectations. The testing will include observational studies and structured surveys to gather qualitative and quantitative data regarding user satisfaction.
@@ -178,7 +173,7 @@ To address security concerns, security testing will utilize tools such as Burp S
 Overall, these testing methods will be essential in validating the effectiveness, reliability, and security of the Campus IT Support Chatbot, ensuring it is well-prepared for deployment and capable of serving the university community effectively
 
 
-## 5.2 Acceptance Criteria
+### 5.2 Acceptance Criteria
 The acceptance criteria for the Campus IT Support Chatbot will establish clear benchmarks that the system must meet to be considered ready for deployment. First and foremost, all functional requirements outlined in the Software Requirements Specification (SRS) must be fully implemented and verified, ensuring that the chatbot performs as intended in responding to user queries and handling various support scenarios. This includes confirming that the chatbot can provide accurate information within the designated response time of two to three seconds under standard operating conditions.
 
 Additionally, the system must consistently achieve the specified performance metrics, including maintaining a response time of less than three seconds and supporting at least 100 concurrent users without performance degradation. User engagement metrics, such as the collection of feedback ratings and interaction statistics, will be monitored to validate that the chatbot is effectively meeting user needs and enhancing satisfaction.
