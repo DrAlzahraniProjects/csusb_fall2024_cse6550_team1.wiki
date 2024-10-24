@@ -39,6 +39,7 @@ FAISS can be installed using several methods depending on your environment:
               ./configure
               make
               sudo make instal
+For more detailed installation instructions for different platforms, refer to the [FAISS GitHub repository](https://github.com/facebookresearch/faiss)
 
 # Configuration
 
