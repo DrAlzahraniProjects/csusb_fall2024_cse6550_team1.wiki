@@ -29,7 +29,8 @@ FAISS can be installed using several methods depending on your environment:
            pip install faiss-gpu
 
 
-Installing FAISS via Docker
+* **Installing FAISS via Docker**
+
 ![Screenshot 2024-10-24 003947](https://github.com/user-attachments/assets/bb37dc07-3490-404c-9ba2-a076e028d2e1)
 ![faiss](https://github.com/user-attachments/assets/b29617a2-98db-4a3d-93cb-5c6916ad19f6)
 
