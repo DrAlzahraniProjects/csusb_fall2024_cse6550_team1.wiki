@@ -27,7 +27,18 @@ FAISS can be installed using several methods depending on your environment:
 
 
            pip install faiss-gpu
+* **From Source:**
 
+* Clone the repository:
+
+              git clone https://github.com/facebookresearch/faiss.git
+
+* Install dependencies and build:
+
+              cd faiss
+              ./configure
+              make
+              sudo make instal
 
 # Configuration
 
