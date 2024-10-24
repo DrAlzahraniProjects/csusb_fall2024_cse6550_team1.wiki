@@ -34,6 +34,9 @@ The Wiki feature is used for documenting project-related information like Softwa
 
 1. Organize the documentation into sections such as SRS, architecture, and low-fidelity prototypes.
 
+![low](https://github.com/user-attachments/assets/1d2517ba-4d95-43b6-9b18-792a34c401ed)
+
+
             https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki
 
 ### Usage
