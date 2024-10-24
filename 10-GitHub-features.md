@@ -36,6 +36,9 @@ The Wiki feature is used for documenting project-related information like Softwa
 
 ![low](https://github.com/user-attachments/assets/1d2517ba-4d95-43b6-9b18-792a34c401ed)
 
+![Screenshot 2024-10-23 212240](https://github.com/user-attachments/assets/68916e87-2e3f-4fcb-aa6b-3985bd9c400f)
+
+
 
             https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki
 
