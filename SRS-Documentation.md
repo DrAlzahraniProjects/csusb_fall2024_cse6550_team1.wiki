@@ -79,8 +79,6 @@ The IT support chatbot will function as a web-based service that streamline IT s
 ### 2.2 Product Functionality
 The Campus IT Support Chatbot is designed to enhance the efficiency of IT support services for university students and staff by providing a robust, user-friendly interface. It will primarily function as a web-based service that integrates seamlessly with existing university IT systems and databases. The chatbot aims to respond to frequently asked questions related to IT support, offering step-by-step troubleshooting guides for common issues encountered by users. It will also serve as a resource hub by providing direct links to relevant IT documentation and resources available through the university's IT services.
 
-In situations where the chatbot is unable to resolve complex issues, it will automatically escalate these cases to human IT support staff, ensuring that no query goes unanswered. This escalation process will be streamlined to reduce response times and improve user satisfaction. Additionally, the chatbot will continuously update its knowledge base to include new FAQs and solutions based on user feedback and ongoing IT developments, making it a dynamic tool for IT support.
-
 It will also support multi-modal interaction, allowing users to engage with the chatbot via text input or selection-based responses, such as "like" or "dislike" buttons, for rating the relevance and accuracy of the answers provided. This feedback mechanism will be crucial in refining the chatbot's performance and accuracy over time.
 
 ### 2.3 Design and Implementation Constraints
