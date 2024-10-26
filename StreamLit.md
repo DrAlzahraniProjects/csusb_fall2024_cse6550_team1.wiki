@@ -105,6 +105,8 @@ header = st.container()
 header.write("""<div class='chat-title'>Team 1 Support Chatbot</div>""", unsafe_allow_html=True)
 header.write("""<div class='fixed-header'/>""", unsafe_allow_html=True)
 ```
+<img width="578" alt="Screenshot 2024-10-16 at 11 25 04 AM" src="https://github.com/user-attachments/assets/27fdb398-678d-4557-82f6-142d05539cf0">
+
 * ### Sidebar for Statistics
 A sidebar shows various statistics related to the chatbot’s performance, such as user engagement metrics and accuracy rate:
 ```
@@ -118,6 +120,8 @@ statistics = [
 for stat in statistics:
     st.sidebar.write(stat)
 ```
+<img width="323" alt="Screenshot 2024-10-16 at 11 21 57 AM" src="https://github.com/user-attachments/assets/0f4d4d5a-ceaa-490f-ac29-3adaf1b21301">
+
 * ### User Input and Assistant Response Handling
 User messages are input using the Streamlit `st.chat_input` widget, which stores messages in `st.session_state` to enable persistent storage across reruns. The chatbot retrieves the response through the `query_rag` function and displays it alongside user messages:
 ```
@@ -130,6 +134,8 @@ if prompt := st.chat_input("Message Team1 support chatbot"):
         st.session_state.messages.append({"role": "assistant", "content": answer})
         response_placeholder.markdown(f"<div class='assistant-message'>{answer}</div>", unsafe_allow_html=True)
 ```
+<img width="849" alt="Screenshot 2024-10-16 at 11 22 09 AM" src="https://github.com/user-attachments/assets/d845ca67-08d3-4da2-9d8f-32420c6ce872">
+
 * ### Feedback Functionality
 Each response includes "like" and "dislike" feedback buttons to gather user sentiment on assistant messages. This feature uses `handle_feedback()` to update message feedback in `st.session_state`:
 ```
