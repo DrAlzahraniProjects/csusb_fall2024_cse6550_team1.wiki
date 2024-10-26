@@ -52,9 +52,9 @@ Usage in Mistral: Pymilvus can be used to enhance the retrieval capabilities of 
 
 we can conclude that these packages are essential for the proper functioning of Mistral, enabling it to utilize language models effectively, manage sensitive configurations securely, and interact with databases for document retrieval and storage. Always ensure that you have the latest versions compatible with Python 3.11 to avoid any issues during development
 
-##1.2 Milvus Database
+## 1.2 Milvus Database
 
-Mistral uses Milvus as a vector database to store and retrieve document embeddings. Install and set up Milvus by following the instructions in the Milvus Installation Guide.
+Mistral uses Milvus as a vector database to store and retrieve document embeddings. Install and set up Milvus by following the instructions in the [Milvus Installation Guide](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus).
 
 # Configuration
 
