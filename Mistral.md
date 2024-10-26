@@ -80,3 +80,25 @@ Real-Time Data Handling: Milvus supports real-time data insertion and querying, 
 # Usage
 
 # Troubleshooting
+Here are some common issues and solutions:
+## 1. Missing or Incorrect API Key
+
+**Issue:** A missing or incorrect API key causes the chatbot to experience issues or not start at all.
+
+**Error Message**: ValueError: "MISTRAL_API_KEY not found in .env"
+
+**Solution:** Make sure the following line in the.env file in your project directory has your Mistral API key:
+```
+MISTRAL_API_KEY=your_api_key_here
+```
+Check that the API key corresponds to the one specified in your Mistral account settings if the problem continues.
+
+## 2. Document Retrieval Issues
+
+**Issue:** It is challenging to give precise answers since the chatbot is unable to locate pertinent support documents.
+
+**Solution:**
+
+**Verify Document Path:** Make that `document_path` leads to a legitimate directory with troubleshooting instructions, FAQs, and IT help information.
+
+**FAISS Index:** Make sure FAISS is set up and correctly indexed. Make sure FAISS is included in `requirements.txt` and use `pip install -r requirements.txt` to install all dependencies, since missing packages may cause retrieval to fail.
