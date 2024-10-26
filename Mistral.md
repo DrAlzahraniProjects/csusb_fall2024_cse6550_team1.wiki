@@ -56,6 +56,23 @@ we can conclude that these packages are essential for the proper functioning of 
 
 Mistral uses Milvus as a vector database to store and retrieve document embeddings. Install and set up Milvus by following the instructions in the [Milvus Installation Guide](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus).
 
+Mistral uses milvus in different kinds like 
+
+Vector Database Functionality:
+
+Document Embeddings: In applications involving natural language processing (NLP) and AI, document embeddings are numerical representations of text data in a high-dimensional space. These embeddings capture the semantic meaning of the documents, allowing for more effective searches and comparisons.
+Semantic Search: Milvus is specifically designed for managing and querying vector data. It enables semantic search, meaning that users can retrieve documents not just by exact matches but by relevance based on the content's meaning. This is crucial for applications like Mistral, where understanding context is important.
+
+Performance and Scalability:
+
+Efficient Retrieval: Milvus provides optimized algorithms for indexing and searching through large volumes of vector data, which allows for fast retrieval of relevant documents. This is vital for maintaining a responsive user experience in applications where quick results are essential.
+Scalability: As Mistral processes more documents and handles more queries, Milvus can scale to accommodate increased loads without sacrificing performance. This capability is important for applications expecting growth in user engagement and data volume.
+
+Integration with AI Workflows:
+
+AI and ML Support: Milvus is compatible with many AI and machine learning frameworks, making it a fitting choice for Mistral's architecture. It allows for easy integration with other components in the AI pipeline, such as embedding generation and model inference.
+Real-Time Data Handling: Milvus supports real-time data insertion and querying, which is crucial for applications that need to update their knowledge base dynamically, such as chatbots or interactive systems.
+
 # Configuration
 
 # Implementation
