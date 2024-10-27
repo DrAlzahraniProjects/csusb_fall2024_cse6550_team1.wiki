@@ -77,44 +77,46 @@ Real-Time Data Handling: Milvus supports real-time data insertion and querying, 
 
 # Implementation
 
+
 # Usage
 ## 1. Generating Text and Producing Content
 
-**Application:** Mistral is perfect for content generation, blog writing, and marketing materials since it can produce high-quality, human-like prose.
+* **Application:** Mistral is perfect for content generation, blog writing, and marketing materials since it can produce high-quality, human-like prose.
 
-**Usage:** Give Mistral a prompt, and it will produce a thorough, contextually relevant response. Customising response duration and style is possible by adjusting parameters such as `temperature` and `max_tokens`.
+* **Usage:** Give Mistral a prompt, and it will produce a thorough, contextually relevant response. Customising response duration and style is possible by adjusting parameters such as `temperature` and `max_tokens`.
 
 ## 2. Chatbots and Customer Care
 
-**Application:** Because of its conversational capabilities, Mistral may be integrated into chatbots to help clients with questions, offer technical assistance, or respond to frequently asked questions.
+* **Application:** Because of its conversational capabilities, Mistral may be integrated into chatbots to help clients with questions, offer technical assistance, or respond to frequently asked questions.
 
-**Usage:** To provide precise, real-time answers to consumer enquiries, integrate Mistral with customer data or knowledge bases (using a retriever such as FAISS).
+* **Usage:** To provide precise, real-time answers to consumer enquiries, integrate Mistral with customer data or knowledge bases (using a retriever such as FAISS).
 
 ## 3. Assistance for Programming
 
-**Application:** Mistral is helpful in integrated development environments (IDEs) and coding platforms since it can assist with code creation, issue discovery, and code snippet explanation.
+* **Application:** Mistral is helpful in integrated development environments (IDEs) and coding platforms since it can assist with code creation, issue discovery, and code snippet explanation.
 
-**Usage:** To acquire code recommendations, comments, or debugging assistance, use task-specific questions. Modify the settings to promote clarity in code explanations or comprehensive output in code production.
+* **Usage:** To acquire code recommendations, comments, or debugging assistance, use task-specific questions. Modify the settings to promote clarity in code explanations or comprehensive output in code production.
 
 ## 4.Data Extraction and Analysis
 
-**Application:** Converts unstructured data into structured information, which is crucial for sectors like healthcare and finance that depend on data processing.
+* **Application:** Converts unstructured data into structured information, which is crucial for sectors like healthcare and finance that depend on data processing.
 
-**Usage:** Mistral is perfect for text analysis, market research, and interpreting survey findings since it can analyse massive text volumes to find certain data points, patterns, or trends.
+* **Usage:** Mistral is perfect for text analysis, market research, and interpreting survey findings since it can analyse massive text volumes to find certain data points, patterns, or trends.
 
 ## 5.Interpretation and Positioning
 
-**Application:** Localise material for various locales and cultures or translate text between languages.
+* **Application:** Localise material for various locales and cultures or translate text between languages.
 
-**Usage:** To enhance the quality of translation for specialised or low-resource languages, fine-tune Mistral for particular languages, particularly when combined with language-specific data.
+* **Usage:** To enhance the quality of translation for specialised or low-resource languages, fine-tune Mistral for particular languages, particularly when combined with language-specific data.
+
 
 # Troubleshooting
 Here are some common issues and solutions:
 ## 1. Missing or Incorrect API Key
 
-**Issue:** A missing or incorrect API key causes the chatbot to experience issues or not start at all.
+* **Issue:** A missing or incorrect API key causes the chatbot to experience issues or not start at all.
 
-**Error Message**: ValueError: "MISTRAL_API_KEY not found in .env"
+* **Error Message**: ValueError: "MISTRAL_API_KEY not found in .env"
 
 **Solution:** Make sure the following line in the.env file in your project directory has your Mistral API key:
 ```
@@ -124,26 +126,27 @@ Check that the API key corresponds to the one specified in your Mistral account 
 
 ## 2. Document Retrieval Issues
 
-**Issue:** It is challenging to give precise answers since the chatbot is unable to locate pertinent support documents.
+* **Issue:** It is challenging to give precise answers since the chatbot is unable to locate pertinent support documents.
 
-**Solution:**
+* **Solution:**
 
-**Verify Document Path:** Make that `document_path` leads to a legitimate directory with troubleshooting instructions, FAQs, and IT help information.
+> * **Verify Document Path:** Make that `document_path` leads to a legitimate directory with troubleshooting instructions, FAQs, and IT help information.
 
-**FAISS Index:** Make sure FAISS is set up and correctly indexed. Make sure FAISS is included in `requirements.txt` and use `pip install -r requirements.txt` to install all dependencies, since missing packages may cause retrieval to fail.
+> * **FAISS Index:** Make sure FAISS is set up and correctly indexed. Make sure FAISS is included in `requirements.txt` and use `pip install -r requirements.txt` to install all dependencies, since missing packages may cause retrieval to fail.
+
 
 ## 3. API Key Authentication Fails
 
-**Issue:** If the API key is entered improperly or has expired, the chatbot displays an authentication problem.
+* **Issue:** If the API key is entered improperly or has expired, the chatbot displays an authentication problem.
 
-**Solution:** Log into Mistral and check your credentials under account settings to double-check the API key.
+* **Solution:** Log into Mistral and check your credentials under account settings to double-check the API key.
 To implement changes, restart the program after making any required updates to the`.env` file.
 
 ## 4. Logging Output for the Debugging 
 
-**Method:** Add logging to track important operations in order to troubleshoot document retrieval or response production difficulties. For example, record the papers that were obtained and the replies that were created inside the chatbot's primary purpose.
+* **Method:** Add logging to track important operations in order to troubleshoot document retrieval or response production difficulties. For example, record the papers that were obtained and the replies that were created inside the chatbot's primary purpose.
 
-**Implementation:** For more control over debugging output, use Python's logging package. 
+* **Implementation:** For more control over debugging output, use Python's logging package. 
 
 For instance:
 ```
@@ -154,17 +157,14 @@ logging.debug("Generated response: %s", response)
 ```
 ## 5. Changing the Token Limit
 
-**Issue:** Low `max_tokens` settings might lead to brief, insufficient replies, which is particularly troublesome for IT help enquiries that are sophisticated.
+* **Issue:** Low `max_tokens` settings might lead to brief, insufficient replies, which is particularly troublesome for IT help enquiries that are sophisticated.
 
-**Solution:** A larger number for max_tokens will permit full answers. `Max_token`s should be set between 200 and 500 to let the chatbot produce thorough responses for in-depth troubleshooting methods.
+* **Solution:** A larger number for max_tokens will permit full answers. `Max_token`s should be set between 200 and 500 to let the chatbot produce thorough responses for in-depth troubleshooting methods.
 Balance completeness and performance by keeping an eye on reaction length and making necessary adjustments.
 
 ## 6. Verification of the Environment
 
-**Problem:** Unexpected behaviour may result from misconfigured Python environments or inconsistent package versions.
+* **Problem:** Unexpected behaviour may result from misconfigured Python environments or inconsistent package versions.
 
-**Solution:** To verify compatibility, examine installed packages and versions using `pip list`.
+* **Solution:** To verify compatibility, examine installed packages and versions using `pip list`.
 Create a virtual environment (`conda` or `venv`) to isolate dependencies, which will improve stability and lessen conflict.
-
-
-
