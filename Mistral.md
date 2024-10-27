@@ -164,7 +164,7 @@ Balance completeness and performance by keeping an eye on reaction length and ma
 
 ## 6. Verification of the Environment
 
-* **Problem:** Unexpected behaviour may result from misconfigured Python environments or inconsistent package versions.
+* **Issue:** Unexpected behaviour may result from misconfigured Python environments or inconsistent package versions.
 
 * **Solution:** To verify compatibility, examine installed packages and versions using `pip list`.
 Create a virtual environment (`conda` or `venv`) to isolate dependencies, which will improve stability and lessen conflict.
