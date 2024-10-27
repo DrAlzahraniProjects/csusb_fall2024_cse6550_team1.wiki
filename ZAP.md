@@ -176,17 +176,17 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 
 * Open ZAP and you can see that the traffic is captured in Sites and History log.
-   ![9 ZAPsite](https://github.com/user-attachments/assets/a54e1246-beaa-4d30-b959-f084902f5fae)
+   ![2](https://github.com/user-attachments/assets/e9607eb2-1640-4c3b-8c76-e2b4db28ef18)
 
 ## Step 2: Scanning Target Website
 
 ### Spider the Website:
 * Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website.
-   ![11 URLChecked](https://github.com/user-attachments/assets/af06ae7a-64da-4dd0-93e0-1d4bee230b22)
-
+   ![image](https://github.com/user-attachments/assets/ef59af8f-9d4c-4af9-9bd1-041da1b6ccec)
 
 * We can see ZAP crawling the website and finding all accessible pages.
-   ![14 Active Scan](https://github.com/user-attachments/assets/99ee46f4-76b4-4031-95da-2d194a01413a)
+   
+![4](https://github.com/user-attachments/assets/90c59158-840a-4bd2-8ce5-1592aab5fa6a)
 
 * Click on Spider and we can see the below log.
    <img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
