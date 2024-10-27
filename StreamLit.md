@@ -201,8 +201,10 @@ Here are some common issues and solutions:
 * **Issues:** You get an error indicating the port is already in use.
 * **Solution:** Change the port by updating the Dockerfile’s port setting or using the command line when starting the container:
 ``` 
-docker run -p 5002:5001 <your_image>
+docker run -p 5001:5001 <your_image>
 ```
+<img width="456" alt="Screenshot 2024-10-27 at 3 21 30 PM" src="https://github.com/user-attachments/assets/aca3f05d-b731-4b8d-9b9f-0129987fc23b">
+
 ## 2. Environment Path Issues
 * **Issues:** Streamlit can’t find installed libraries, even though they’re in the container.
 * **Solution:** Ensure the environment’s bin directory is correctly added to the PATH in your Dockerfile.
