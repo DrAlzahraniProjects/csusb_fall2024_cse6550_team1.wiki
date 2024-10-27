@@ -145,6 +145,8 @@ def handle_feedback(message_index, feedback_type):
     elif feedback_type == "dislike":
         st.session_state.messages[message_index]["feedback"] = "dislike"
 ```
+<img width="348" alt="Screenshot 2024-10-27 at 7 04 55 AM" src="https://github.com/user-attachments/assets/ed47be6b-040b-4eeb-b20d-1a83f7f2e2f3">
+
 * ### App Execution and Environment Check
 Finally, the main function runs the Streamlit app with a specified server configuration. The environment variable `STREAMLIT_RUNNING` ensures that only a single instance is initiated, and a specified port and server address are set for deployment:
 ```
@@ -175,36 +177,36 @@ Here are some basic widgets and elements commonly used in Streamlit:
 # Troubleshooting
 Here are some common issues and solutions:
 ## 1. Port Conflicts
-* **Symptom:** You get an error indicating the port is already in use.
+* **Issues:** You get an error indicating the port is already in use.
 * **Solution:** Change the port by updating the Dockerfile’s port setting or using the command line when starting the container:
 ``` 
 docker run -p 5002:5001 <your_image>
 ```
 ## 2. Environment Path Issues
-* **Symptom:** Streamlit can’t find installed libraries, even though they’re in the container.
+* **Issues:** Streamlit can’t find installed libraries, even though they’re in the container.
 * **Solution:** Ensure the environment’s bin directory is correctly added to the PATH in your Dockerfile.
 ```
 ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH
 ```
 ## 3. Application Fails to Start
-* **Symptom:** The app crashes immediately upon running.
+* **Issues:** The app crashes immediately upon running.
 * **Solution:** Check the following:
 > * Ensure `requirements.txt` includes all necessary packages, including Streamlit.
 > * Verify any syntax errors in `app.py`.
 > * Use `docker logs <container_id>` to view logs and identify the issue.
 ## 4. Access Issues from Web Browser
-* **Symptom:** You can’t access the app at the specified URL.
+* **Issues:** You can’t access the app at the specified URL.
 * **Solution:**
 >* Confirm that Docker Desktop or Docker Engine is running.
 > *  Verify that you’re accessing the correct port (e.g., `5001`) as configured in the Dockerfile.
 > *  Check that no other applications are using the same port.
 ## 5. Application Not Updating Changes
-* **Symptom:** Changes to `app.py` don’t appear when you reload the page.
+* **Issues:** Changes to `app.py` don’t appear when you reload the page.
 * **Solution:** Restart the Docker container to apply changes. Alternatively, use Streamlit’s development mode by running the app locally before pushing updates to the Docker container:
 ```
 streamlit run app.py
 ```
 ## 6.Style and Formatting Issues
-* **Symptom:** CSS styling or themes are not applying as expected.
+* **Issues:** CSS styling or themes are not applying as expected.
 * **Solution:** Ensure that the CSS file is in the correct path and loaded with st.markdown. Use absolute paths if necessary.
 
