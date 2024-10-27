@@ -189,8 +189,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 ![4](https://github.com/user-attachments/assets/90c59158-840a-4bd2-8ce5-1592aab5fa6a)
 
 * Click on Spider and we can see the below log.
-   <img width="1710" alt="Screenshot 2024-10-04 at 11 24 10 PM" src="https://github.com/user-attachments/assets/cdd9a24e-3ba0-40e5-9d07-deb6e0a84044">
-
+   ![5](https://github.com/user-attachments/assets/7d0b5ad1-e975-4d22-8a38-dcf04295d9cd)
 # Usage
 ## Step 1: Scanning
 * Scanning helps identify security vulnerabilities in web applications.
@@ -199,8 +198,7 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Passive scanning is an automatic, non-intrusive process that analyzes HTTP traffic without interacting directly with the target application.
 * Passive scanning doesn't need any explicit initiation but we can set rules.
    * Tools > Options > Passive Scanner.
-   <img width="753" alt="Passive Scanner" src="https://github.com/user-attachments/assets/8dda70d4-7d91-46bf-8d52-35b004f4c597">
-
+   ![Screenshot 2024-10-26 225145](https://github.com/user-attachments/assets/cc95f391-9082-482e-a23b-49c81b240432)
 
 * Passive Scanning runs in the background as you browse or use the application and helps detect issues such as:
    * Weak HTTP headers (e.g., missing security headers)
@@ -215,25 +213,22 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Active scanning should be used after passive scanning, especially in testing or staging environments, as it can affect the target system's performance or trigger security alerts.
 
 * Back to ZAP, after Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
-   <img width="1710" alt="Screenshot 2024-10-04 at 11 28 28 PM" src="https://github.com/user-attachments/assets/ac3679d8-7ede-45ea-b641-a92bd3a79d80">
-
+![6](https://github.com/user-attachments/assets/81081a55-96d3-4a3d-a000-95cd3541d6d4)
 * We can see ZAP performing vulnerability tests on our website.
-   <img width="1710" alt="Screenshot 2024-10-04 at 11 34 48 PM" src="https://github.com/user-attachments/assets/328152c2-3a17-4576-ac41-c9faa93977c5">
-
+![7](https://github.com/user-attachments/assets/46975516-3226-47a3-9c29-add20ccc7deb)
 ### Results
 * After scanning, ZAP logs any security issue in the Alerts tab.
 * We can also view in detail information regarding each alert which includes level of risk and also a solution.
 
-   <img width="1709" alt="Screenshot 2024-10-04 at 11 41 43 PM" src="https://github.com/user-attachments/assets/836df6b1-f104-42a8-a54e-347a4a0a2f50">
+![8](https://github.com/user-attachments/assets/b8c8ec75-42b0-4621-9f93-9789c7e2a313)
 
 ## Step 2: Analyzing Results
 ### Generating a Report:
 * Click on Report menu and select Generate Report.
-   ![Screenshot 2024-10-04 at 7 56 16 PM](https://github.com/user-attachments/assets/546e4b99-2521-402d-8f8a-ce9957ff4b06)
+![9](https://github.com/user-attachments/assets/b3e030ba-6c3a-4806-92d4-b43de9f8207f)
 
 * Specify the Report Name and Directory where you want to save it.Click Generate Report.
-   ![Report Labelled](https://github.com/user-attachments/assets/68fbe239-a224-425d-b056-be909bb21d0e)
-
+![10](https://github.com/user-attachments/assets/f6977c3c-88f5-4cc8-ae37-9f34b6c5aaa9)
 
 ### Review Alerts:
 * The report gives every possible information about the alert.
