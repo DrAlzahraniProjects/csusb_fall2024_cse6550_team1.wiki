@@ -6,6 +6,9 @@
 4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#usage)
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#troubleshooting)
 
+***
+
+
 # Installation
 
 To install mistral we need to have a latest python 3.11 version installed in your device you can check your python version by using python --version and Using an earlier version of Python may lead to compatibility issues or missing functionality when working with Mistral
@@ -73,9 +76,17 @@ Integration with AI Workflows:
 AI and ML Support: Milvus is compatible with many AI and machine learning frameworks, making it a fitting choice for Mistral's architecture. It allows for easy integration with other components in the AI pipeline, such as embedding generation and model inference.
 Real-Time Data Handling: Milvus supports real-time data insertion and querying, which is crucial for applications that need to update their knowledge base dynamically, such as chatbots or interactive systems.
 
+***
+
+
 # Configuration
 
+***
+
+
 # Implementation
+
+***
 
 
 # Usage
@@ -108,6 +119,9 @@ Real-Time Data Handling: Milvus supports real-time data insertion and querying, 
 * **Application:** Localise material for various locales and cultures or translate text between languages.
 
 * **Usage:** To enhance the quality of translation for specialised or low-resource languages, fine-tune Mistral for particular languages, particularly when combined with language-specific data.
+
+***
+
 
 
 # Troubleshooting
@@ -168,3 +182,6 @@ Balance completeness and performance by keeping an eye on reaction length and ma
 
 * **Solution:** To verify compatibility, examine installed packages and versions using `pip list`.
 Create a virtual environment (`conda` or `venv`) to isolate dependencies, which will improve stability and lessen conflict.
+
+***
+
