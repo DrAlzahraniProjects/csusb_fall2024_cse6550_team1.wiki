@@ -6,6 +6,8 @@
 4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/StreamLit#usage)
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/StreamLit#troubleshooting)
 
+***
+
 # Installation
 ## Inside the Dockerfile
 To set up Streamlit in a Docker container, create a Dockerfile with these steps:
@@ -55,6 +57,8 @@ Once running, the app will be accessible at:
 * http://localhost:5001/team1 
 * http://127.0.0.1:5001/team1
 
+***
+
 # Configuration
 * ###  Add CSS for Styling
 
@@ -70,6 +74,9 @@ To add custom styling, load the `style.css` file within `app.p`y:
     # Load the CSS file
     load_css("assets/style.css")
 ```
+
+***
+
 
 # Implementation
 
@@ -157,6 +164,9 @@ if __name__ == "__main__":
         os.environ["STREAMLIT_RUNNING"] = "1"
         subprocess.run(["streamlit", "run", __file__, "--server.port=5001", "--server.address=0.0.0.0", "--server.baseUrlPath=/team1"])
 ```
+
+***
+
 # Usage
 ## 1. Starting the Application
 Run the Docker container containing your Streamlit app, and it should automatically launch the application on the specified port (e.g., `5001`). You can access it via:
@@ -173,6 +183,7 @@ Here are some basic widgets and elements commonly used in Streamlit:
 *  Display statistics in the sidebar
  `st.sidebar.write(stat)`
 
+***
 
 # Troubleshooting
 Here are some common issues and solutions:
@@ -210,3 +221,4 @@ streamlit run app.py
 * **Issues:** CSS styling or themes are not applying as expected.
 * **Solution:** Ensure that the CSS file is in the correct path and loaded with st.markdown. Use absolute paths if necessary.
 
+***
