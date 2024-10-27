@@ -86,6 +86,11 @@ Real-Time Data Handling: Milvus supports real-time data insertion and querying, 
 
 # Implementation
 
+<img width="461" alt="Screenshot 2024-10-27 at 2 25 21 PM" src="https://github.com/user-attachments/assets/33425b41-9b30-471f-8854-92f799a985f1">
+
+
+<img width="415" alt="Screenshot 2024-10-27 at 2 24 04 PM" src="https://github.com/user-attachments/assets/975b8e9b-a91d-4a43-bb36-792cd106cfd7">
+
 ***
 
 
@@ -137,6 +142,9 @@ Here are some common issues and solutions:
 MISTRAL_API_KEY=your_api_key_here
 ```
 Check that the API key corresponds to the one specified in your Mistral account settings if the problem continues.
+
+<img width="406" alt="Screenshot 2024-10-27 at 2 24 27 PM" src="https://github.com/user-attachments/assets/0066e64b-fd69-47eb-b4b0-cf3383fd0bff">
+
 
 ## 2. Document Retrieval Issues
 
