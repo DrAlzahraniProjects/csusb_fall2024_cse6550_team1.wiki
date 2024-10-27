@@ -90,6 +90,8 @@ import os
 import subprocess
 from RAG import *
 ```
+<img width="280" alt="Screenshot 2024-10-27 at 3 04 04 PM" src="https://github.com/user-attachments/assets/9896f9d8-e173-4799-b01a-3303e39f3f7b">
+
 * ## Define the Main Application Logic
 
 The main application logic is encapsulated within the `main()` function, which sets up the Streamlit interface, loads custom CSS, handles user input, and displays responses.
@@ -104,6 +106,8 @@ def load_css(file_name):
     except FileNotFoundError:
         st.error(f"CSS file '{file_name}' not found.")
 ```
+<img width="731" alt="Screenshot 2024-10-27 at 3 04 38 PM" src="https://github.com/user-attachments/assets/5da2abe1-1894-4e60-a2cb-5a8ce1f5b29e">
+
 * ## Interface Design with Streamlit Widgets
 * ### Headers and Layout
 Streamlit containers are used to define the chatbot’s title and layout. Additionally, custom CSS is added for styling assistant and feedback messages:
@@ -112,6 +116,8 @@ header = st.container()
 header.write("""<div class='chat-title'>Team 1 Support Chatbot</div>""", unsafe_allow_html=True)
 header.write("""<div class='fixed-header'/>""", unsafe_allow_html=True)
 ```
+<img width="749" alt="Screenshot 2024-10-27 at 3 05 03 PM" src="https://github.com/user-attachments/assets/7a679786-7740-412d-a330-92826fa1d034">
+
 <img width="578" alt="Screenshot 2024-10-16 at 11 25 04 AM" src="https://github.com/user-attachments/assets/27fdb398-678d-4557-82f6-142d05539cf0">
 
 * ### Sidebar for Statistics
@@ -127,6 +133,7 @@ statistics = [
 for stat in statistics:
     st.sidebar.write(stat)
 ```
+
 <img width="323" alt="Screenshot 2024-10-16 at 11 21 57 AM" src="https://github.com/user-attachments/assets/0f4d4d5a-ceaa-490f-ac29-3adaf1b21301">
 
 * ### User Input and Assistant Response Handling
@@ -158,11 +165,14 @@ def handle_feedback(message_index, feedback_type):
 Finally, the main function runs the Streamlit app with a specified server configuration. The environment variable `STREAMLIT_RUNNING` ensures that only a single instance is initiated, and a specified port and server address are set for deployment:
 ```
 if __name__ == "__main__":
+    # If streamlit instance is running
     if os.environ.get("STREAMLIT_RUNNING") == "1":
         main()
     else:
-        os.environ["STREAMLIT_RUNNING"] = "1"
-        subprocess.run(["streamlit", "run", __file__, "--server.port=5001", "--server.address=0.0.0.0", "--server.baseUrlPath=/team1"])
+        os.environ["STREAMLIT_RUNNING"] = "1"  # Set the environment variable to indicate Streamlit is running
+		#if multiple processes are being started, you must use Popen followed by run subprocess!
+        subprocess.Popen(["streamlit", "run", __file__, "--server.port=5001", "--server.address=0.0.0.0", "--server.baseUrlPath=/team1"])
+        subprocess.run(["jupyter", "notebook", "--ip=0.0.0.0", "--port=6001", "--no-browser", "--allow-root", "--NotebookApp.base_url=/team1/jupyter"])
 ```
 
 ***
