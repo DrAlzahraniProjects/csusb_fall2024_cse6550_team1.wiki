@@ -170,8 +170,9 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 # Implementation
 ## Step 1: Test the Proxy Setup 
-* Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used [http://testfire.net/](http://testfire.net/).
-   ![8 Website](https://github.com/user-attachments/assets/4abc2986-db64-4c04-b5be-c4c075e5d430)
+* Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used https://sec.cse.csusb.edu/team1/.
+   
+![1](https://github.com/user-attachments/assets/4660f27c-0e36-4cea-b1ec-4fe80e9c170d)
 
 
 * Open ZAP and you can see that the traffic is captured in Sites and History log.
