@@ -1,4 +1,4 @@
-# Contents
+
 
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#installation)
 2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#configuration)
@@ -120,22 +120,30 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 1. Import Necessary Libraries:
 
 
+![Screenshot 2024-10-28 044248](https://github.com/user-attachments/assets/a8b0d505-2f6b-4d40-93d4-5dff73ba1551)
+# Contents
 
 
 2. Load Environment Variables:
 
+![Screenshot 2024-10-28 044330](https://github.com/user-attachments/assets/62644dd2-4dab-4fe1-92db-a581c6ace8fb)
 
 
 3. Initialize Mistral:
 
+![Screenshot 2024-10-28 044403](https://github.com/user-attachments/assets/2914e3e4-28f3-4cc2-9e8b-c4c41ef848de)
 
 
 4. Set Up Vector Store:
 
+![Screenshot 2024-10-28 044602](https://github.com/user-attachments/assets/51f3124b-cfbd-488a-8dd6-7c5907b26410)
 
 
 
 5. Creating the Retrieval Chain:
+
+![Screenshot 2024-10-28 044639](https://github.com/user-attachments/assets/c8b1abf9-16a0-4251-805f-d4ca1b6b8720)
+
 
 <img width="461" alt="Screenshot 2024-10-27 at 2 25 21 PM" src="https://github.com/user-attachments/assets/33425b41-9b30-471f-8854-92f799a985f1">
 
