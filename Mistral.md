@@ -119,7 +119,7 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 
 1. Import Necessary Libraries:
 
-
+![](file:///C:/Users/chapa/Pictures/Screenshots/Screenshot%202024-10-28%20044248.png)
 
 
 2. Load Environment Variables:
