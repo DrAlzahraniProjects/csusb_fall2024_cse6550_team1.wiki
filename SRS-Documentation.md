@@ -21,8 +21,6 @@ Prepared by
 - 1.4 Definitions, Acronyms, and Abbreviations
 - 1.5 Document Conventions
 - 1.6 References and Acknowledgments
-- 1.7 Low Fidelity Design
-- 1.8 Architecture Design
 2. [Overall-Description](#2-overall-description)
 - 2.1 Product Overview
 - 2.2 Product Functionality
@@ -33,6 +31,8 @@ Prepared by
 - 3.2 Hardware Interfaces
 - 3.3 Software Interfaces
 - 3.4 Communication Interfaces
+- 3.5 Low Fidelity Design
+- 3.6 Architecture Design
 4. [Other-Non-Functional-Requirements](#4-other-non-functional-requirements)
 - 4.1 Performance Requirements
 - 4.2 Safety and Security Requirements
@@ -73,16 +73,6 @@ This document uses IEEE SRS guidelines for format and structure. Headings are in
 
 - [IEEE SRS Standards](https://ieeexplore.ieee.org/document/748830)
 
-### 1.7 Low Fidelity Design
-Figma link
-```
-https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0
-```
-
-![image](https://github.com/user-attachments/assets/6023d378-fd8e-4d73-8bb4-edb622a4ea33)
-
-### 1.8 Architecture Design
-![image](https://github.com/user-attachments/assets/c9ac2f82-5d99-4901-9b32-6743014113ee)
 ---
 
 # 2 Overall Description
@@ -136,6 +126,20 @@ The chatbot communicates with users through HTTP/HTTPS protocols, with real-time
 The Campus IT Support Chatbot communicates with users over standard HTTP/HTTPS protocols and provides an API for handling user queries and delivering responses. Real-time interaction is achieved using WebSockets or equivalent real-time communication methods, ensuring users receive fast and interactive responses.
 
 Secure communication is maintained through encryption standards to protect user privacy and data. The chatbot’s backend services, such as FAISS and LangChain, communicate via optimized internal APIs to facilitate fast and efficient data retrieval and processing. This architecture ensures smooth communication between different layers of the system, contributing to the chatbot’s overall efficiency and responsiveness.
+
+### 3.5 Low Fidelity Design
+Figma link
+```
+https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0
+```
+
+![image](https://github.com/user-attachments/assets/6023d378-fd8e-4d73-8bb4-edb622a4ea33)
+
+
+
+### 3.6 Architecture Design
+![image](https://github.com/user-attachments/assets/c9ac2f82-5d99-4901-9b32-6743014113ee)
+
 
 ---
 
