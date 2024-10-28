@@ -63,8 +63,7 @@ Mistral uses milvus in different kinds like
 
 Vector Database Functionality:
 
-Document Embeddings: In applications involving natural language processing (NLP) and AI, document embeddings are numerical representations of text data in a high-dimensional space. These embeddings capture the semantic meaning of the documents, allowing for more effective searches and comparisons.
-Semantic Search: Milvus is specifically designed for managing and querying vector data. It enables semantic search, meaning that users can retrieve documents not just by exact matches but by relevance based on the content's meaning. This is crucial for applications like Mistral, where understanding context is important.
+Document Embeddings: In NLP and AI, document embeddings are numerical representations that capture a document’s semantic meaning, enabling effective search and comparison. Semantic Search: Milvus manages and queries vector data, supporting semantic search to retrieve documents by relevance rather than exact matches—essential for context-driven applications like Mistra
 
 Performance and Scalability:
 
