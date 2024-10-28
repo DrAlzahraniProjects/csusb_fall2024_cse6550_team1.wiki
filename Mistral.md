@@ -63,17 +63,19 @@ Mistral uses milvus in different kinds like
 
 Vector Database Functionality:
 
-Document Embeddings: In NLP and AI, document embeddings are numerical representations that capture a document’s semantic meaning, enabling effective search and comparison. Semantic Search: Milvus manages and queries vector data, supporting semantic search to retrieve documents by relevance rather than exact matches—essential for context-driven applications like Mistra
+Document Embeddings: In NLP and AI, document embeddings are numerical representations that capture a document’s semantic meaning, enabling effective search and comparison. 
+Semantic Search: Milvus manages and queries vector data, supporting semantic search to retrieve documents by relevance rather than exact matches—essential for context-driven applications like Mistral
 
 Performance and Scalability:
 
-Efficient Retrieval: Milvus uses optimized algorithms for fast retrieval of relevant documents, ensuring a responsive user experience. Scalability: As Mistral handles more data and queries, Milvus scales seamlessly, supporting growth in user engagement and data volume without performance loss.
+Efficient Retrieval: Milvus uses optimized algorithms for fast retrieval of relevant documents, ensuring a responsive user experience. 
+Scalability: As Mistral handles more data and queries, Milvus scales seamlessly, supporting growth in user engagement and data volume without performance loss.
 
 Integration with AI Workflows:
 
-AI and ML Support: Milvus is compatible with many AI and machine learning frameworks, making it a fitting choice for Mistral's architecture. It allows for easy integration with other components in the AI pipeline, such as embedding generation and model inference.
-Real-Time Data Handling: Milvus supports real-time data insertion and querying, which is crucial for applications that need to update their knowledge base dynamically, such as chatbots or interactive systems.
 
+AI and ML Support: Milvus integrates well with AI and ML frameworks, making it ideal for Mistral’s architecture by streamlining embedding generation and model inference. 
+Real-Time Data Handling: It supports real-time data updates, essential for dynamic applications like chatbots and interactive systems.
 ***
 
 
