@@ -74,6 +74,11 @@ This document uses IEEE SRS guidelines for format and structure. Headings are in
 - [IEEE SRS Standards](https://ieeexplore.ieee.org/document/748830)
 
 ### 1.7 Low Fidelity Design
+Figma link
+```
+https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0
+```
+
 ![image](https://github.com/user-attachments/assets/6023d378-fd8e-4d73-8bb4-edb622a4ea33)
 
 ### 1.8 Architecture Design
