@@ -67,8 +67,7 @@ Document Embeddings: In NLP and AI, document embeddings are numerical representa
 
 Performance and Scalability:
 
-Efficient Retrieval: Milvus provides optimized algorithms for indexing and searching through large volumes of vector data, which allows for fast retrieval of relevant documents. This is vital for maintaining a responsive user experience in applications where quick results are essential.
-Scalability: As Mistral processes more documents and handles more queries, Milvus can scale to accommodate increased loads without sacrificing performance. This capability is important for applications expecting growth in user engagement and data volume.
+Efficient Retrieval: Milvus uses optimized algorithms for fast retrieval of relevant documents, ensuring a responsive user experience. Scalability: As Mistral handles more data and queries, Milvus scales seamlessly, supporting growth in user engagement and data volume without performance loss.
 
 Integration with AI Workflows:
 
