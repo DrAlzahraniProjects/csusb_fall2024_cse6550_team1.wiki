@@ -102,6 +102,14 @@ This setup is for creating a virtual environment in Python, which is an isolated
 
 # Configuration
 
+
+Configuring Mistral involves setting up environment variables and preparing the connection to your vector store. Here’s how you can do that:
+
+Environment Variables: Create a .env file in your project directory to store sensitive information such as your Mistral API key.
+
+
+Connecting to Milvus: Ensure you have the connection details to your Milvus instance ready. For local instances, the URI it looks like tcp://localhost:19530
+
 ***
 
 
