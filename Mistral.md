@@ -145,10 +145,6 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 ![Screenshot 2024-10-28 044639](https://github.com/user-attachments/assets/c8b1abf9-16a0-4251-805f-d4ca1b6b8720)
 
 
-<img width="461" alt="Screenshot 2024-10-27 at 2 25 21 PM" src="https://github.com/user-attachments/assets/33425b41-9b30-471f-8854-92f799a985f1">
-
-
-<img width="415" alt="Screenshot 2024-10-27 at 2 24 04 PM" src="https://github.com/user-attachments/assets/975b8e9b-a91d-4a43-bb36-792cd106cfd7">
 
 ***
 
