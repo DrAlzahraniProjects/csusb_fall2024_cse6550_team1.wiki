@@ -86,8 +86,15 @@ Make sure your environment is set up with Python 3.10 or later. You can create a
 ```bash
 python -m venv myenv
 source myenv/bin/activate  # On Windows use `myenv\Scripts\activate`
-
 ```
+
+This setup is for creating a virtual environment in Python, which is an isolated workspace for managing dependencies and packages for a specific project.
+
+1. Python Environment Setup: Ensures your project uses Python 3.10 or later, as different Python versions might handle packages and syntax differently.
+
+2. Virtual Environment Creation: Python -m venv myenv creates a virtual environment named myenv. This directory will store all the necessary libraries and dependencies specifically for this project.
+
+3. Activating the Environment: Source myenv/bin/activate (or myenv\Scripts\activate on Windows) "activates" the environment. Once activated, any packages you install will be isolated within myenv instead of affecting the global Python installation on your machine.
 
 
 ***
