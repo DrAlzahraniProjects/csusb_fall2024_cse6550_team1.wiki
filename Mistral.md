@@ -115,6 +115,28 @@ Connecting to Milvus: Ensure you have the connection details to your Milvus inst
 
 # Implementation
 
+Now that you have everything set up, it’s time to implement Mistral in your project. Here’s a simplified example of how you can integrate Mistral into a retrieval-augmented generation (RAG) model:
+
+1. Import Necessary Libraries:
+
+
+
+
+2. Load Environment Variables:
+
+
+
+3. Initialize Mistral:
+
+
+
+4. Set Up Vector Store:
+
+
+
+
+5. Creating the Retrieval Chain:
+
 <img width="461" alt="Screenshot 2024-10-27 at 2 25 21 PM" src="https://github.com/user-attachments/assets/33425b41-9b30-471f-8854-92f799a985f1">
 
 
