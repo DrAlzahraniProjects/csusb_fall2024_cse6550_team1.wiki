@@ -79,6 +79,17 @@ Integration with AI Workflows:
 AI and ML Support: Milvus integrates well with AI and ML frameworks, making it ideal for Mistral’s architecture by streamlining embedding generation and model inference. 
 
 Real-Time Data Handling: It supports real-time data updates, essential for dynamic applications like chatbots and interactive systems.
+
+## 1.3 Python Environment
+Make sure your environment is set up with Python 3.10 or later. You can create a virtual environment to avoid dependency conflicts:
+
+```bash
+python -m venv myenv
+source myenv/bin/activate  # On Windows use `myenv\Scripts\activate`
+
+```
+
+
 ***
 
 
