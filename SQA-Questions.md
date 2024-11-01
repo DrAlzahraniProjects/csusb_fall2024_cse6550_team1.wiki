@@ -52,10 +52,10 @@ What class does Dr. Alzahrani teach?
 Who is Hironori Washizaki?
 ```
 ```
-What is ROI?
+When was CSUSB built?
 ```
 ```
-What are the main components of a quality assurance plan?
+What is the future impact of AI on software quality standards?
 ```
 ```
 What is regression testing?
