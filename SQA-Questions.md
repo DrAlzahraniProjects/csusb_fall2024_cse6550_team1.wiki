@@ -14,7 +14,7 @@ How can I connect to the campus Wi-Fi?
 Who are the Co-Chairs for the 2024/2025 Committee?
 ```
 ```
-Where are the printers located?
+Where are all the printers located?
 ```
 ```
 What are the CoyoteLabs virtual computer lab?
@@ -26,7 +26,7 @@ Is Adobe Creative Cloud available as student software?
 Does CSUSB have accessible technology?
 ```
 ```
-What are the requirements for multi-factor authorization?
+How do I enable multi-factor authorization?
 ```
 ```
 What are Coyote OneCard benefits?
