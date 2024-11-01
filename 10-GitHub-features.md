@@ -1,3 +1,7 @@
+This Wiki provides a detailed overview of 10 essential GitHub features, including setup, usage, and best practices for each. Use this guide to maximize your development workflow and project management.
+
+## Codespace
+
 ### Usage
 * Launch a cloud environment from GitHub or VS Code.
 * Customize your development environment with Docker containers.
