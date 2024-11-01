@@ -1,8 +1,8 @@
-Welcome to ZAP API documentation! 
+**ZAP API Documentation**
 
 # What is ZAP?
 
-Zed attack proxy(ZAP) is world's most widely used free and open-source security scanner used to identify vulnerabilities in web applications.It simulates various attacks and helps security professionals in automation of security testing in development and deployment phases.
+Zed Attack Proxy (ZAP) is the world's most widely used free and open-source security scanner for identifying vulnerabilities in web applications. It simulates various attacks and aids security professionals in automating security testing during development and deployment phases.
 
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#installation)
 2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#configuration)
@@ -15,17 +15,15 @@ Zed attack proxy(ZAP) is world's most widely used free and open-source security 
 ### On MacOS
 
 * Visit the official [ZAP download](https://www.zaproxy.org) page.
-* You'll see two variants for Mac OS and choose whichever suits your system.
+* Choose the appropriate variant for your system:
   * Intel-  amd64
   * Apple Silicon - aarch64
-* If you're not sure about your system just follow the instructions in [Mac OS Support](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor).
-* Click on download button to download the `.dmg` file
-* After the completion of download double click on the `.dmg` file.
-* Drag the ZAP icon into the applications folder in the same window.
-* Open finder and go to the applications folder.
-* Double-click on the ZAP icon to launch it.
-* At this point you might face some common issues.Visit [Troubleshooting](https://github.com/adinasurya/Practice/wiki/ZAP#troubleshooting) to resolve them.
-* ZAP is installed successfully in your system.
+* Download the .dmg file.
+* Open the .dmg file and drag the ZAP icon into the Applications folder.
+Open Finder, go to the Applications folder, and double-click the ZAP icon to launch it.
+
+Note: If you encounter issues, see the [Troubleshooting section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting).
+
 
 ### On Windows
 * Visit the official [ZAP download](https://www.zaproxy.org) page.
