@@ -27,83 +27,62 @@ Note: If you encounter issues, see the [Troubleshooting section](https://github.
 
 ### On Windows
 * Visit the official [ZAP download](https://www.zaproxy.org) page.
-* You'll see two variants for Mac OS and choose whichever suits your system.
-  * Windows(64) Installer
-  * Windows(32) Installer
+* Choose the Windows installer:
+  * **Windows(64) Installer**
+  * **Windows(32) Installer**
 
 ![Screenshot 2024-10-14 120342](https://github.com/user-attachments/assets/cdc87565-2fba-441b-a9fd-8a1c69ea163c)
 
-* Click the download button to download an executable file like ZAP_Version_windows`.exe.`
-* After the completion of download navigate to downloads folder double click on the `.exe` file.
-* You can see the ZAP preparing install4Wizard for setup process.
-* Now go to Start Menu > Search ZAP > Click Enter to launch it.
-* You will see the Welcome page of ZAP.
-* ZAP is installed successfully in your system.
-
+* Download the executable file (e.g., `ZAP_Version_windows.exe`).
+* Navigate to your Downloads folder and double-click the `.exe` file to start the installation.
+* After installation, go to the Start Menu, search for ZAP, and launch it.
 
 ### On Linux
 
 **Update System Packages**
 
-Update your system to ensure all packages are up to date:
-
-             sudo apt update && sudo apt upgrade -y
+       sudo apt update && sudo apt upgrade -y
 
 
 **Install Java**
 
-Zap requires Java. Install it if not already installed:
-
-              sudo apt install default-jre -y && java -version
+       sudo apt install default-jre -y && java -version
 
 
 **Download Zap**
 
-Download the latest version of Zap:
-
-               wget https://github.com/zaproxy/zaproxy/releases/download/v<version>/ZAP_<version>_Linux.tar.gz
+     wget https://github.com/zaproxy/zaproxy/releases/download/v<version>/ZAP_<version>_Linux.tar.gz
 
 
-Replace `<version>` with the actual latest version number (e.g., `2.13.0`).
+Replace `<version>` with the latest version number (`e.g., 2.13.0`).
 
 **Extract and Move**
 
-Extract the downloaded file and move it to `/opt` for easy access:
 
-
-                tar -xvzf ZAP_<version>_Linux.tar.gz && sudo mv ZAP_<version> /opt/ZAP
+     tar -xvzf ZAP_<version>_Linux.tar.gz && sudo mv ZAP_<version> /opt/ZAP
 
 
 **Run Zap**
 
-To start Zap, navigate to the installation directory and run the script:
-
-
-                 cd /opt/ZAP && ./zap.sh
-
-For additional details, refer to the [Zap Download Page](https://www.zaproxy.org/download/).
-
-
-
+     cd /opt/ZAP && ./zap.sh
 
 ***
-
 ### **Verify the Installation**
 
-* After installing, you should verify that Zap is installed correctly:
-  * Open Command Prompt **(Windows)** or Terminal **(Mac/Linux)**.
-  * Type the following command:
+  * Open Command Prompt (Windows) or Terminal (macOS/Linux).
 
-         zap --version
+  * Run the following command:
 
-  * If the installation was successful, you will see a message showing the current version of Zap. This confirms that it is ready to use.
+        zap --version
+
+  * If successful, you will see the current version of ZAP.
 
 ***
 
 ### **Ensure Your System Meets Requirements**
 
-* **Memory:** Zap works best if your system has at least **4GB of RAM**. While it can run on less, performance may be affected.
-* **Python:** If you plan to write scripts with Zap or use it for automation, make sure `Python 3.7` or higher is installed. You can check if Python is installed by running:
+* **Memory:** At least 4GB of RAM recommended.
+* **Python:** For scripting, ensure Python 3.7 or higher is installed. Check with
 
          python --version
 
@@ -111,26 +90,17 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 ![Screenshot 2024-10-17 225545](https://github.com/user-attachments/assets/ebd1f0bf-0e21-4b23-9aa1-d6b074582437)
 
+### **Optional: Adding ZAP to PATH (Linux/macOS)**
+If ZAP is not recognized as a command:
+  1. Edit your `.bashrc` or `.zshrc` file to add ZAP to your PATH:
+        
+        export PATH=$PATH:/path/to/zap
+
+  2. Save the file and apply changes:
+         
+      source ~/.bashrc  # or ~/.zshrc
 
 ***
-
-### **Optional: Adding Zap to PATH (Linux/Mac)**
-
- * If Zap is not recognized as a command after installation, you may need to manually add it to your system's PATH:
-    * Edit your `.bashrc` or `.zshrc` file and add the path to Zap:
-
-           export PATH=$PATH:/path/to/zap
-
-    * Save the file and run `source ~/.bashrc` (or `source ~/.zshrc`) to apply the changes.
-
-***
-
-
-### **Start Using Zap**
-
- * Now that Zap is installed and verified, you can start using it to create automations, handle webhooks, or whatever tasks you need. If you run into issues during installation, check the [Troubleshooting Section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting) for solutions.
-
-
 
 # Configuration
 ## Step 1: Launch ZAP
@@ -144,14 +114,14 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 * Now you will see a list of Add-ons for update.You can update all or just update the ones you need for now or just click Cancel.
    ![Add Ons](https://github.com/user-attachments/assets/fb9e9e8b-f941-4b2a-8ce7-41b9e9e11c71)
 ## Step 2: Set up ZAP Proxy
-* Click on Tools menu and select Options.
+* Click on the **Tools** menu and select **Options**.
    ![1 Options](https://github.com/user-attachments/assets/b594ae59-fecf-4914-aaa5-486d31568449)
-* Under Network settings, click on Local Servers/Proxies and make sure that the default proxy port is set.Here we use 8080.
+* Under **Network Settings**, ensure the default proxy port is set to **8080**.
 
    ![2 Port](https://github.com/user-attachments/assets/6f882de8-a932-4432-9fec-62489fc0d939)
 
 ## Step 3: Configure web browser to use ZAP as a Proxy
-* Open Firefox and open settings.
+* Open Firefox and navigate to Settings.
    ![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
 
 * Search for Network Settings and click on Settings.
@@ -162,8 +132,6 @@ For additional details, refer to the [Zap Download Page](https://www.zaproxy.org
 
 * Now change it to "Manual proxy configuration"and enter the proxy IP.
    ![7 Changed_checked](https://github.com/user-attachments/assets/5ffc8565-27c0-4025-a9c0-74542e4b614f)
-* Don't forget to take a note of entered Proxy IP.
-* Check the box that says: Also use this proxy for HTTPS.
 * Click on OK and apply the new settings.
 
 # Implementation
