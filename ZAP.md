@@ -94,11 +94,11 @@ Replace `<version>` with the latest version number (`e.g., 2.13.0`).
 If ZAP is not recognized as a command:
   1. Edit your `.bashrc` or `.zshrc` file to add ZAP to your PATH:
         
-        export PATH=$PATH:/path/to/zap
+          export PATH=$PATH:/path/to/zap
 
   2. Save the file and apply changes:
          
-      source ~/.bashrc  # or ~/.zshrc
+          source ~/.bashrc  # or ~/.zshrc
 
 ***
 
@@ -136,12 +136,12 @@ If ZAP is not recognized as a command:
 
 # Implementation
 ## Step 1: Test the Proxy Setup 
-* Open Firefox, enter URL of a website as a sample to check whether the traffic is routed through ZAP.Here we used https://sec.cse.csusb.edu/team1/.
+* Open Firefox and enter a sample URL (e.g., https://sec.cse.csusb.edu/team1).
    
 ![1](https://github.com/user-attachments/assets/4660f27c-0e36-4cea-b1ec-4fe80e9c170d)
 
 
-* Open ZAP and you can see that the traffic is captured in Sites and History log.
+* Open ZAP and verify that traffic is captured in the **Sites** and **History** logs.
    ![2](https://github.com/user-attachments/assets/e9607eb2-1640-4c3b-8c76-e2b4db28ef18)
 
 ## Step 2: Scanning Target Website
