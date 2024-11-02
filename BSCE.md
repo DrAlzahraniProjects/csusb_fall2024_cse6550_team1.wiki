@@ -69,14 +69,14 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 
 
 ### Step 2: 2. In Repeater, modify headers:
-    - **Origin Header**: Changing this header helps test if the server restricts connections based on the origin, enhancing security against CSWSH.
-    - **Sec-WebSocket-Key**: Altering this key tests if the server verifies requests, which prevents unauthorized access.
-    - **Sec-WebSocket-Protocol**: Removing this tests server response to missing protocols, identifying if protocol validation is enforced.
+Origin Header: Changing this header helps test if the server restricts connections based on the origin, enhancing security against CSWSH.
+Sec-WebSocket-Key: Altering this key tests if the server verifies requests, which prevents unauthorized access.
+Sec-WebSocket-Protocol: Removing this tests server response to missing protocols, identifying if protocol validation is enforced.
 
 ![Screenshot 2024-10-12 010039](https://github.com/user-attachments/assets/6e283942-976c-4fba-acfc-fcdf2f06f03e)
 
 
-3. In the Repeater tab, changed the Origin header to another domain, changed cookie header, Changed the value of Sec-WebSocket-Key, Removed Sec-WebSocket-Protocol header
+### Step 3: In the Repeater tab, changed the Origin header to another domain, changed cookie header, Changed the value of Sec-WebSocket-Key, Removed Sec-WebSocket-Protocol header
 * To perform the test, send the request and observe if the connection upgrade is successful or if the server denies the request
 
 ![Screenshot 2024-10-12 010136](https://github.com/user-attachments/assets/7b26ebd1-4d76-4e4a-81f6-f2304d1b7924)
