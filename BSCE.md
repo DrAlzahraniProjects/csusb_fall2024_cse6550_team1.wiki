@@ -13,7 +13,7 @@
    ```bash
    https://portswigger.net/burp/releases/download?product=community&version=2023.x.x&type=MacOsX -O burpsuite_community_installer.sh
 
-### step 2: Run the installer script to set up Burp Suite:
+###  Step 2: Run the installer script to set up Burp Suite:
    Run the installer script to set up Burp Suite.
    ```bash
    burpsuite_community_installer.sh
