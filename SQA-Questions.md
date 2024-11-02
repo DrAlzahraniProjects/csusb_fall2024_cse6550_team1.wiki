@@ -63,3 +63,5 @@ What is the future impact of AI on software quality standards?
 ```
 What is regression testing?
 ```
+```
+Can a student apply a part time job in IT support if so what is the process
