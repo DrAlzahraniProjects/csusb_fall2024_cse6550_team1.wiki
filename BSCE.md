@@ -22,14 +22,14 @@ burpsuite_community_installer.sh
 
 # Configuration
 ## Launch Burp Suite
-1.  Launch Burp Suite from the Applications folder and choose "Temporary Project" from the Startup Wizard, then click "Next." 
+### Step 1: Launch Burp Suite from the Applications folder and choose "Temporary Project" to create a new project session. 
 <img width="1429" alt="Screenshot 2024-10-04 at 12 54 46 PM" src="https://github.com/user-attachments/assets/2a002186-6036-4d64-a6da-d13293e0c17f">
 
-2.  Select "Use Burp Defaults" and click "Start Burp" to access the main dashboard with tabs like Proxy, Target, and Repeater.
+### Step 2:  Select "Use Burp Defaults" and click "Start Burp." This will open the main dashboard, where tabs like Proxy, Target, and Repeater are accessible.
 
 <img width="1428" alt="Screenshot 2024-10-04 at 12 55 57 PM" src="https://github.com/user-attachments/assets/5869103d-605b-42b4-b6ca-107f742bfba7">
 
-3. Select the proxy tab and turn on intercept, to intercept the HTTP request as you load the page
+### Step 3: Go to the Proxy tab and turn on "Intercept" mode to capture and view HTTP requests as you load pages.
 
 ![Screenshot 2024-10-12 002816](https://github.com/user-attachments/assets/76a33e91-c82f-422d-aff2-0cc5ed490ce2)
 
