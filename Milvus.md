@@ -9,38 +9,19 @@ Milvus is an open-source vector database optimized for handling and searching la
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#troubleshooting)
 
 # Installation
-## Step 1: Download Docker Compose
-* Download the docker-compose.yml file to deploy milvus using docker compose.Use the below command to download:
+   <img width="482" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
 
-      curl -L -o docker-compose.yml https://github.com/milvus-io/milvus/releases/download/v2.4.12/milvus-standalone-docker-compose.yml
-   <img width="1042" alt="M1" src="https://github.com/user-attachments/assets/eb68c3fb-5103-476c-91b4-66f6330c0d88">
+### `cython`
+      RUN pip install -qU cython
+* Installs Cython, a programming language that makes writing C extensions for Python easier, allowing for performance improvements and the integration of C/C++ code in Python projects, which can enhance the efficiency of the chatbot’s underlying algorithms.
+### `langchain_milvus`
+* It is an integration that conects Milvus with LangChain that enables direct storage, retrieval, and management of embeddings in Milvus, simplifying the connection between LangChain’s language model workflows and Milvus’s vector database capabilities.
+* This integration is especially useful for building retrieval-augmented generation (RAG) applications, allowing our chatbot to efficiently query Milvus for relevant information based on user inputs.
 
-## Step 2: Run Docker Compose
-* Once the download is completed, run docker compose:
-
-      docker-compose up -d
-* Terminal will ask access to get data from other apps,docker.Click Allow.
-   <img width="1058" alt="Screenshot 2024-10-11 at 7 57 23 PM" src="https://github.com/user-attachments/assets/f498d503-2cd8-46cd-9aa7-468027b7132c">
-
-* You will see dependencies like milvus-minio,milvus-etcd,milvus-standalone getting started.
-   <img width="1058" alt="Screenshot 2024-10-11 at 7 57 57 PM" src="https://github.com/user-attachments/assets/8eb2dcba-e8c3-4162-977e-fb08c4841e3c">
-
-## Step 3: Verify Milvus Services
-* Run the following  command to list all the docker containers:
-
-   docker ps
-
-* You should see containers for milvus and its dependencies.
-   <img width="1382" alt="Screenshot 2024-10-11 at 7 59 00 PM" src="https://github.com/user-attachments/assets/d3697d4d-ca9a-4169-9eaf-6612a6036957">
-
-## Step 4: Verifying in Docker Desktop
-* Launch Docker Desktop on your system. You'll see a dashboard that lists all the containers running on your system.
-* In the Containers/Apps tab, look for containers related to your Milvus setup. These containers may include:
-   * milvus-standalone (or similar)
-   * etcd (for metadata storage)
-   * minio (for object storage)
-* Each of these should show as "Running" with a green status indicator.
-   <img width="1709" alt="Screenshot 2024-10-11 at 8 02 56 PM" src="https://github.com/user-attachments/assets/5aa98385-03b9-4623-92fa-000121af0458">
+      RUN pip install -qU langchain_milvus #nemo-curator nemoguardrails
+* NVIDIA NeMo Integration: `nemo-curator` and `nemoguardrails` are optional NVIDIA NeMo packages that enhance the chatbot's functionality when used with Milvus, enabling refined responses and safety controls for handling conversational data.
+   * `nemo-curator`: Enhances chatbot response quality by leveraging NVIDIA’s pre-trained conversational models.
+   * `nemoguardrails`: Adds control over chatbot responses, enforcing accuracy and safety guidelines.
 
 # Configuration
 ## Step 1: Customizing millvus environment
