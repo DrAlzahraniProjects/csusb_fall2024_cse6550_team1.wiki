@@ -138,26 +138,26 @@ If ZAP is not recognized as a command:
 
 # Implementation
 ## Step 1: Test the Proxy Setup 
-* Open Firefox and enter a sample URL (e.g., https://sec.cse.csusb.edu/team1).
-   
-![1](https://github.com/user-attachments/assets/4660f27c-0e36-4cea-b1ec-4fe80e9c170d)
+* Open the web browser and browse a sample URL (e.g., https://sec.cse.csusb.edu/team1).
+   ![ProUI](https://github.com/user-attachments/assets/fdd69ad8-c532-4f8b-bcc9-0894d8c6c8a0)
 
 
 * Open ZAP and verify that traffic is captured in the **Sites** and **History** logs.
-   ![2](https://github.com/user-attachments/assets/e9607eb2-1640-4c3b-8c76-e2b4db28ef18)
+   ![Traffic](https://github.com/user-attachments/assets/429b2570-3d51-46c4-baed-ae3a54e81eb5)
+
 
 ## Step 2: Scanning Target Website
 
 ### Spider the Website:
-* Open ZAP,click on Automated Scan.Paste the URL of our website and click on Attack to attack the website.
-   ![image](https://github.com/user-attachments/assets/ef59af8f-9d4c-4af9-9bd1-041da1b6ccec)
+* Open ZAP,click on Manual Explore.Paste URL of the website and click on Select to attack the website.
+   ![EnterURL](https://github.com/user-attachments/assets/50e351d0-6316-4bcc-82a3-0cb1a53026ff)
 
 * We can see ZAP crawling the website and finding all accessible pages.
-   
-![4](https://github.com/user-attachments/assets/90c59158-840a-4bd2-8ce5-1592aab5fa6a)
+   ![Crawling](https://github.com/user-attachments/assets/a531362b-370f-4166-9124-48420828249e)
 
 * Click on Spider and we can see the below log.
-   ![5](https://github.com/user-attachments/assets/7d0b5ad1-e975-4d22-8a38-dcf04295d9cd)
+   ![Spider](https://github.com/user-attachments/assets/be58e108-4768-42c4-b0dd-5736c9f45e53)
+
 # Usage
 ## Step 1: Scanning
 * Scanning helps identify security vulnerabilities in web applications.
