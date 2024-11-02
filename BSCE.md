@@ -15,11 +15,10 @@ https://portswigger.net/burp/communitydownload
 ```
 
 ###  Step 2: Run the installer script to set up Burp Suite:
-     Run the installer script to set up Burp Suite.
-       
-     ```bash
-     burpsuite_community_installer.sh
-     ```
+Run the installer script to set up Burp Suite.
+```bash
+burpsuite_community_installer.sh
+```
 
 # Configuration
 ## Launch Burp Suite
