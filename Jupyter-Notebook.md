@@ -1,4 +1,4 @@
-Jupyter is a powerful open-source platform for interactive computing . Here's a comprehensive overview of Jupyter, focusing on its key aspects.
+Jupyter is a powerful open-source platform for interactive computing . Here's a comprehensive overview of Jupyter, focusing on its  key aspects.
 # Contents
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/_new?wiki%5Bname%5D=_Footer#installation)
 2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/_new?wiki%5Bname%5D=_Footer#2-configuration)
@@ -193,5 +193,5 @@ pip install <package-name>
 
 
 ## Debugging Tips
-* View detailed error logs by navigating to the terminal where Jupyter is running.
+* View detailed error logs by navigating to the terminal where the Jupyter is running.
 * Use `%debug` magic command to step into any errors within the notebook.
