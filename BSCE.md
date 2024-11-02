@@ -68,20 +68,19 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 * We focus on testing how the server responds to unexpected modifications in Host, Connection, Sec-WebSocket-Key, Sec-WebSocket-Version and Origin
 
 
-### Step 2: 2. In Repeater, modify headers:
-Origin Header: Changing this header helps test if the server restricts connections based on the origin, enhancing security against CSWSH.
-Sec-WebSocket-Key: Altering this key tests if the server verifies requests, which prevents unauthorized access.
-Sec-WebSocket-Protocol: Removing this tests server response to missing protocols, identifying if protocol validation is enforced.
+### Step 2: In Repeater, modify headers:
+* Origin Header: Changing this header helps test if the server restricts connections based on the origin, enhancing security against CSWSH.
+* Sec-WebSocket-Key: Altering this key tests if the server verifies requests, which prevents unauthorized access.
+* Sec-WebSocket-Protocol: Removing this tests server response to missing protocols, identifying if protocol validation is enforced.
 
 ![Screenshot 2024-10-12 010039](https://github.com/user-attachments/assets/6e283942-976c-4fba-acfc-fcdf2f06f03e)
 
 
-### Step 3: In the Repeater tab, changed the Origin header to another domain, changed cookie header, Changed the value of Sec-WebSocket-Key, Removed Sec-WebSocket-Protocol header
-* To perform the test, send the request and observe if the connection upgrade is successful or if the server denies the request
+### Step 3: Click "Send" to observe server response and verify if connections from unauthorized origins are blocked.
 
 ![Screenshot 2024-10-12 010136](https://github.com/user-attachments/assets/7b26ebd1-4d76-4e4a-81f6-f2304d1b7924)
 
-4. Response from the server will be displayed at the right side
+### Step 4: Response from the server will be displayed at the right side
 
 ![Screenshot 2024-10-12 005857](https://github.com/user-attachments/assets/c45389cc-463d-4b2a-9c57-642805dda3e7)
 
@@ -89,7 +88,7 @@ Sec-WebSocket-Protocol: Removing this tests server response to missing protocols
 * The server is blocking WebSocket requests from any origins that aren't the anticipated one.
 * This is a form of protection against Cross-Site WebSocket Hijacking (CSWSH), ensuring that only WebSocket requests from allowed origins can establish a connection
 
-5. Original request response
+### Step 5: Original request response
 
 ![Screenshot 2024-10-12 010234](https://github.com/user-attachments/assets/c25654bb-461d-4410-9298-50e33f976e87)
 
@@ -100,12 +99,11 @@ Sec-WebSocket-Protocol: Removing this tests server response to missing protocols
    * Verify Java is installed.
    ```bash
    java -version
-3. ### If not installed, use Homebrew to install Java:
-   ```bash
-   brew install openjdk
-4. ### Run Burp Suite:
-   ```bash
-   open -a "Burp Suite"
-5. ### High CPU Usage
+
+2. ### SSL/TLS Certificate Error
+* If you encounter SSL/TLS certificate errors, ensure Burp Suite's certificate is installed in your browser.
+* Go to Proxy > Options > Import / export CA Certificate, and follow the instructions for your browser.
+
+3. ### High CPU Usage
    * Reduce threads in Burp Suite settings:
      * Go to Settings > Project Options > Connections > Reduce threads.
