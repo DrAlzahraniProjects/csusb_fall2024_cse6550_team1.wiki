@@ -32,27 +32,30 @@
 
 # Implementation
 ## Capturing HTTP Requests
-1. click on the open browser inside the proxy tab
+### Step 1: Set Up the Intercept
+In the Proxy tab, click "Open Browser" to launch Burp's browser and begin intercepting requests.
 ![Screenshot 2024-10-12 002845](https://github.com/user-attachments/assets/9a757d1d-bbba-4d06-92d3-2070577ee74a)
 
-2. In burp browser search with the team project url
+### Step 2: Capture Team Project URL Requests
+Enter the team project URL in Burp's browser to see the intercepted HTTP requests.
 
 ![Screenshot 2024-10-12 002927](https://github.com/user-attachments/assets/000dd012-096a-43d9-af9a-222cd2c8a6c2)
 
 
-3. Burp Suite intercepted the HTTP requests
+### Step 3: Forward and Monitor Requests
+In the Proxy tab, click "Forward" to pass through requests, and use "HTTP history" to monitor all HTTP traffic.
 
 ![Screenshot 2024-10-12 002940](https://github.com/user-attachments/assets/836380e5-84d9-4628-91a8-96ca16b93e58)
 
-4. Click Forward to allow the requests to pass through while monitoring the traffic and select http history option
+### Step 4: Click Forward to allow the requests to pass through while monitoring the traffic and select http history option
 
 ![Screenshot 2024-10-12 003439](https://github.com/user-attachments/assets/9dc859d6-3490-4807-ad47-255941c5430f)
 
 
 
 # Usage
-## Using Repeater for Testing
-1. Selected WebSocket request to test for vulnerabilities in a WebSocket request, send this to repeater and view the request in the repeater tab
+## Using Repeater for Testing WebSocket Vulnerabilities
+### Step 1: Select a WebSocket request to test for vulnerabilities by sending it to the Repeater tab.
 
 ![Screenshot 2024-10-12 005241](https://github.com/user-attachments/assets/689873b2-2b34-42b6-9a70-355831b35372)
 
@@ -61,7 +64,10 @@
 * We focus on testing how the server responds to unexpected modifications in Host, Connection, Sec-WebSocket-Key, Sec-WebSocket-Version and Origin
 
 
-2. View Request in repeater tab
+### Step 2: 2. In Repeater, modify headers:
+    - **Origin Header**: Changing this header helps test if the server restricts connections based on the origin, enhancing security against CSWSH.
+    - **Sec-WebSocket-Key**: Altering this key tests if the server verifies requests, which prevents unauthorized access.
+    - **Sec-WebSocket-Protocol**: Removing this tests server response to missing protocols, identifying if protocol validation is enforced.
 
 ![Screenshot 2024-10-12 010039](https://github.com/user-attachments/assets/6e283942-976c-4fba-acfc-fcdf2f06f03e)
 
