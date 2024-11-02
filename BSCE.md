@@ -76,7 +76,7 @@
 ![Screenshot 2024-10-12 005857](https://github.com/user-attachments/assets/c45389cc-463d-4b2a-9c57-642805dda3e7)
 
 * The response we received is "Cross origin websockets not allowed", It prevents WebSocket connections from unauthorized origins
-* The server is rejecting WebSocket requests that come from origins other than the expected one
+* The server is blocking WebSocket requests from any origins that aren't the anticipated one.
 * This is a form of protection against Cross-Site WebSocket Hijacking (CSWSH), ensuring that only WebSocket requests from allowed origins can establish a connection
 
 5. Original request response
