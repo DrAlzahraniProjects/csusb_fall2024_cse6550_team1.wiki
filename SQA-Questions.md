@@ -31,6 +31,9 @@ How do I enable multi-factor authorization?
 ```
 What are Coyote OneCard benefits?
 ```
+```
+why can't i get access for wireless prints through phone
+```
 
 ## Unanswerable
 ```
