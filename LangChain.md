@@ -36,7 +36,7 @@ pip install torch
 
 # Configuration
 ## Step 1: Configure MistralAI API Key
-Set up your MistralAI API key for language model integration:
+Set up your MistralAI API key for language model integration
 ```
 import os
 
@@ -69,7 +69,7 @@ def configure_milvus_connection(uri: str = MILVUS_URI):
 
 # Implementation
 ## Example:Creating a Milvus Collection and Inserting Data
-* To store vectors in Milvus, create a collection and insert vectors:
+* To store vectors in Milvus, create a collection and insert vectors
 ```
 from pymilvus import Collection, FieldSchema, CollectionSchema, DataType
 
