@@ -166,7 +166,8 @@ If ZAP is not recognized as a command:
 * Passive scanning is an automatic, non-intrusive process that analyzes HTTP traffic without interacting directly with the target application.
 * Passive scanning doesn't need any explicit initiation but we can set rules.
    * Tools > Options > Passive Scanner.
-   ![Screenshot 2024-10-26 225145](https://github.com/user-attachments/assets/cc95f391-9082-482e-a23b-49c81b240432)
+   ![PassScan](https://github.com/user-attachments/assets/d5321929-9ec6-4fb3-8ea8-b11318a9ea10)
+
 
 * Passive Scanning runs in the background as you browse or use the application and helps detect issues such as:
    * Weak HTTP headers (e.g., missing security headers)
@@ -181,31 +182,30 @@ If ZAP is not recognized as a command:
 * Active scanning should be used after passive scanning, especially in testing or staging environments, as it can affect the target system's performance or trigger security alerts.
 
 * Back to ZAP, after Spider completing its task, click on "+" and click on Active Scan to initiate an active scan.
-![6](https://github.com/user-attachments/assets/81081a55-96d3-4a3d-a000-95cd3541d6d4)
+   ![ActScan](https://github.com/user-attachments/assets/bb501833-a2b8-4e5e-bf20-dc876cdfb718)
+
 * We can see ZAP performing vulnerability tests on our website.
-![7](https://github.com/user-attachments/assets/46975516-3226-47a3-9c29-add20ccc7deb)
+   ![Vulns](https://github.com/user-attachments/assets/f84323ea-3ce6-49d9-a43c-69fe68ae21a7)
+
 ### Results
 * After scanning, ZAP logs any security issue in the Alerts tab.
 * We can also view in detail information regarding each alert which includes level of risk and also a solution.
-
-![8](https://github.com/user-attachments/assets/b8c8ec75-42b0-4621-9f93-9789c7e2a313)
+   ![Alerts](https://github.com/user-attachments/assets/ab7fd52d-0f3b-4053-8142-ecc7fadc3aa2)
 
 ## Step 2: Analyzing Results
 ### Generating a Report:
-* Click on Report menu and select Generate Report.
-![9](https://github.com/user-attachments/assets/b3e030ba-6c3a-4806-92d4-b43de9f8207f)
-
+* Click on Report menu and select Generate Rep
+   ![GenRep](https://github.com/user-attachments/assets/472653ea-f316-4d7e-9c7a-7c710b66af2b)
+ort.
 * Specify the Report Name and Directory where you want to save it.Click Generate Report.
-![10](https://github.com/user-attachments/assets/f6977c3c-88f5-4cc8-ae37-9f34b6c5aaa9)
-
+   ![RepSave](https://github.com/user-attachments/assets/f21c26bb-ce19-4525-af08-aa728d4b49c0)
 ### Review Alerts:
 * The report gives every possible information about the alert.
-![11](https://github.com/user-attachments/assets/3455f7c5-27d3-424d-9295-0748fce742ba)
-
+   ![Report1](https://github.com/user-attachments/assets/aea1af8b-eb18-4897-9525-a8091bd008ff)
 * ZAP will categorize the vulnerabilities detected in the website.
-![12](https://github.com/user-attachments/assets/1c4b300f-fa0f-4803-b3f2-6468f737fd70)
+   ![VulnCat](https://github.com/user-attachments/assets/a68d2340-ef37-4d95-a5d2-2bac0bdef577)
 * It also specifies the API call that caused the vulnerability.
-![13](https://github.com/user-attachments/assets/dbe7cdd3-2122-4c43-9b71-73604fee655c)
+   ![Rep2](https://github.com/user-attachments/assets/eae7cdb0-db50-4368-a4d2-3e84d0bbea86)
 * Wanna have a look how a report looks like? You can access it [here](////).
 # Troubleshooting
 
