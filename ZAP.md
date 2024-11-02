@@ -16,13 +16,16 @@ Zed Attack Proxy (ZAP) is the world's most widely used free and open-source secu
 
 * Visit the official [ZAP download](https://www.zaproxy.org) page.
 * Choose the appropriate variant for your system:
-  * Intel-  amd64
-  * Apple Silicon - aarch64
+  * **Intel-  amd64**
+  * **Apple Silicon - aarch64**
+   <img width="1710" alt="Screenshot 2024-11-02 at 12 29 42 AM" src="https://github.com/user-attachments/assets/a3fd80d0-b96e-40a7-b147-62988e5d1886">
+
+* If you are unsure about the variant get some help from [here](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor.).
 * Download the .dmg file.
 * Open the .dmg file and drag the ZAP icon into the Applications folder.
 Open Finder, go to the Applications folder, and double-click the ZAP icon to launch it.
 
-Note: If you encounter issues, see the [Troubleshooting section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting).
+Note: You might face some common installation issues, see the [Troubleshooting section](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting).
 
 
 ### On Windows
@@ -30,8 +33,6 @@ Note: If you encounter issues, see the [Troubleshooting section](https://github.
 * Choose the Windows installer:
   * **Windows(64) Installer**
   * **Windows(32) Installer**
-
-![Screenshot 2024-10-14 120342](https://github.com/user-attachments/assets/cdc87565-2fba-441b-a9fd-8a1c69ea163c)
 
 * Download the executable file (e.g., `ZAP_Version_windows.exe`).
 * Navigate to your Downloads folder and double-click the `.exe` file to start the installation.
@@ -88,7 +89,8 @@ Replace `<version>` with the latest version number (`e.g., 2.13.0`).
 
  * If Python isn't installed, visit [Python's official website](https://www.python.org/downloads/) and download the latest version for your system.
 
-![Screenshot 2024-10-17 225545](https://github.com/user-attachments/assets/ebd1f0bf-0e21-4b23-9aa1-d6b074582437)
+   <img width="1710" alt="Screenshot 2024-11-02 at 12 32 13 AM" src="https://github.com/user-attachments/assets/aaddfe5b-80a5-4081-a630-6ff50565b87a">
+
 
 ### **Optional: Adding ZAP to PATH (Linux/macOS)**
 If ZAP is not recognized as a command:
