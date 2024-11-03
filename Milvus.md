@@ -170,8 +170,16 @@ Milvus is an open-source vector database optimized for handling and searching la
                 connection_args={"uri": uri},
             )
 * The `load_existing_db` function loads an existing vector store in the Milvus database, using the specified collection name and embedding function. This function allows reusing previously stored vectors without re-computation.
+
    <img width="430" alt="ld_vect_str" src="https://github.com/user-attachments/assets/d2bbb2a5-a38d-47b6-b342-f73cdf4e4ee0">
 
+## Importing milvus functions
+* Import `milvus_initialization` into `app.py` from `RAG.py`
+
+   <img width="670" alt="App1" src="https://github.com/user-attachments/assets/1834c2da-ab79-4263-af26-42282af0301a">
+
+* Initialize the Milvus vector store by calling the `initialize_milvus` function.
+   <img width="1338" alt="App2" src="https://github.com/user-attachments/assets/1b517435-2e29-4490-b126-0ae86a62e809">
 
 # Troubleshooting
 ### Security considerations
