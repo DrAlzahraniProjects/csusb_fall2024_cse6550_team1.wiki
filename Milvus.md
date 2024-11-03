@@ -146,6 +146,32 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="388" alt="vect_str_check" src="https://github.com/user-attachments/assets/c77cb8ae-5fae-4ec6-b8cb-e695be6903f0">
 
+## Create New Vector Store
+* The `create_vector_store` function creates a new vector store in Milvus using the provided documents and embeddings.
+      def create_vector_store(docs, embeddings, uri):
+* Creates a new vector store by passing documents and embeddings to the Milvus database, with additional parameters for the collection name and connection URI.
+* It also drops any existing collection with the same name before creating a new one.
+
+          vector_store = Milvus.from_documents(
+             documents=docs,
+             embedding=embeddings,
+             collection_name="IT_support",
+             connection_args={"uri": uri},
+             drop_old=True,  # Drops any existing collection with the name "IT_support" to start fresh.
+          )
+   <img width="448" alt="crt_vect_str" src="https://github.com/user-attachments/assets/effa677b-aee0-470f-91b0-516cbb768694">
+
+## Load Existing Vector Store
+* Loads the vector store from the specified collection name "IT_support" in Milvus, using an embedding function and connection URI.
+
+            vector_store = Milvus(
+                collection_name="IT_support",
+                embedding_function=get_embedding_function(),
+                connection_args={"uri": uri},
+            )
+* The `load_existing_db` function loads an existing vector store in the Milvus database, using the specified collection name and embedding function. This function allows reusing previously stored vectors without re-computation.
+   <img width="430" alt="ld_vect_str" src="https://github.com/user-attachments/assets/d2bbb2a5-a38d-47b6-b342-f73cdf4e4ee0">
+
 
 # Troubleshooting
 ### Security considerations
