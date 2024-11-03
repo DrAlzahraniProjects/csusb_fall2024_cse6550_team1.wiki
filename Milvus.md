@@ -92,49 +92,59 @@ Milvus is an open-source vector database optimized for handling and searching la
       response = retrieval_chain.invoke({"input": f"{query}"})
 
 # Usage
-## Perform Vector Searches in Milvus
-* Once data is inserted into the Milvus collection, you can perform vector similarity searches to find the nearest vectors. Milvus supports various similarity metrics, such as L2 (Euclidean distance), IP (Inner Product), and others.
+## Initialize Milvus Vector Store
+* This function `initialize_milvus` is designed to initialize the Milvus vector store.
 
-      from pymilvus import connections, Collection, DataType 
-      import random
+   <img width="512" alt="Initialize_Milvus" src="https://github.com/user-attachments/assets/9df31fc4-4a0b-4bfd-9eb8-749ab54c9517">
 
-      #Establish a connection to Milvus
-      connections.connect("default", host="localhost", port="19530")
+* Checks if a vector store already exists at the specified `uri` by calling the `vector_store_check` function. If the store exists, it loads the existing vector store using the `load_existing_db` function.
 
-      #Load the collection you created earlier
-      collection = Collection("example_collection")
+       if vector_store_check(uri):
+          vector_store = load_existing_db(uri)
 
-      #Create an index on the 'vector' field of the collection
-      index_params = {
-          "index_type": "IVF_FLAT",  # You can choose other types like IVF_SQ8, HNSW, etc.
-          "metric_type": "L2",  # L2 distance metric for similarity
-          "params": {"nlist": 128}
-      }
+* If the vector store does not exist:
+   * Retrieve embeddings for document representation
 
-      #Build the index
-      collection.create_index(field_name="vector", index_params=index_params)
+          embeddings = get_embedding_function()
 
-      #Load the collection into memory
-      collection.load()
+   * Load documents from an external source
 
-      #Define query data for the search (first 10 random vectors)
-      query_data = [[random.random() for _ in range(128)] for _ in range(10)]  # Generate 10  random vectors
+          documents = load_documents_from_web()
 
-      #Perform a similarity search in Milvus
-      search_params = {"metric_type": "L2", "params": {"nprobe": 10}}
+   * Count and log the total number of documents loaded
 
-      #Search for the top 5 vectors similar to the query data
-      results = collection.search(query_data, "vector", search_params, limit=5)
- 
-      #Display the search results
-      for i, result in enumerate(results):
-          print(f"Results for query vector {i}:")
-          for match in result:
-              print(f"  - ID: {match.id}, Distance: {match.distance}")
+          print(f"Total documents loaded: {len(documents)}")  # Outputs the total number of documents loaded.
 
-   <img width="1133" alt="Screenshot 2024-10-11 at 9 05 38 PM" src="https://github.com/user-attachments/assets/528823ac-317f-481c-8d19-15dc131e15f9">
+   * Split documents into manageable chunks for processing
 
-   <img width="837" alt="Screenshot 2024-10-11 at 9 05 15 PM" src="https://github.com/user-attachments/assets/b437265b-6bd7-465f-b155-40e0dc556e89">
+          docs = split_documents(documents=documents)
+
+   * Create a new vector store with embeddings and chunks
+
+          vector_store = create_vector_store(docs, embeddings, uri)
+
+## Check for Existing Vector Store
+* This function vector_store_check verifies if a Milvus vector store already exists for the specified uri.
+
+       def vector_store_check(uri):
+
+* Extracts the directory path from the `uri`
+
+       head = os.path.split(uri)
+
+* Creates the directory path if it doesn't already exist to avoid file-not-found errors
+
+       os.makedirs(head[0], exist_ok=True)
+
+* Connects to the Milvus database using the default connection
+
+      connections.connect("default", uri=uri)
+
+* Checks if the collection "IT_support" exists in the database and returns True if it does, False otherwise
+
+       return utility.has_collection("IT_support")
+
+   <img width="388" alt="vect_str_check" src="https://github.com/user-attachments/assets/c77cb8ae-5fae-4ec6-b8cb-e695be6903f0">
 
 
 # Troubleshooting
