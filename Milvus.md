@@ -9,12 +9,10 @@ Milvus is an open-source vector database optimized for handling and searching la
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#troubleshooting)
 
 # Installation
-* We are using `langchain_milvus` in our project
-
-   <img width="482" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
+* We are using `langchain_milvus` in our project.This integration connects LangChain and Milvus, enabling the chatbot to efficiently retrieve relevant information for user queries from the Milvus vector database.
 
 ### `cython`
-* Installs Cython, a programming language that makes writing C extensions for Python easier, allowing for performance improvements and the integration of C/C++ code in Python projects, which can enhance the efficiency of the chatbot’s underlying algorithms
+* Cython allows for Python and C/C++ integration, improving performance. Learn more at [Cython Documentation](https://cython.org).
 
       RUN pip install -qU cython
 
@@ -24,8 +22,12 @@ Milvus is an open-source vector database optimized for handling and searching la
 
       RUN pip install -qU langchain_milvus #nemo-curator nemoguardrails
 * NVIDIA NeMo Integration: `nemo-curator` and `nemoguardrails` are optional NVIDIA NeMo packages that enhance the chatbot's functionality when used with Milvus, enabling refined responses and safety controls for handling conversational data
-   * `nemo-curator`: Enhances chatbot response quality by leveraging NVIDIA’s pre-trained conversational models
-   * `nemoguardrails`: Adds control over chatbot responses, enforcing accuracy and safety guidelines
+   * NeMo includes advanced conversational AI models. Learn more at [NVIDIA NeMo](https://developer.nvidia.com/nemo).
+   * `nemo-curator`: Enhances chatbot response quality by refining responses with NVIDIA’s pre-trained conversational models, improving context understanding.
+   * `nemoguardrails`: Adds a layer of safety by filtering responses, enforcing guidelines to avoid inappropriate outputs.
+
+
+   <img width="482" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
 
 # Configuration
 ## Step 1: Customizing millvus environment
@@ -45,37 +47,40 @@ Milvus is an open-source vector database optimized for handling and searching la
    <img width="1709" alt="Screenshot 2024-10-11 at 8 13 07 PM" src="https://github.com/user-attachments/assets/cc956a89-8a70-4fbd-b07c-8331eab79e4c">
 
 # Implementation
-### Importing Milvus
-   <img width="339" alt="Config1" src="https://github.com/user-attachments/assets/d30a316a-dd2e-41cf-8810-46bdfa9cf679">
-
+## Step 1: Importing Milvus
 * Importing the Milvus module from LangChain for using Milvus as a vector store to store and retrieve embeddings, crucial for similarity searches in the chatbot
 
       from langchain_milvus import Milvus
 
-### Establishing Connection to Milvus Server
+   <img width="339" alt="Config1" src="https://github.com/user-attachments/assets/d30a316a-dd2e-41cf-8810-46bdfa9cf679">
+
+## Step 2: Establishing Connection to Milvus Server
+* This step connects the chatbot to the Milvus vector database server, allowing it to access and retrieve vector data efficiently during runtime.
+
+    from pymilvus import connections, utility
+
    <img width="316" alt="Config2" src="https://github.com/user-attachments/assets/f9140e0b-c105-4e25-a02b-0436a9bddaa7">
 
-### `connections` 
+#### `connections` 
 * Connecting to the Milvus server to effectively manage and query the vector store, ensuring that the chatbot can access and utilize the stored embeddings as needed
-### `utility`
+#### `utility`
 * Importing utility functions from PyMilvus for efficient vector management and to verify the server's operational status, which is vital for maintaining a reliable backend for the chatbot
 
       from pymilvus import connections, utility
 
-### Configuring Database and Embedding Model
-   <img width="413" alt="Screenshot 2024-11-02 at 5 09 46 PM" src="https://github.com/user-attachments/assets/16af3042-43ca-4652-8c50-b46a27451a14">
-
+## Step 3: Configuring Database and Embedding Model
 * Defining the URI for the Milvus database file to pinpoint where the embeddings are stored, thus guaranteeing that the chatbot's vector store remains accessible for retrieval operations
 
        MILVUS_URI = "milvus/milvus_vector.db"
+
 * Specifying the model name for generating embeddings, which allows the chatbot to convert text into vector representations using the designated sentence-transformers model
 
        MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
-### Loading Vector Store and Configuring Retrieval Mechanisms
-   <img width="794" alt="Screenshot 2024-11-02 at 5 11 18 PM" src="https://github.com/user-attachments/assets/00732e81-1279-4be0-b98d-e655c9363a6a">
+   <img width="413" alt="Screenshot 2024-11-02 at 5 09 46 PM" src="https://github.com/user-attachments/assets/16af3042-43ca-4652-8c50-b46a27451a14">
 
-* Loading the existing vector store database from the specified Milvus URI, enabling the chatbot to efficiently retrieve previously stored embeddings for processing queries
+## Step 4: Loading Vector Store and Configuring Retrieval Mechanisms
+* Loading the existing vector store database from the specified `MILVUS_URI`, enabling the chatbot to efficiently retrieve previously stored embeddings for processing queries
 
        vector_store = load_existing_db(uri=MILVUS_URI)
 * Setting up the retriever to conduct searches within the vector store using the "mmr" search type, applying a score threshold and limiting results to the top 5 matches to enhance the relevance of the chatbot's responses
@@ -93,13 +98,12 @@ Milvus is an open-source vector database optimized for handling and searching la
 
       response = retrieval_chain.invoke({"input": f"{query}"})
 
+   <img width="794" alt="Screenshot 2024-11-02 at 5 11 18 PM" src="https://github.com/user-attachments/assets/00732e81-1279-4be0-b98d-e655c9363a6a">
+
 # Usage
-### Initialize Milvus Vector Store
+## Step 1: Initialize Milvus Vector Store
 * This function `initialize_milvus` is designed to initialize the Milvus vector store
-
-   <img width="512" alt="Initialize_Milvus" src="https://github.com/user-attachments/assets/9df31fc4-4a0b-4bfd-9eb8-749ab54c9517">
-
-* Checks if a vector store already exists at the specified `uri` by calling the `vector_store_check` function. If the store exists, it loads the existing vector store using the `load_existing_db` function
+* First it checks if a vector store already exists at the specified `uri` by calling the `vector_store_check` function. If the store exists, it loads the existing vector store using the `load_existing_db` function
 
        if vector_store_check(uri):
           vector_store = load_existing_db(uri)
@@ -125,8 +129,12 @@ Milvus is an open-source vector database optimized for handling and searching la
 
           vector_store = create_vector_store(docs, embeddings, uri)
 
-### Check for Existing Vector Store
-* This function vector_store_check verifies if a Milvus vector store already exists for the specified uri
+   <img width="512" alt="Initialize_Milvus" src="https://github.com/user-attachments/assets/9df31fc4-4a0b-4bfd-9eb8-749ab54c9517">
+
+
+
+## Step 2: Check for Existing Vector Store
+* The function `vector_store_check` verifies if a Milvus vector store already exists for the specified uri
 
        def vector_store_check(uri):
 
@@ -148,7 +156,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="388" alt="vect_str_check" src="https://github.com/user-attachments/assets/c77cb8ae-5fae-4ec6-b8cb-e695be6903f0">
 
-### Create New Vector Store
+## Step 3: Create New Vector Store
 * The `create_vector_store` function creates a new vector store in Milvus using the provided documents and embeddings
       def create_vector_store(docs, embeddings, uri):
 * Creates a new vector store by passing documents and embeddings to the Milvus database, with additional parameters for the collection name and connection URI
@@ -163,7 +171,7 @@ Milvus is an open-source vector database optimized for handling and searching la
           )
    <img width="448" alt="crt_vect_str" src="https://github.com/user-attachments/assets/effa677b-aee0-470f-91b0-516cbb768694">
 
-### Load Existing Vector Store
+## Step 4: Load Existing Vector Store
 * Loads the vector store from the specified collection name "IT_support" in Milvus, using an embedding function and connection URI
 
             vector_store = Milvus(
@@ -175,20 +183,22 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="430" alt="ld_vect_str" src="https://github.com/user-attachments/assets/d2bbb2a5-a38d-47b6-b342-f73cdf4e4ee0">
 
-### Importing milvus functions
+## Step 5: Importing milvus functions
 * Import `milvus_initialization` into `app.py` from `RAG.py`
 
    <img width="670" alt="App1" src="https://github.com/user-attachments/assets/1834c2da-ab79-4263-af26-42282af0301a">
 
 * Initialize the Milvus vector store by calling the `initialize_milvus` function
+
    <img width="1338" alt="App2" src="https://github.com/user-attachments/assets/1b517435-2e29-4490-b126-0ae86a62e809">
 
 # Troubleshooting
 ### Connection Issues
 * Problems connecting to the Milvus server, resulting in timeout errors or inability to access the vector store
-   * Ensure the Milvus server is running. Check its status with commands specific to your operating system
-   * Verify that the connection URI is correctly formatted, and the hostname and port are correct
-   * Check network settings, including firewall rules, that may be blocking access to the server
+   * Verify Milvus Server Status: Run `docker ps` to check if the Milvus container is active. 
+   * Confirm Network Access: Use `ping` or `curl` to check access to the Milvus server.
+   * Firewall Configuration: Ensure no firewall rules block the server port.
+
 ### Security considerations
 * HTTPS Configuration: Serve the Streamlit app over HTTPS, especially in production, using reverse proxies like Apache or Nginx.
 ### Embedding Retrieval Failures
@@ -199,7 +209,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 
 ### Version Compatibility Problems
 * Issues may arise if there is a mismatch between the PyMilvus library version and the Milvus server version
-   * Check the compatibility matrix in the Milvus documentation to ensure you are using compatible versions
+   * Ensure your `PyMilvus` version matches the Milvus server version using [Milvus Compatibility Matrix](https://milvus.io/docs/versioning.md)
    * Update the PyMilvus library using `pip install --upgrade pymilvus` to ensure you have the latest features and fixes
 
 ###  Performance Issues
@@ -210,5 +220,5 @@ Milvus is an open-source vector database optimized for handling and searching la
 
 ### Debugging Logs
 * If problems persist, users can refer to the Milvus server logs for detailed error messages and diagnostics
-   * Access log files located in the Milvus installation directory
+   * Access log files located in the Milvus installation directory (usually located at `/var/log/milvus/`)
    * Review the logs to identify specific errors or warnings that can provide insight into the issues being faced
