@@ -182,27 +182,31 @@ Milvus is an open-source vector database optimized for handling and searching la
    <img width="1338" alt="App2" src="https://github.com/user-attachments/assets/1b517435-2e29-4490-b126-0ae86a62e809">
 
 # Troubleshooting
+### Connection Issues
+* Problems connecting to the Milvus server, resulting in timeout errors or inability to access the vector store
+   * Ensure the Milvus server is running. Check its status with commands specific to your operating system.
+   * Verify that the connection URI is correctly formatted, and the hostname and port are correct
+   * Check network settings, including firewall rules, that may be blocking access to the server
 ### Security considerations
 * HTTPS Configuration: Serve the Streamlit app over HTTPS, especially in production, using reverse proxies like Apache or Nginx.
-### Connection issues
-* "Failed to connect to server"
-   * Ensure the Milvus service is running and accessible on the correct port (default is 19530).
-   * Check network settings and firewall rules that might block the connection.
-   * Use docker logs milvus to inspect logs for any connectivity errors.
-* Performance tuning: Adjust the configuration files and environment variables to optimize performance.
-### Checking logs for any errors
-* Log inspection and direct interaction with the container can be performed to diagnose problems:
+### Embedding Retrieval Failures
+* We may encounter errors when attempting to retrieve embeddings or receive empty results
+   * Confirm that embeddings have been successfully inserted into the vector store by checking the database status
+   * Ensure that the retrieval query is correctly structured, and the vector dimensions match those stored in the database
+   * Adjust the search parameters such as score thresholds to allow for more flexible retrieval options
 
-      docker logs milvus-standalone
+### Version Compatibility Problems
+* Issues may arise if there is a mismatch between the PyMilvus library version and the Milvus server version
+   * Check the compatibility matrix in the Milvus documentation to ensure you are using compatible versions.
+   * Update the PyMilvus library using `pip install --upgrade pymilvus` to ensure you have the latest features and fixes
 
-   <img width="1710" alt="Screenshot 2024-10-11 at 9 06 22 PM" src="https://github.com/user-attachments/assets/e28f68e3-d417-4b98-9010-5b1caa1dd5ec">
+###  Performance Issues
+* Slow response times during embedding storage or retrieval may occur, affecting the chatbot's responsiveness
+   * Optimize data ingestion by using batching for bulk operations to improve efficiency
+   * Monitor server resources (CPU, memory, and disk usage) to identify bottlenecks
+   * Tune Milvus configuration settings like `insert_timeout` and `search_timeout` to better suit your workload
 
-### Restarting milvus dependencies if needed
-* If we encounter issues with the any milvus dependency, restart the container using the following commands:
-      docker restart milvus-standalone
-   ![Screenshot 2024-10-11 at 9 13 13 PM](https://github.com/user-attachments/assets/4e4edfa8-62da-4718-9f94-5c337ce3caee)
-
-* Using docker compose
-       docker-compose restart
-
-   ![Screenshot 2024-10-11 at 9 14 14 PM](https://github.com/user-attachments/assets/44049be4-3998-494c-a529-7bc15cb12ed8)
+### Debugging Logs
+* If problems persist, users can refer to the Milvus server logs for detailed error messages and diagnostics
+   * Access log files located in the Milvus installation directory
+   * Review the logs to identify specific errors or warnings that can provide insight into the issues being faced
