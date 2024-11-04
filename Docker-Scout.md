@@ -71,7 +71,7 @@ Docker Scout is a powerful tool for enhancing container security and managing th
 <img width="962" alt="Screenshot 2024-10-14 133539" src="https://github.com/user-attachments/assets/f4c7d856-110d-4ed3-9aa5-8b586dff9061">
 <img width="960" alt="Screenshot 2024-10-14 134622" src="https://github.com/user-attachments/assets/cf342850-b176-452a-942a-39fa9bab2bfe">
 
-
+![Screenshot 2024-11-04 001306](https://github.com/user-attachments/assets/e84fd2ee-4b9f-4ff4-bdb4-49e2a076f2a0)
 
 # Troubleshooting
 ## **Common Issues**:
