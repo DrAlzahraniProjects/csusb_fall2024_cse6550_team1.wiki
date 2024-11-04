@@ -12,12 +12,13 @@ Milvus is an open-source vector database optimized for handling and searching la
 * We are using `langchain_milvus` in our project.This integration connects LangChain and Milvus, enabling the chatbot to efficiently retrieve relevant information for user queries from the Milvus vector database.
 
 ### `cython`
-* Cython allows for Python and C/C++ integration, improving performance. Learn more at [Cython Documentation](https://cython.org).
+* [Cython] (https://cython.org) allows for performance improvements and enables the integration of C/C++ code into Python projects
+* This integration can enhance the efficiency and speed of the chatbot's underlying algorithms, making it more responsive and effective
 
       RUN pip install -qU cython
 
 ### `langchain_milvus`
-* It is an integration that conects Milvus with LangChain that enables direct storage, retrieval, and management of embeddings in Milvus, simplifying the connection between LangChain’s language model workflows and Milvus’s vector database capabilities
+* It is an integration that connects Milvus with LangChain that enables direct storage, retrieval, and management of embeddings in Milvus, simplifying the connection between LangChain’s language model workflows and Milvus’s vector database capabilities
 * This integration is especially useful for building retrieval-augmented generation (RAG) applications, allowing our chatbot to efficiently query Milvus for relevant information based on user inputs
 
       RUN pip install -qU langchain_milvus #nemo-curator nemoguardrails
@@ -30,31 +31,19 @@ Milvus is an open-source vector database optimized for handling and searching la
    <img width="482" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
 
 # Configuration
-## Step 1: Customizing millvus environment
-* To customize Milvus settings, you can either modify the docker-compose.yml file or provide environment variables when launching the container
-* For example, to adjust Milvus's cache capacity, you can update the environment variables in the docker-compose.yml file as shown below:
+## Step 1:Install Milvus Dependencies:
+* Ensure Milvus-related Python packages are included in your `requirements.txt` file and installed during the Docker image setup
 
-      #Example environment variable to set cache capacity
-      export MILVUS_CACHE_CAPACITY=16GB
-   <img width="1710" alt="Screenshot 2024-10-11 at 8 36 53 PM" src="https://github.com/user-attachments/assets/5f786fd9-b2f9-42e0-a61c-d5bec443f5d5">
-## Step 2: Removing and Restarting the Milvus Container
-* Ensure you remove the current container and restart it to apply the changes. Run the following commands:
+       pymilvus
 
-      docker-compose down
-   <img width="1703" alt="Screenshot 2024-10-11 at 8 12 30 PM" src="https://github.com/user-attachments/assets/05b0d54b-b01f-41ef-a0c4-badf28d902bc">
-
-      docker-compose up -d
-   <img width="1709" alt="Screenshot 2024-10-11 at 8 13 07 PM" src="https://github.com/user-attachments/assets/cc956a89-8a70-4fbd-b07c-8331eab79e4c">
-
-# Implementation
-## Step 1: Importing Milvus
+## Step 2: Importing Milvus
 * Importing the Milvus module from LangChain for using Milvus as a vector store to store and retrieve embeddings, crucial for similarity searches in the chatbot
 
       from langchain_milvus import Milvus
 
    <img width="339" alt="Config1" src="https://github.com/user-attachments/assets/d30a316a-dd2e-41cf-8810-46bdfa9cf679">
 
-## Step 2: Establishing Connection to Milvus Server
+## Step 3: Establishing Connection to Milvus Server
 * This step connects the chatbot to the Milvus vector database server, allowing it to access and retrieve vector data efficiently during runtime.
 
     from pymilvus import connections, utility
@@ -68,7 +57,19 @@ Milvus is an open-source vector database optimized for handling and searching la
 
       from pymilvus import connections, utility
 
-## Step 3: Configuring Database and Embedding Model
+## Step 4: Connect to Milvus in Docker
+* Ensure that milvus is either running locally or in a network accessible by the Docker container. Modify the `initialize_milvus` function to match your milvus instance's configuration, using the appropriate IP address or hostname
+
+## Step 5: Testing Milvus Connection
+* Test your Milvus setup by running a simple query to ensure connectivity
+
+       vector_store = initialize_milvus()
+       # Test query
+       vector_store.query("Your test query")
+
+# Implementation
+
+## Step 1: Configuring Database and Embedding Model
 * Defining the URI for the Milvus database file to pinpoint where the embeddings are stored, thus guaranteeing that the chatbot's vector store remains accessible for retrieval operations
 
        MILVUS_URI = "milvus/milvus_vector.db"
@@ -79,7 +80,8 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="413" alt="Screenshot 2024-11-02 at 5 09 46 PM" src="https://github.com/user-attachments/assets/16af3042-43ca-4652-8c50-b46a27451a14">
 
-## Step 4: Loading Vector Store and Configuring Retrieval Mechanisms
+
+## Step 2: Loading Vector Store and Configuring Retrieval Mechanisms
 * Loading the existing vector store database from the specified `MILVUS_URI`, enabling the chatbot to efficiently retrieve previously stored embeddings for processing queries
 
        vector_store = load_existing_db(uri=MILVUS_URI)
@@ -100,8 +102,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="794" alt="Screenshot 2024-11-02 at 5 11 18 PM" src="https://github.com/user-attachments/assets/00732e81-1279-4be0-b98d-e655c9363a6a">
 
-# Usage
-## Step 1: Initialize Milvus Vector Store
+## Step 3: Initialize Milvus Vector Store
 * This function `initialize_milvus` is designed to initialize the Milvus vector store
 * First it checks if a vector store already exists at the specified `uri` by calling the `vector_store_check` function. If the store exists, it loads the existing vector store using the `load_existing_db` function
 
@@ -132,8 +133,8 @@ Milvus is an open-source vector database optimized for handling and searching la
    <img width="512" alt="Initialize_Milvus" src="https://github.com/user-attachments/assets/9df31fc4-4a0b-4bfd-9eb8-749ab54c9517">
 
 
-
-## Step 2: Check for Existing Vector Store
+# Usage
+## Step 1: Check for Existing Vector Store
 * The function `vector_store_check` verifies if a Milvus vector store already exists for the specified uri
 
        def vector_store_check(uri):
@@ -156,7 +157,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="388" alt="vect_str_check" src="https://github.com/user-attachments/assets/c77cb8ae-5fae-4ec6-b8cb-e695be6903f0">
 
-## Step 3: Create New Vector Store
+## Step 2: Create New Vector Store
 * The `create_vector_store` function creates a new vector store in Milvus using the provided documents and embeddings
       def create_vector_store(docs, embeddings, uri):
 * Creates a new vector store by passing documents and embeddings to the Milvus database, with additional parameters for the collection name and connection URI
@@ -171,7 +172,7 @@ Milvus is an open-source vector database optimized for handling and searching la
           )
    <img width="448" alt="crt_vect_str" src="https://github.com/user-attachments/assets/effa677b-aee0-470f-91b0-516cbb768694">
 
-## Step 4: Load Existing Vector Store
+## Step 3: Load Existing Vector Store
 * Loads the vector store from the specified collection name "IT_support" in Milvus, using an embedding function and connection URI
 
             vector_store = Milvus(
@@ -183,7 +184,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="430" alt="ld_vect_str" src="https://github.com/user-attachments/assets/d2bbb2a5-a38d-47b6-b342-f73cdf4e4ee0">
 
-## Step 5: Importing milvus functions
+## Step 4: Importing milvus functions
 * Import `milvus_initialization` into `app.py` from `RAG.py`
 
    <img width="670" alt="App1" src="https://github.com/user-attachments/assets/1834c2da-ab79-4263-af26-42282af0301a">
