@@ -68,8 +68,15 @@ Docker Scout is a powerful tool for enhancing container security and managing th
   - Use the CLI documentation available in the repository to learn about Docker Scout commands.
 ## **Dashboard**:
   - The web interface for Docker Scout provides a comprehensive view of your image analysis.
+ 1. click on the navigation pane for options and click on docker scout 
+
 <img width="962" alt="Screenshot 2024-10-14 133539" src="https://github.com/user-attachments/assets/f4c7d856-110d-4ed3-9aa5-8b586dff9061">
+
+2. After navigating to docker scout page, click on analyze image  
+
 <img width="960" alt="Screenshot 2024-10-14 134622" src="https://github.com/user-attachments/assets/cf342850-b176-452a-942a-39fa9bab2bfe">
+
+3. After the image is analyzed, you can see the data. check for any vulnerabilities in the generated image.  
 
 ![Screenshot 2024-11-04 001306](https://github.com/user-attachments/assets/e84fd2ee-4b9f-4ff4-bdb4-49e2a076f2a0)
 
