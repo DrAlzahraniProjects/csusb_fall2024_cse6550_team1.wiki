@@ -9,11 +9,10 @@ Milvus is an open-source vector database optimized for handling and searching la
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#troubleshooting)
 
 # Installation
-* We are using `langchain_milvus` in our project.This integration connects LangChain and Milvus, enabling the chatbot to efficiently retrieve relevant information for user queries from the Milvus vector database.
+* Our project utilizes`langchain_milvus`. This integration connects LangChain and Milvus, enabling the chatbot to efficiently retrieve relevant information for user queries from the Milvus vector database.
 
 ### `cython`
-* [Cython] (https://cython.org) allows for performance improvements and enables the integration of C/C++ code into Python projects
-* This integration can enhance the efficiency and speed of the chatbot's underlying algorithms, making it more responsive and effective
+* [Cython](https://cython.org) enables performance improvements by allowing integration of C/C++ code into Python projects
 
       RUN pip install -qU cython
 
@@ -22,7 +21,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 * This integration is especially useful for building retrieval-augmented generation (RAG) applications, allowing our chatbot to efficiently query Milvus for relevant information based on user inputs
 
       RUN pip install -qU langchain_milvus #nemo-curator nemoguardrails
-* NVIDIA NeMo Integration: `nemo-curator` and `nemoguardrails` are optional NVIDIA NeMo packages that enhance the chatbot's functionality when used with Milvus, enabling refined responses and safety controls for handling conversational data
+* NVIDIA NeMo Integration: `nemo-curator` and `nemoguardrails` are optional NVIDIA NeMo packages that enhance the chatbot's functionality when used with Milvus: enabling refined responses and safety controls for handling conversational data.
    * NeMo includes advanced conversational AI models. Learn more at [NVIDIA NeMo](https://developer.nvidia.com/nemo).
    * `nemo-curator`: Enhances chatbot response quality by refining responses with NVIDIA’s pre-trained conversational models, improving context understanding.
    * `nemoguardrails`: Adds a layer of safety by filtering responses, enforcing guidelines to avoid inappropriate outputs.
@@ -31,7 +30,7 @@ Milvus is an open-source vector database optimized for handling and searching la
    <img width="482" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
 
 # Configuration
-## Step 1:Install Milvus Dependencies:
+## Step 1:Install Milvus Dependencies
 * Ensure Milvus-related Python packages are included in your `requirements.txt` file and installed during the Docker image setup
 
        pymilvus
@@ -53,7 +52,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 #### `connections` 
 * Connecting to the Milvus server to effectively manage and query the vector store, ensuring that the chatbot can access and utilize the stored embeddings as needed
 #### `utility`
-* Importing utility functions from PyMilvus for efficient vector management and to verify the server's operational status, which is vital for maintaining a reliable backend for the chatbot
+* Importing utility functions from PyMilvus for efficient vector management and to verify the server's operational status, which is vital for maintaining a reliable backend of the chatbot
 
       from pymilvus import connections, utility
 
@@ -64,7 +63,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 * Test your Milvus setup by running a simple query to ensure connectivity
 
        vector_store = initialize_milvus()
-       # Test query
+       # Run a test query to ensure connectivity
        vector_store.query("Your test query")
 
 # Implementation
@@ -143,7 +142,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 
        head = os.path.split(uri)
 
-* Creates the directory path if it doesn't already exist to avoid file-not-found errors
+* Creates the directory path if it doesn't already exist to ensure that the application can store and access the Milvus vector store without encountering file-not-found errors.
 
        os.makedirs(head[0], exist_ok=True)
 
@@ -173,7 +172,7 @@ Milvus is an open-source vector database optimized for handling and searching la
    <img width="448" alt="crt_vect_str" src="https://github.com/user-attachments/assets/effa677b-aee0-470f-91b0-516cbb768694">
 
 ## Step 3: Load Existing Vector Store
-* Loads the vector store from the specified collection name "IT_support" in Milvus, using an embedding function and connection URI
+* Loads the vector store from the specified collection name "IT_support" in Milvus, using an embedding function and connection URI(Uniform Resource Identifier)
 
             vector_store = Milvus(
                 collection_name="IT_support",
