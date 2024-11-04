@@ -16,8 +16,10 @@ To set up Streamlit in a Docker container, create a Dockerfile with these steps:
 Start by copying the `requirements.txt` file to the container and installing the required Python packages:
 
 ```
+# Copy requirements.txt into the container
 COPY requirements.txt /app/requirements.txt
 
+# Install Python packages from requirements.txt
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
 <img width="1052" alt="Screenshot 2024-10-13 at 4 50 15 PM" src="https://github.com/user-attachments/assets/1b8d7993-8842-4e57-a8e8-d46ecfd18409">
@@ -65,14 +67,17 @@ Once running, the app will be accessible at:
 To add custom styling, load the `style.css` file within `app.p`y:
 ```
  def load_css(file_name):
-        try:
-            with open(file_name) as f:
-                st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
-        except FileNotFoundError:
-            st.error(f"css file '{file_name}' not found.")
+    """
+    Load a CSS file to style the app.
 
-    # Load the CSS file
-    load_css("assets/style.css")
+    Args:
+        file_name (str): css file path
+    """
+    try:
+        with open(file_name) as f:
+            st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
+    except FileNotFoundError:
+        st.error(f"css file '{file_name}' not found.")
 ```
 
 ***
@@ -139,25 +144,97 @@ for stat in statistics:
 * ### User Input and Assistant Response Handling
 User messages are input using the Streamlit `st.chat_input` widget, which stores messages in `st.session_state` to enable persistent storage across reruns. The chatbot retrieves the response through the `query_rag` function and displays it alongside user messages:
 ```
-if prompt := st.chat_input("Message Team1 support chatbot"):
-    st.session_state.messages.append({"role": "user", "content": prompt})
-    response_placeholder = st.empty()
-    with response_placeholder.container():
-        with st.spinner('Generating Response'):
-            answer = query_rag(prompt)
-        st.session_state.messages.append({"role": "assistant", "content": answer})
-        response_placeholder.markdown(f"<div class='assistant-message'>{answer}</div>", unsafe_allow_html=True)
+# Handle user input
+    if prompt := st.chat_input("Message Team1 support chatbot"):
+
+        # creating user_message_id and assistant_message_id with the same unique "id" because they are related
+        unique_id = str(uuid4())
+        user_message_id = f"user_message_{unique_id}"
+        assistant_message_id = f"assistant_message_{unique_id}"
+
+        # save the user message in the session state
+        st.session_state.messages[user_message_id] = {"role": "user", "content": prompt}
+        st.markdown(f"<div class='user-message'>{prompt}</div>", unsafe_allow_html=True)
+
+        response_placeholder = st.empty()
+        with response_placeholder.container():
+            with st.spinner('Generating Response...'):
+                # generate response from RAG model
+                answer, sources = query_rag(prompt)
+
+            # removing the sources from the answer for keyword extraction
+            # main_answer = answer.split("\n\nSources:")[0].strip()
+            # total_text = prompt + " " + main_answer
+            # extract_keywords(total_text)
+
+            if sources == []:
+                st.error(f"{answer}")
+            else:
+                st.session_state.messages[assistant_message_id] = {"role": "assistant", "content": answer, "sources": sources}
+                st.rerun()
 ```
 <img width="849" alt="Screenshot 2024-10-16 at 11 22 09 AM" src="https://github.com/user-attachments/assets/d845ca67-08d3-4da2-9d8f-32420c6ce872">
 
 * ### Feedback Functionality
 Each response includes "like" and "dislike" feedback buttons to gather user sentiment on assistant messages. This feature uses `handle_feedback()` to update message feedback in `st.session_state`:
 ```
-def handle_feedback(message_index, feedback_type):
-    if feedback_type == "like":
-        st.session_state.messages[message_index]["feedback"] = "like"
-    elif feedback_type == "dislike":
-        st.session_state.messages[message_index]["feedback"] = "dislike"
+def handle_feedback(assistant_message_id):
+    """
+    Handle feedback for a message.
+
+    Args:
+        id (str): The unique ID of the message
+    """
+    previous_feedback = st.session_state.messages[assistant_message_id].get("feedback", None)
+    feedback = st.session_state.get(f"feedback_{assistant_message_id}", None)
+    user_message_id = assistant_message_id.replace("assistant_message", "user_message", 1)
+    question = st.session_state.messages[user_message_id]["content"]
+
+    if question.lower().strip() in answerable_questions:
+        if feedback == 1:
+            if previous_feedback == None:
+                db_client.increment_performance_metric("true_positive")
+            elif previous_feedback == "dislike":
+                db_client.increment_performance_metric("false_negative", -1)
+                db_client.increment_performance_metric("true_positive")
+            st.session_state.messages[assistant_message_id]["feedback"] = "like"
+        elif feedback == 0:
+            if previous_feedback == None:
+                db_client.increment_performance_metric("false_negative")
+            elif previous_feedback == "like":
+                db_client.increment_performance_metric("true_positive", -1)
+                db_client.increment_performance_metric("false_negative")
+            st.session_state.messages[assistant_message_id]["feedback"] = "dislike"
+        else:
+            if previous_feedback == "like":
+                db_client.increment_performance_metric("true_positive", -1)
+            elif previous_feedback == "dislike":
+                db_client.increment_performance_metric("false_negative", -1)
+            st.session_state.messages[assistant_message_id]["feedback"] = None
+    elif question.lower().strip() in unanswerable_questions:
+        if feedback == 1:
+            if previous_feedback == None:
+                db_client.increment_performance_metric("true_negative")
+            elif previous_feedback == "dislike":
+                db_client.increment_performance_metric("false_positive", -1)
+                db_client.increment_performance_metric("true_negative")
+            st.session_state.messages[assistant_message_id]["feedback"] = "like"
+        elif feedback == 0:
+            if previous_feedback == None:
+                db_client.increment_performance_metric("false_positive")
+            elif previous_feedback == "like":
+                db_client.increment_performance_metric("true_negative", -1)
+                db_client.increment_performance_metric("false_positive")
+            st.session_state.messages[assistant_message_id]["feedback"] = "dislike"
+        else:
+            if previous_feedback == "like":
+                db_client.increment_performance_metric("true_negative", -1)
+            elif previous_feedback == "dislike":
+                db_client.increment_performance_metric("false_positive", -1)
+            st.session_state.messages[assistant_message_id]["feedback"] = None
+            
+    db_client.update_performance_metrics()
+ 
 ```
 <img width="348" alt="Screenshot 2024-10-27 at 7 04 55 AM" src="https://github.com/user-attachments/assets/ed47be6b-040b-4eeb-b20d-1a83f7f2e2f3">
 
