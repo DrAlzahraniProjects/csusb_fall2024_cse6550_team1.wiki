@@ -97,6 +97,7 @@ A `Dockerfile` is a script that contains instructions on how to build a Docker i
  # Streamlit port
  EXPOSE 5001
 
+ # Set default commands to run the application
  ENTRYPOINT ["python"]
  CMD ["app.py"]
  ```
