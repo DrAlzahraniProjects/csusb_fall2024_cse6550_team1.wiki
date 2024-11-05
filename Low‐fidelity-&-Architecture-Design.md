@@ -38,6 +38,8 @@ Based on the project’s needs and collaboration requirements, select an appropr
 | **Balsamiq**    | Specialized for low-fidelity wireframes     | Fast, basic wireframing       | Sharing via PDFs              |
 | **Adobe XD**    | Good for both low and high fidelity         | Transitioning to high fidelity | Interactive prototypes        |
 
+> **Note**: When choosing a tool, consider your team's familiarity with the tool, the level of collaboration required, and the specific features needed for your design process.
+
 ---
 
 ### 4. Sketch the Layout and Structure
@@ -65,6 +67,8 @@ User flow diagrams provide a visual path for how users navigate the system:
 > This sample diagram shows each user interaction step-by-step, from the starting point to the final action, labeled with actions and decision points for clarity.
 
 ![Annotated User Flow Diagram Example](https://github.com/user-attachments/assets/0f818772-843b-4dc9-82ea-b0d55db61b02)
+
+> **Note**: Including visual examples of user flow diagrams alongside your wireframes can further clarify these concepts for readers.
 
 ---
 
@@ -109,6 +113,8 @@ Low-fidelity designs are particularly valuable because they:
 ## Summary
 Low-fidelity design offers a powerful way to rapidly conceptualize and iterate on UI ideas, making it invaluable in early-stage development. Through simple sketches and basic wireframes, designers and stakeholders can align on structure and flow before investing in high-fidelity details. By incorporating user feedback and refining prototypes, teams can create effective, user-centered interfaces that serve as a strong foundation for further design stages.
 
+> **Common Pitfalls**: Be aware of common pitfalls in low-fidelity design, such as over-complicating sketches, neglecting user feedback, or failing to transition effectively to high-fidelity design. 
+
 ---
 
 ## Next Steps
@@ -121,4 +127,4 @@ If you’re ready to take your low-fidelity designs further, explore transitioni
 > Access our low-fidelity Figma prototype here for a hands-on view: [Figma Prototype](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0). Explore the sample layout, user flow, and core interactions to see how low-fidelity designs guide the early stages of a project.  
 >  
 > **Suggested Interactions**: Try clicking on the navigation links to experience transitions, or explore different paths in the user flow to see how layouts are connected.
----  
+---
