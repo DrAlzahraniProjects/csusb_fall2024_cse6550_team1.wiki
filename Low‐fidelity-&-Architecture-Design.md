@@ -31,12 +31,12 @@ Once objectives are clear, identify the essential components of the design:
 ### 3. Choose Your Tools
 Based on the project’s needs and collaboration requirements, select an appropriate tool for creating low-fidelity designs. Here’s a comparison table to help you choose:
 
-| Tool           | Description                                  | Best For                      | Collaboration Options        |
-|----------------|----------------------------------------------|-------------------------------|-------------------------------|
-| **Pen & Paper** | Simple and ideal for initial brainstorming  | Quick sketches                | Limited                        |
-| **Figma**       | Versatile, allows clickable prototypes      | Team collaboration            | Real-time collaboration       |
-| **Balsamiq**    | Specialized for low-fidelity wireframes     | Fast, basic wireframing       | Sharing via PDFs              |
-| **Adobe XD**    | Good for both low and high fidelity         | Transitioning to high fidelity | Interactive prototypes        |
+| Tool           | Description                                  | Best For                      | Collaboration Options        | Resources                                   |
+|----------------|----------------------------------------------|-------------------------------|-------------------------------|---------------------------------------------|
+| **Pen & Paper** | Simple and ideal for initial brainstorming  | Quick sketches                | Limited                        | [Getting Started with Pen & Paper](https://example.com) |
+| **Figma**       | Versatile, allows clickable prototypes      | Team collaboration            | Real-time collaboration       | [Figma Guide](https://www.figma.com/resources) |
+| **Balsamiq**    | Specialized for low-fidelity wireframes     | Fast, basic wireframing       | Sharing via PDFs              | [Balsamiq Tutorials](https://balsamiq.com/tutorials/) |
+| **Adobe XD**    | Good for both low and high fidelity         | Transitioning to high fidelity | Interactive prototypes        | [Adobe XD Resources](https://helpx.adobe.com/xd/tutorials.html) |
 
 > **Note**: When choosing a tool, consider your team's familiarity with the tool, the level of collaboration required, and the specific features needed for your design process.
 
@@ -51,8 +51,10 @@ Start sketching the layout with wireframes to represent the structure visually:
 
 > **Example Wireframe Layout**  
 > Here’s an example of a simple annotated wireframe layout for a chatbot interface. Notice how placeholders and minimal design allow focus on structure.
-
-![Annotated Wireframe Layout Example](https://github.com/user-attachments/assets/98a4310c-ad0b-4512-bf63-fe38eb2c5303)
+> 
+> ![Annotated Wireframe Layout Example](https://github.com/user-attachments/assets/98a4310c-ad0b-4512-bf63-fe38eb2c5303)
+> 
+> *This wireframe showcases the layout for a chatbot interface, highlighting the placement of buttons and text areas without detailed design elements.*
 
 ---
 
@@ -65,8 +67,10 @@ User flow diagrams provide a visual path for how users navigate the system:
 
 > **Sample User Flow Diagram**  
 > This sample diagram shows each user interaction step-by-step, from the starting point to the final action, labeled with actions and decision points for clarity.
-
-![Annotated User Flow Diagram Example](https://github.com/user-attachments/assets/0f818772-843b-4dc9-82ea-b0d55db61b02)
+> 
+> ![Annotated User Flow Diagram Example](https://github.com/user-attachments/assets/0f818772-843b-4dc9-82ea-b0d55db61b02)
+> 
+> *This user flow diagram illustrates the user's journey through the chatbot interface, marking key decision points and actions taken.*
 
 > **Note**: Including visual examples of user flow diagrams alongside your wireframes can further clarify these concepts for readers.
 
