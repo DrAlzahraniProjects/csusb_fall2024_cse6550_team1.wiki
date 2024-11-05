@@ -18,11 +18,15 @@ Clarifying the project’s goals is essential for effective low-fidelity design.
    * **Key outcomes**: What does the design need to accomplish?
    * **Primary tasks**: What are the main actions users should be able to complete?
 
+---
+
 ### 2. Identify Key Components and Features
 Once objectives are clear, identify the essential components of the design:
    * **Main screens/pages**: Identify the primary screens or sections users will interact with.
    * **Basic features**: Include only core functionalities (e.g., navigation, buttons, forms) that must be represented.
    * **Content structure**: Determine the general layout for text, images, and other content.
+
+---
 
 ### 3. Choose Your Tools
 Based on the project’s needs and collaboration requirements, select an appropriate tool for creating low-fidelity designs. Here’s a comparison table to help you choose:
@@ -33,6 +37,8 @@ Based on the project’s needs and collaboration requirements, select an appropr
 | **Figma**       | Versatile, allows clickable prototypes      | Team collaboration            | Real-time collaboration       |
 | **Balsamiq**    | Specialized for low-fidelity wireframes     | Fast, basic wireframing       | Sharing via PDFs              |
 | **Adobe XD**    | Good for both low and high fidelity         | Transitioning to high fidelity | Interactive prototypes        |
+
+---
 
 ### 4. Sketch the Layout and Structure
 Start sketching the layout with wireframes to represent the structure visually:
@@ -46,6 +52,8 @@ Start sketching the layout with wireframes to represent the structure visually:
 
 ![Annotated Wireframe Layout Example](https://github.com/user-attachments/assets/98a4310c-ad0b-4512-bf63-fe38eb2c5303)
 
+---
+
 ### 5. Create User Flow Diagrams
 User flow diagrams provide a visual path for how users navigate the system:
 
@@ -58,6 +66,8 @@ User flow diagrams provide a visual path for how users navigate the system:
 
 ![Annotated User Flow Diagram Example](https://github.com/user-attachments/assets/0f818772-843b-4dc9-82ea-b0d55db61b02)
 
+---
+
 ### 6. Gather Feedback Through Iterative Loops
 The flexibility of low-fidelity designs allows for rapid feedback collection:
 
@@ -65,12 +75,16 @@ The flexibility of low-fidelity designs allows for rapid feedback collection:
    * **User Testing**: Show the design to a sample audience to test interaction flow and gather insights on usability.
    * **Quick Iterations**: Refine the design based on feedback to address usability concerns.
 
+---
+
 ### 7. Refinement and Prototyping
 After gathering feedback, refine the structure and begin adding basic interactions. Steps include:
 
    * **Clickable Prototypes**: In tools like Figma, create clickable links between screens (e.g., select an element, go to “Prototype” mode, and link to the next screen).
    * **Logical Grouping**: Organize related elements for easier navigation (e.g., place “Navigation” on the left panel and “Main Content” in the center).
    * **Highlighting Key Features**: Emphasize essential elements so users understand the purpose of each section.
+
+---
 
 ### 8. Transition to High-Fidelity Design
 Once the low-fidelity design is approved, transition to a high-fidelity design by:
@@ -95,7 +109,16 @@ Low-fidelity designs are particularly valuable because they:
 ## Summary
 Low-fidelity design offers a powerful way to rapidly conceptualize and iterate on UI ideas, making it invaluable in early-stage development. Through simple sketches and basic wireframes, designers and stakeholders can align on structure and flow before investing in high-fidelity details. By incorporating user feedback and refining prototypes, teams can create effective, user-centered interfaces that serve as a strong foundation for further design stages.
 
-> **Figma Prototype Link**  
-> Access our low-fidelity Figma prototype here for a hands-on view: [Figma Prototype](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0). Explore the sample layout, user flow, and core interactions to see how low-fidelity designs guide the early stages of a project.
-
 ---
+
+## Next Steps
+If you’re ready to take your low-fidelity designs further, explore transitioning to high-fidelity designs by:
+   * Adding brand-specific visual elements
+   * Incorporating animations and transitions for interactive experiences
+   * Preparing designs for usability testing to gather detailed feedback
+
+> **Figma Prototype Link**  
+> Access our low-fidelity Figma prototype here for a hands-on view: [Figma Prototype](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0). Explore the sample layout, user flow, and core interactions to see how low-fidelity designs guide the early stages of a project.  
+>  
+> **Suggested Interactions**: Try clicking on the navigation links to experience transitions, or explore different paths in the user flow to see how layouts are connected.
+---  
