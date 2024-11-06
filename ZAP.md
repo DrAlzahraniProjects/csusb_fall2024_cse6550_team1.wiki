@@ -21,18 +21,16 @@
    * **Intel-  amd64**
    * **Apple Silicon - aarch64**
    ![windows 1](https://github.com/user-attachments/assets/30e35ca4-b8c7-40ed-a2bf-e39a58d39518)
-  * If you are unsure about the variant get some help from [here](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor.).
-2. Download the .dmg file.
-3. Open the .dmg file and drag the ZAP icon into the Applications folder.
-
-Note: If you encounter installation issues, refer to the [Troubleshooting section]
-(https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/ZAP#troubleshooting).
+Caption: Download options for MacOS (Intel and Apple Silicon versions)
+2. Download the .dmg file for your system. If you're unsure which version to choose, follow the instructions on Apple's support page [here](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor).
 
 ### On Windows
 1. Visit the official [ZAP download](https://www.zaproxy.org) and choose the Windows installer:
      * **Windows(64) Installer**
      * **Windows(32) Installer**
 ![windows](https://github.com/user-attachments/assets/c9438ef0-e516-4477-be30-9b5f9d53c4c4)
+
+Caption: Download options for Windows (64-bit and 32-bit installers)
 
 2. Download the executable file (e.g., `ZAP_Version_windows.exe`), run the installer, and follow the on-screen instructions.
 3. After installation, go to the **Start Menu**, search for **ZAP**, and launch it.
@@ -50,7 +48,7 @@ Note: If you encounter installation issues, refer to the [Troubleshooting sectio
 3. **Download Zap**
    * Go to the [ZAP GitHub Releases Page] 
      (https://github.com/zaproxy/zaproxy/releases) and download the latest 
-    `.tar.gz` file for Linux. Example:
+`.tar.gz` file for Linux. Example:
 
        wget https://github.com/zaproxy/zaproxy/releases/download/v<version>/ZAP_<version>_Linux.tar.gz
 
@@ -65,7 +63,7 @@ Replace <version> with the latest version number (e.g., `2.13.0`).
        cd /opt/ZAP && ./zap.sh
 ***
 
-### **Ensure Your System Meets Requirements**
+* **Ensure Your System Meets Requirements**
 
 Before starting ZAP, make sure your system meets the following requirements:
 
@@ -105,13 +103,17 @@ If ZAP is not recognized as a command:
 
    <img width="427" alt="Launching" src="https://github.com/user-attachments/assets/7d9a4e3e-1045-4ec4-a1b2-1803937f07f7">
 
+Caption: ZAP Launchpad interface showing the ZAP application launch
+
 2. You will see the homepage of ZAP.
 
    <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
+Caption: ZAP homepage upon first launch
 
 3. You will be asked to persist the session.Choose accordingly and click Start or just close it.
 
    ![Persist](https://github.com/user-attachments/assets/61430e27-47e3-4164-adb9-d5894195b1d8)
+
 
 ### Step 2: Set up ZAP Proxy
 1. Click on the **Tools** menu and select **Options**.
@@ -142,6 +144,9 @@ If ZAP is not recognized as a command:
 ***
 
 # Implementation
+
+This section will guide you through setting up ZAP’s proxy and scanning features to start capturing and analyzing web traffic.
+
 ###  Step 1: Test the Proxy Setup 
 1. Open the web browser and browse a sample URL (e.g., https://sec.cse.csusb.edu/team1).
 
@@ -169,6 +174,9 @@ If ZAP is not recognized as a command:
 ***
 
 # Usage
+
+This section details ZAP's scanning capabilities, helping you identify and analyze vulnerabilities through passive and active methods.
+
 ### Scanning for Vulnerabilities
 ZAP offers two primary types of scanning methods, each serving different purposes:
 
@@ -197,7 +205,7 @@ Active scanning involves ZAP sending specific, intrusive requests to the applica
 **How to Use:**
    * After the spidering process is complete, initiate an active scan on the identified pages by clicking the **Active Scan** button.
 
-**Caution:** Active scanning should only be done on staging or test environments, as it may disrupt the target application or trigger security alarms.
+**Caution:** Active scanning may impact site performance. Use it in staging environments, and avoid testing on live sites without permission.
 
    ![ActScan](https://github.com/user-attachments/assets/bb501833-a2b8-4e5e-bf20-dc876cdfb718)
 
@@ -213,14 +221,12 @@ Active scanning involves ZAP sending specific, intrusive requests to the applica
          java -version
 
    * If you receive an error, reinstall Java.
-2. Browser Not Capturing Traffic
+2. Browser Not Capturing Traffic: ZAP relies on correctly configured proxy settings. Misconfiguration or interference from other proxies/VPNs can disrupt traffic flow.
    * Ensure the proxy settings in your browser are set to **localhost** and **port 8080**.
    * Disable any VPNs or proxies that may interfere.
 
 3. Proxy Connection Refused
    * Verify ZAP is running and the proxy port is correctly set in both ZAP and your browser.
-4. SSL(Secure Sockets Layers)/TLS(Transport Layer Security) Issues
-   * If your application uses SSL/TLS, you may need to install ZAP's root certificate into your browser to avoid SSL/TLS errors when proxying HTTPS traffic.
 
 ### Additional Resources
   * ZAP GitHub Repository (https://github.com/zaproxy/zaproxy)
@@ -229,4 +235,5 @@ Active scanning involves ZAP sending specific, intrusive requests to the applica
 
 ### **Conclusion**
 
-ZAP is a powerful tool for web application security testing. By following the installation, configuration, and usage steps in this documentation, you can effectively set up ZAP to enhance your security practices. For further exploration, delve into ZAP's advanced features and community resources.
+ZAP is an indispensable tool for web application security. By following these steps to install, configure, and use ZAP, you will be equipped to identify and address security vulnerabilities in your web applications. For more advanced usage, explore ZAP’s API to automate scans and integrate it into your CI/CD pipelines for continuous security testing.
+
