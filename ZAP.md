@@ -101,7 +101,7 @@ If ZAP is not recognized as a command:
 
 # Configuration
 ###  Step 1: Launch ZAP
-1. Navigate to Launcpad and click on ZAP to launch the application.
+1. Navigate to Launchpad and click on ZAP to launch the application.
 
    <img width="427" alt="Launching" src="https://github.com/user-attachments/assets/7d9a4e3e-1045-4ec4-a1b2-1803937f07f7">
 
