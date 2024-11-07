@@ -270,34 +270,102 @@ Active scanning involves ZAP sending specific, intrusive requests to the applica
 ***
 
 # Troubleshooting
+### **Common Issues**
+   **For Mac users** 
+* **"ZAP" Not Opened**, Apple could not verify "ZAP" is free of malware that may harm your Mac or compromise your privacy.
+   ![Screenshot 2024-09-28 at 4 09 16 PM](https://github.com/user-attachments/assets/45e88dbe-4968-4d16-b10b-11bd5fe8dd19)
 
-## Common Issues
+   * Apple Menu>System Settings > Privacy & Security.
+   * Click open and click Open Anyway.
+   * Enter login password and click OK.
+   ![Screenshot 2024-09-28 at 4 15 31 PM](https://github.com/user-attachments/assets/e710c99b-8dac-487f-b4f2-b6f074ce7a0e)
 
-1. **ZAP Not Launching**
-   * Ensure Java is installed by running 
-
-         java -version
-
-   * Reinstall Java if there are errors.
-
-2. **Browser Not Capturing Traffic**
-   * Confirm your proxy settings are set to **localhost:8080**.
-   * Disable any VPNs or conflicting proxies.
-
-3. **Linux Permission Issues**
-   * For Linux, adjust permissions if encountering errors using ZAP: `chmod +x zap.sh`.
-
-## Quick Fixes
-
-1. **ZAP Won’t Open**
-   * Try restarting your computer and reopening the program.
-
-2. **Installation Errors**
-   * Check your OS compatibility and re-download the installer if needed.
-
-- **Additional Resources**: Check the [ZAP GitHub Repository](https://github.com/zaproxy/zaproxy) for the latest releases.
+   
+**For Windows users** 
+* **Access Denied**, ZAP might not have the necessary rights to read/write files.
+    * Run as Administrator: Start > Right-Click on ZAP > Run as Administrator.
+    * Navigate to the folder where ZAP is installed. Right-click on the folder > Properties > Security > Full Control.
+   
+**Permission Errors**
+   * If you encounter permission errors, run the installer with elevated privileges:
 
 
+               sudo ./zap-installer.sh
+
+   
+**Zap Command Not Found**
+   * If Zap isn’t recognized, add it to your PATH:
+     * Linux/Mac:
+
+               export PATH=$PATH:/path/to/zap
+               source ~/.bashrc  # or ~/.zshrc
+
+      * Windows: Add the Zap directory to your Environment Variables.
+  * **Python Version**
+      * If you receive an error about Python, update to Python 3.7+ from [python.org](https://www.python.org/downloads/) and verify:
+
+               python --version
+
+
+## Connection Issues
+   * **API Key Problems**
+       * Ensure the API key in `zap.config` is correct:
+
+                 api.key=YOUR_API_KEY
+
+   * **Port Conflicts**
+       * If another service is using Zap’s default port (8080), check for conflicts:
+
+                 sudo lsof -i :8080   # Linux/Mac
+                 netstat -ano | find "8080"   # Windows
+
+       * Change the port in `zap.config`:
+
+                 server.port=NEW_PORT
+
+   * **Firewall Blocking**
+       * Ensure your firewall allows traffic on Zap’s port. For Linux:
+
+                  sudo ufw allow 8080
+
+## Performance Issues
+ **Zap Running Slow or Crashing**
+ * Ensure your system has at least 4GB of RAM. Close unnecessary programs.
+ **High CPU Usage**
+ * Monitor CPU usage:
+    * Linux/Mac: Use `top` or `htop`.
+    * Windows: Use Task Manager `(Ctrl + Shift + Esc)`.
+
+
+## Reset Configurations
+ **Restore Default Settings**
+ * Reset Zap settings to default:
+
+              cp /etc/zap/zap.config.default /etc/zap/zap.config   # Linux/Mac
+
+## **Clear Cache**
+ * Clear Zap cache:
+    * Linux/Mac:`rm -rf /var/cache/zap/`
+    * Windows: `Delete from C:\Program Files\Zap\cache`.
+
+## Other Common Issues
+ **Zap Not Responding**
+ * Restart Zap:
+
+               zap restart
+
+ * Or force stop and restart:
+    * Linux/Mac:
+
+               sudo killall zap
+               zap start
+
+**API Call Errors**
+   * Ensure the API endpoint and API key are correct.
+   * For more help, visit the [ZAP API Troubleshoot](https://www.zaproxy.org/docs/api/#troubleshooting).
+
+**Support**
+   * If you face any other issues visit [ZAP FAQs](https://www.zaproxy.org/faq/somethings-not-working-what-should-i-do/).
 ***
 
 ### **Conclusion**
