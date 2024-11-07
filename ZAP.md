@@ -68,8 +68,6 @@ This guide is designed for developers, testers, and security professionals who w
      (https://github.com/zaproxy/zaproxy/releases) and download the latest 
 `.tar.gz` file for Linux. Example:
 
-       wget https://github.com/zaproxy/zaproxy/releases/download/v2.13.0/ZAP_2.13.0_Linux.tar.gz
-
 Replace <version> with the latest version number (e.g., `2.13.0`).
 
 4. **Extract and Move**
@@ -215,7 +213,7 @@ This section will guide you through setting up ZAP’s proxy and scanning featur
 
 3. Click on Spider and view the log.   
 
-   ![Spider](https://github.com/user-attachments/assets/be58e108-4768-42c4-b0dd-5736c9f45e53)
+   ![spi](https://github.com/user-attachments/assets/2702059c-8918-4e39-9a58-2ecefb80ae73)
 
 **Caption:** Viewing the log of the spidering process in ZAP
 
