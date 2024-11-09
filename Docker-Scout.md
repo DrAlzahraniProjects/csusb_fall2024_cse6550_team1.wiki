@@ -142,8 +142,6 @@ Encounter issues with Docker Scout? Here are some common problems and solutions:
      export DOCKER_SCOUT_TIMEOUT=60
      ```
 
-> **Helpful Tip**: Check the [Docker Scout Documentation](https://docs.docker.com) for more details and updates.
-
 
 
 
