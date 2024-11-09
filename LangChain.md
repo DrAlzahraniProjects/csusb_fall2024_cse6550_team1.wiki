@@ -98,7 +98,7 @@ vectors = np.random.random((1000, 128)).tolist()  # Example vector data
 # Usage
 
 Setting Up LangChain with MistralAI
-Integrate MistralAI's LLM into LangChain:
+Integrate MistralAI's LLM into LangChain
 ```
 from langchain.llms import Mistral
 from langchain.chains import SimpleChain
