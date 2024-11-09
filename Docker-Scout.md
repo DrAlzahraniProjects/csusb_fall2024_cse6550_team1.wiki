@@ -1,13 +1,10 @@
-Welcome to the Docker Scout documentation! Docker Scout provides insights into the security, compliance, and operational aspects of your Docker images. This page will guide you through installation, configuration, implementation, usage, and troubleshooting.
-
----
 
 # Table of Contents
-1. [Installation](#installation)
-2. [Configuration](#configuration)
-3. [Implementation](#implementation)
-4. [Usage](#usage)
-5. [Troubleshooting](#troubleshooting)
+1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Docker-Scout/#installation)
+2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Docker-Scout/#configuration)
+3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Docker-Scout/#implementation)
+4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Docker-Scout/#usage)
+5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Docker-Scout/#troubleshooting)
 
 ---
 
