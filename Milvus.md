@@ -27,7 +27,7 @@ Milvus is an open-source vector database optimized for handling and searching la
    * `nemoguardrails`: Adds a layer of safety by filtering responses, enforcing guidelines to avoid inappropriate outputs.
 
 
-   <img width="482" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
+      <img width="500" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
 
 # Configuration
 ## Step 1:Install Milvus Dependencies
@@ -45,8 +45,6 @@ Milvus is an open-source vector database optimized for handling and searching la
 ## Step 3: Establishing Connection to Milvus Server
 * This step connects the chatbot to the Milvus vector database server, allowing it to access and retrieve vector data efficiently during runtime.
 
-    from pymilvus import connections, utility
-
    <img width="316" alt="Config2" src="https://github.com/user-attachments/assets/f9140e0b-c105-4e25-a02b-0436a9bddaa7">
 
 #### `connections` 
@@ -55,6 +53,9 @@ Milvus is an open-source vector database optimized for handling and searching la
 * Importing utility functions from PyMilvus for efficient vector management and to verify the server's operational status, which is vital for maintaining a reliable backend of the chatbot
 
       from pymilvus import connections, utility
+* Set up a default connection to the Milvus database using the specified `uri`, enabling access to vector data for efficient retrieval and management.
+      # Connect to the Milvus database
+      connections.connect("default",uri=uri)
 
 ## Step 4: Connect to Milvus in Docker
 * Ensure that milvus is either running locally or in a network accessible by the Docker container. Modify the `initialize_milvus` function to match your milvus instance's configuration, using the appropriate IP address or hostname
@@ -66,9 +67,7 @@ Milvus is an open-source vector database optimized for handling and searching la
        # Run a test query to ensure connectivity
        vector_store.query("Your test query")
 
-# Implementation
-
-## Step 1: Configuring Database and Embedding Model
+## Step 6: Configuring Database and Embedding Model
 * Defining the URI for the Milvus database file to pinpoint where the embeddings are stored, thus guaranteeing that the chatbot's vector store remains accessible for retrieval operations
 
        MILVUS_URI = "milvus/milvus_vector.db"
@@ -79,8 +78,9 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="413" alt="Screenshot 2024-11-02 at 5 09 46 PM" src="https://github.com/user-attachments/assets/16af3042-43ca-4652-8c50-b46a27451a14">
 
+# Implementation
 
-## Step 2: Loading Vector Store and Configuring Retrieval Mechanisms
+## Step 1: Loading Vector Store and Configuring Retrieval Mechanisms
 * Loading the existing vector store database from the specified `MILVUS_URI`, enabling the chatbot to efficiently retrieve previously stored embeddings for processing queries
 
        vector_store = load_existing_db(uri=MILVUS_URI)
@@ -101,7 +101,7 @@ Milvus is an open-source vector database optimized for handling and searching la
 
    <img width="794" alt="Screenshot 2024-11-02 at 5 11 18 PM" src="https://github.com/user-attachments/assets/00732e81-1279-4be0-b98d-e655c9363a6a">
 
-## Step 3: Initialize Milvus Vector Store
+## Step 2: Initialize Milvus Vector Store
 * This function `initialize_milvus` is designed to initialize the Milvus vector store
 * First it checks if a vector store already exists at the specified `uri` by calling the `vector_store_check` function. If the store exists, it loads the existing vector store using the `load_existing_db` function
 
