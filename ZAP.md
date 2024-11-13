@@ -43,15 +43,12 @@
 
 ![c2](https://github.com/user-attachments/assets/fedb9504-3ce4-41f9-8cbf-272a4f398d02)
 
-   * You should see a **localhost** entry with **Port 8080** (default setting). this is the proxy server ZAP will use to intercept traffic.
-
-![c2](https://github.com/user-attachments/assets/99962d96-ad8b-4363-bca7-516f8df5c42c)
-
+   * You should see a **localhost** entry with **Port 8081** (default setting). this is the proxy server ZAP will use to intercept traffic.
 
 **Step 2: Explanation of IP Address and Port**
 * **IP Address - 127.0.0.1:** This is the **loopback address**, commonly referred to as localhost. It refers to your own machine, meaning the proxy will only accept traffic from your computer.
 
-* **Port 8080:** This is the port that ZAP listens on by default. You need to configure your browser to connect through this port for ZAP to intercept and analyze the traffic.
+* **Port 8081:** This is the port that ZAP listens on by default. You need to configure your browser to connect through this port for ZAP to intercept and analyze the traffic.
 
 **Step 3: Configure Firefox to Use ZAP as a Proxy**
 1. **Open Firefox:** Launch the Firefox browser on your machine.
@@ -67,38 +64,31 @@
 
    * Scroll down to the **Network Settings** section at the bottom of the settings page, and click on **Settings**.
 
-![41](https://github.com/user-attachments/assets/604a7e93-a177-4d97-b458-014f43c96cb1)
+![41](https://github.com/user-attachments/assets/578b0aec-5b79-4a4c-8716-5027499a9567)
 
 3. **Configure Proxy Settings:**
 
     * Select **Manual proxy configuration**.
     * In the **HTTP Proxy** field, enter `127.0.0.1`.
-    * In the **Port** field, enter `8080` (or whatever port is configured in ZAP).
+    * In the **Port** field, enter `8081` (or whatever port is configured in ZAP).
     * Ensure the **Use this proxy server for all protocols** box is checked.
 Click **OK** to save the settings.
 
-![Screenshot 2024-11-13 124606](https://github.com/user-attachments/assets/8ade4be8-4e81-4c26-9b01-7ccd3d412f37)
+![Screenshot 2024-11-13 150941](https://github.com/user-attachments/assets/8023d3c3-f349-471f-947e-9cbcaed6c9ea)
 
 **Step 4: Test the Proxy Setup**
 
 **1. Test Traffic Routing:**
 
-   * To verify that traffic is being routed through ZAP, open a website in Firefox (e.g., I have taken http://testphp.vulnweb.com/)
-
-![Screenshot 2024-11-13 120032](https://github.com/user-attachments/assets/57ce6a2f-0f53-436e-83b3-667e109e2681)
-
-
+   * To verify that traffic is being routed through ZAP, open a website in Firefox (e.g. https://sec.cse.csusb.edu/team1)
    * Switch to the **Sites** or **History** tab in ZAP.
 If you see traffic being captured (URLs, requests, etc.), then the proxy setup is successful, and ZAP is intercepting the traffic as expected.
 
-![61](https://github.com/user-attachments/assets/808df9e2-9771-445a-aa15-6baf2c2223c3)
+![Screenshot 2024-11-13 150213](https://github.com/user-attachments/assets/ef665126-4eae-40f3-b961-797963bb2d57)
 
 # Implementation
 
 **Setting Up Proxy Configuration**
-**1.Testing Proxy Connection**
- * **Before:** Open the web browser and browse a sample URL (e.g., https://sec.cse.csusb.edu/team1).
-* **After:**
 
 **1.Test the Proxy Setup**
 
@@ -106,13 +96,13 @@ If you see traffic being captured (URLs, requests, etc.), then the proxy setup i
 
 ![ProUI](https://github.com/user-attachments/assets/fdd69ad8-c532-4f8b-bcc9-0894d8c6c8a0)
 
-**Caption:** Browsing a test website to verify ZAP is capturing traffic
+**Fig:** Browsing a test website to verify ZAP is capturing traffic
 
    * Expected Outcome: ZAP captures the web traffic and logs it under the Sites and History panels, confirming the setup is working correctly.
 
 ![Unt](https://github.com/user-attachments/assets/2b4739b4-0fec-4db3-9812-6f0efa1d152e)
 
-**Caption:** ZAP capturing web traffic in the Sites and History sections
+**Fig:** ZAP capturing web traffic in the Sites and History sections
 
 **2. Troubleshooting:** If ZAP isn’t capturing traffic, verify that the browser’s proxy settings match **localhost:8080** and that there are no VPNs or firewalls blocking the connection.
 
