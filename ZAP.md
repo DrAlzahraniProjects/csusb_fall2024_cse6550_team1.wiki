@@ -1,5 +1,7 @@
 # **ZAP API Documentation**
 
+**This wiki provides a guide to setting up and Testing Vulnerabilities using ZAP.**
+
 # Contents
 1. [Installation](#Installation)
 2. [Configuration](#Configuration)
