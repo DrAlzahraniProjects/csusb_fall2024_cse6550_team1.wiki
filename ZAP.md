@@ -6,29 +6,6 @@ ZAP, or the **Zed Attack Proxy**, is an open-source security tool developed by t
 # Who is this Guide For?
 This guide is designed for developers, testers, and security professionals who want to use ZAP to improve the security of their web applications. It includes installation, configuration, usage, and troubleshooting steps.
 
-# **Table of Contents**
-
-1. [Installation](#installation)
-    - [On MacOS](#on-macos)
-    - [On Windows](#on-windows)
-    - [On Linux](#on-linux)
-    - [Verify Installation](#verify-installation)
-    - [Adding ZAP to PATH (Linux/macOS)](#optional-adding-zap-to-path-linuxmacos)
-2. [Configuration](#configuration)
-    - [Set up ZAP Proxy](#step-1-launch-zap)
-    - [Configure Web Browser Proxy](#step-3-configure-web-browser-to-use-zap-as-a-proxy)
-3. [Implementation](#implementation)
-    - [Testing Proxy Connection](#testing-proxy-connection)
-    - [Conducting Basic Scans](#conducting-basic-scans)
-    - [Spidering](#spider-the-website)
-    - [Active Scanning](#active-scanning)
-4. [Usage](#usage)
-    - [Passive Scanning](#passive-scanning)
-    - [Active Scanning](#active-scanning)
-5. [Glossary](#glossary)
-6. [Troubleshooting](#troubleshooting)
-
-***
 
 # Installation
 ### On MacOS
