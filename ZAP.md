@@ -85,6 +85,9 @@ Click **OK** to save the settings.
 
    * To verify that traffic is being routed through ZAP, open a website in Firefox (e.g., I have taken http://testphp.vulnweb.com/)
 
+![Screenshot 2024-11-13 120032](https://github.com/user-attachments/assets/57ce6a2f-0f53-436e-83b3-667e109e2681)
+
+
    * Switch to the **Sites** or **History** tab in ZAP.
 If you see traffic being captured (URLs, requests, etc.), then the proxy setup is successful, and ZAP is intercepting the traffic as expected.
 
