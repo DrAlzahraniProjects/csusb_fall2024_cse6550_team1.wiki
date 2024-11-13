@@ -104,12 +104,13 @@ If you see traffic being captured (URLs, requests, etc.), then the proxy setup i
 
    * Open the web browser and browse a sample URL (e.g., https://sec.cse.csusb.edu/team1).
 
-   ![ProUI](https://github.com/user-attachments/assets/fdd69ad8-c532-4f8b-bcc9-0894d8c6c8a0)
+![ProUI](https://github.com/user-attachments/assets/fdd69ad8-c532-4f8b-bcc9-0894d8c6c8a0)
 
 **Caption:** Browsing a test website to verify ZAP is capturing traffic
 
    * Expected Outcome: ZAP captures the web traffic and logs it under the Sites and History panels, confirming the setup is working correctly.
-   ![Unt](https://github.com/user-attachments/assets/2b4739b4-0fec-4db3-9812-6f0efa1d152e)
+
+![Unt](https://github.com/user-attachments/assets/2b4739b4-0fec-4db3-9812-6f0efa1d152e)
 
 **Caption:** ZAP capturing web traffic in the Sites and History sections
 
@@ -121,19 +122,19 @@ If you see traffic being captured (URLs, requests, etc.), then the proxy setup i
 ### Spider the Website:
 1. Open ZAP,click on Manual Explore.Paste URL of the website and click on Select to attack the website.
 
-   ![EnterURL](https://github.com/user-attachments/assets/50e351d0-6316-4bcc-82a3-0cb1a53026ff)
+![EnterURL](https://github.com/user-attachments/assets/50e351d0-6316-4bcc-82a3-0cb1a53026ff)
 
 **Caption:** Entering a website URL in ZAP's Manual Explore feature
 
 2. ZAP will crawl the website and find all accessible pages.
 
-   ![Crawling](https://github.com/user-attachments/assets/a531362b-370f-4166-9124-48420828249e)
+![Crawling](https://github.com/user-attachments/assets/a531362b-370f-4166-9124-48420828249e)
 
 **Caption:** ZAP crawling the website to discover accessible pages
 
 3. Click on Spider and view the log.   
 
-   ![spi](https://github.com/user-attachments/assets/2702059c-8918-4e39-9a58-2ecefb80ae73)
+![spi](https://github.com/user-attachments/assets/2702059c-8918-4e39-9a58-2ecefb80ae73)
 
 **Caption:** Viewing the log of the spidering process in ZAP
 
