@@ -8,83 +8,18 @@
 6. [Troubleshooting](#Troubleshooting)
 
 # Installation
-### On MacOS
 
-1. Visit the official [ZAP download](https://www.zaproxy.org) and choose the appropriate variant for your system:
-   * **Intel-  amd64**
-   * **Apple Silicon - aarch64**
-   ![windows 1](https://github.com/user-attachments/assets/30e35ca4-b8c7-40ed-a2bf-e39a58d39518)
+### On macOS and Windows
+**1. Download the ZAP Installer**
 
-**Caption:** Select the appropriate ZAP version (Intel or Apple Silicon) for MacOS installation.
+* macOS: Visit the official [ZAP download page](https://www.zaproxy.org/download/) and select the appropriate version for your system:
+   * Intel (amd64)
+   * Apple Silicon (aarch64)
+* Windows: Choose the correct Windows installer:
+   * Windows (64-bit) Installer
+   * Windows (32-bit) Installer
+![win](https://github.com/user-attachments/assets/aa0165d8-8683-4a58-a182-d11c8c932f50)
 
-2. Download the .dmg file for your system. If you're unsure which version to choose, follow the instructions on Apple's support page [here](https://support.apple.com/en-us/116943#:~:text=On%20Mac%20computers%20with%20Apple,name%20of%20an%20Intel%20processor).
-
-### On Windows
-1. Visit the official [ZAP download](https://www.zaproxy.org) and choose the Windows installer:
-     * **Windows(64) Installer**
-     * **Windows(32) Installer**
-![windows](https://github.com/user-attachments/assets/c9438ef0-e516-4477-be30-9b5f9d53c4c4)
-
-**Caption:** Download options for Windows (64-bit and 32-bit installers)
-
-2. Download the executable file (e.g., `ZAP_Version_windows.exe`), run the installer, and follow the on-screen instructions.
-3. After installation, go to the **Start Menu**, search for **ZAP**, and launch it.
-
-### On Linux
-
-1. **Update System Packages**
-
-       sudo apt update && sudo apt upgrade -y
-
-2. **Install Java**
-
-       sudo apt install default-jre -y && java -version
-
-3. **Download Zap**
-   * Go to the [ZAP GitHub Releases Page] 
-     (https://github.com/zaproxy/zaproxy/releases) and download the latest 
-`.tar.gz` file for Linux. Example:
-
-Replace <version> with the latest version number (e.g., `2.13.0`).
-
-4. **Extract and Move**
-
-       tar -xvzf ZAP_<version>_Linux.tar.gz && sudo mv ZAP_<version> /opt/ZAP
-
-5. **Run Zap**
-
-       cd /opt/ZAP && ./zap.sh
-***
-
-* **Ensure Your System Meets Requirements**
-
-Before starting ZAP, make sure your system meets the following requirements:
-
- * **Memory:** At least 4GB of RAM recommended.
- * **Python:** Ensure Python 3.7 or higher is installed. Check with:
-
-       python --version
-
-If Python is not installed, you can download it from [Python's official website](https://www.python.org/downloads/) and download the latest version for your system.
-
-   <img width="1710" alt="Screenshot 2024-11-02 at 12 32 13 AM" src="https://github.com/user-attachments/assets/aaddfe5b-80a5-4081-a630-6ff50565b87a">
-
-### Verify **Installation**
-Open **Command Prompt** (Windows) or **Terminal** (macOS/Linux) and run:
-
-    zap --version
-
-**Expected Outcome:** ZAP installation is successful, and the version number appears in the terminal.
-
-### **Optional: Adding ZAP to PATH (Linux/macOS)**
-If ZAP is not recognized as a command:
-  1. Edit your .bashrc or .zshrc file to add ZAP to your PATH:
-        
-         export PATH=$PATH:/path/to/zap
-
-  2. Save the file and apply changes:
-         
-         source ~/.bashrc  # or ~/.zshrc
 
 ***
 
