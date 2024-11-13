@@ -20,69 +20,49 @@
 * Windows: Choose the correct Windows installer:
    * Windows (64-bit) Installer
    * Windows (32-bit) Installer
+
 ![win](https://github.com/user-attachments/assets/aa0165d8-8683-4a58-a182-d11c8c932f50)
 
-
-***
-
 # Configuration
-> **Quick Tip:** Use default IP `127.0.0.1` and port `8080` for the easiest setup.
 
-###  Step 1: Launch ZAP
-1. Navigate to Launchpad and click on ZAP to launch the application.
+**Step 1: Launch ZAP**
+  * Open the ZAP application by double-clicking the ZAP icon on your desktop or launching it from the applications folder.
 
-   <img width="427" alt="Launching" src="https://github.com/user-attachments/assets/7d9a4e3e-1045-4ec4-a1b2-1803937f07f7">
+![s1](https://github.com/user-attachments/assets/e91336ed-0e7a-4ca3-9b1a-ef4a2ad02c1b)
 
-**Caption:** ZAP Launchpad interface showing the ZAP application launch
+**Step 2: Select Automated Scan**
+  * Once the ZAP interface appears, navigate to the main menu and choose Automated Scan.
 
-2. You will see the homepage of ZAP.
+![s2](https://github.com/user-attachments/assets/98f7c057-a2ee-4557-b8a5-8b351ad08e78)
 
-   <img width="1710" alt="Onee" src="https://github.com/user-attachments/assets/cc557247-d99a-4d65-94d8-bdd6a0a6349f">
-Caption: Main ZAP interface with primary navigation options upon first launch.
+**Step 3: Access the Automated Scan Page**
+  * Clicking on Automated Scan will open the Automated Scan page, where you can initiate a scan against an application.
 
-3. You will be asked to persist the session.Choose accordingly and click Start or just close it.
+![Screenshot 2024-11-12 230833](https://github.com/user-attachments/assets/e2e7a4c2-d226-490e-b8af-cee5ab3149b8)
 
-   ![Persist](https://github.com/user-attachments/assets/61430e27-47e3-4164-adb9-d5894195b1d8)
+**Step 4: Enter the URL of the Target Application**
+  * After setting up the AJAX Spider, you will need to enter the URL of the website you want to scan. Paste the URL of the application you wish to test into the provided field.
 
-**Caption:** Session persistence prompt on first launch of ZAP
+![s3](https://github.com/user-attachments/assets/d832b3c2-f580-4e93-91c9-fd2bb0370cb5)
 
-### Step 2: Set up ZAP Proxy
-1. Click on the **Tools** menu and select **Options**.
+**Step 5: Use AJAX Spider**
+  * Before clicking Attack, it's recommended to use the AJAX Spider for enhanced scanning of dynamic content. To start, navigate to the AJAX Spider section, and you'll see options to choose the browser for the scan. You can select from the following options:
 
-   ![1 Options](https://github.com/user-attachments/assets/b594ae59-fecf-4914-aaa5-486d31568449)
+     * Chrome
+     * Firefox
+     * HTMLUnit
+     * Chrome Headless
+     * Firefox Headless
 
-Caption: Accessing "Options" in ZAP under the Tools menu
+![s4](https://github.com/user-attachments/assets/361f1bbc-3423-47dd-97cf-1ced9f14290f)
 
-2. Under **Network Settings**, ensure the default proxy port is set to **8080**.
+**Choose the appropriate browser for your test based on your application needs.**
 
-   ![2 Port](https://github.com/user-attachments/assets/6f882de8-a932-4432-9fec-62489fc0d939)
+**Step 6: Start the Attack**
+  * After entering the URL, click the Attack button to start the automated scan. ZAP will begin checking for vulnerabilities in the specified application.
 
-**Caption:** Network settings in ZAP, confirming proxy port 8080
-
-### Step 3: Configure web browser to use ZAP as a Proxy
-1. Open **Firefox** and navigate to **Settings**.
-
-   ![3 Firefox](https://github.com/user-attachments/assets/3e4932ac-4d1b-41b8-9e29-123e7a334717)
-
-**Caption:** Firefox settings page for configuring the network proxy
-
-2. Search for **Network Settings** and click on **Settings**.
-
-   ![4 Settings](https://github.com/user-attachments/assets/decbf838-ab91-43cb-9feb-08ad120133af)
-
-**Caption:** Firefox Network settings interface
-
-3. Change it to "Manual proxy configuration" and enter the proxy IP.
-      * HTTP Proxy: localhost
-      * Port: 8080
-
-   ![7 Changed_checked](https://github.com/user-attachments/assets/5ffc8565-27c0-4025-a9c0-74542e4b614f)
-
-**Caption:** Manual proxy configuration in Firefox for ZAP setup
-
-4. Click on OK and apply the new settings.
-
-***
+**Step 7: Review the Scan Results**
+  * Once the scan is complete, ZAP will display the vulnerabilities found in the application, allowing you to analyze the results and take appropriate action.
 
 # Implementation
 
