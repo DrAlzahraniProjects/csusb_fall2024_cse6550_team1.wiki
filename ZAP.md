@@ -199,6 +199,12 @@ If you see the message "Apple could not verify ZAP is free of malware that may h
 
          api.key=YOUR_API_KEY
 
+**If traffic is not appearing in ZAP:**
+
+   * Double-check your **proxy settings** in both ZAP and Firefox.
+   * Ensure that **localhost (127.0.0.1)** and **Port 8080** match in both places.
+   * Verify that **Firefox is using manual proxy configuration**.
+
 
 
 
