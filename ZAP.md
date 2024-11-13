@@ -1,11 +1,11 @@
 # **ZAP API Documentation**
 
-# What is ZAP?
-
-ZAP, or the **Zed Attack Proxy**, is an open-source security tool developed by the OWASP Foundation. It enables users to detect vulnerabilities in web applications by simulating various attacks. Security professionals and developers can leverage ZAP for automated security testing in both development and production environments.
-# Who is this Guide For?
-This guide is designed for developers, testers, and security professionals who want to use ZAP to improve the security of their web applications. It includes installation, configuration, usage, and troubleshooting steps.
-
+# Contents
+1. [Installation](#Installation)
+2. [Configuration](#Configuration)
+3. [Implementation](#Implementation)
+5. [Usage](#Usage)
+6. [Troubleshooting](#Troubleshooting)
 
 # Installation
 ### On MacOS
