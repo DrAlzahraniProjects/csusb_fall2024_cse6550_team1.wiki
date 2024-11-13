@@ -180,7 +180,7 @@ Active scanning involves ZAP sending specific, intrusive requests to the applica
 
 # Troubleshooting
 **Common Issues**
-**For Mac Users**
+1. **For Mac Users**
 * **"ZAP" Not Opening**
 If you see the message "Apple could not verify ZAP is free of malware that may harm your Mac or compromise your privacy," follow these steps:
 
@@ -191,15 +191,15 @@ If you see the message "Apple could not verify ZAP is free of malware that may h
 
 ![Screenshot 2024-09-28 at 4 15 31 PM](https://github.com/user-attachments/assets/e710c99b-8dac-487f-b4f2-b6f074ce7a0e)
 
-**For Windows Users**
+2. **For Windows Users**
 * **Access Denied:** Right-click the ZAP executable and select Run as Administrator.
-**Permission Errors:** Set Full Control for the ZAP installation folder
+3. **Permission Errors:** Set Full Control for the ZAP installation folder
 
-**API Key Problems:** Ensure the correct API key is set in the zap.config file:
+4. **API Key Problems:** Ensure the correct API key is set in the zap.config file:
 
          api.key=YOUR_API_KEY
 
-**If traffic is not appearing in ZAP:**
+5. **If traffic is not appearing in ZAP:**
 
    * Double-check your **proxy settings** in both ZAP and Firefox.
    * Ensure that **localhost (127.0.0.1)** and **Port 8080** match in both places.
