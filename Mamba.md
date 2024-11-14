@@ -184,3 +184,5 @@ CMD ["app.py"]
 1. Ensure that Mamba is being installed to the `base` environment
     * Do not install any other other packages on `base`
 2. Ensure the Mamba download file to ensure it matches the system architecture
+
+### Check the official Mamba troubleshooting available [here](https://mamba.readthedocs.io/en/latest/user_guide/troubleshooting.html)
