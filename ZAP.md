@@ -140,8 +140,8 @@ After downloading, follow the installation prompts:
 
 ## **Step 3: Viewing Results**
 
-  * **Results:** As the scan goes on, vulnerabilities with varying severity levels (low, medium, high, and critical) will be shown on the Alerts tab. Each warning may be clicked to provide comprehensive details, such as the issue's discovery method and possible corrective actions.
-  * **Customizing the Scan Policy:** By turning on or off particular attack types, you may alter the scan policy. If you're testing particular features of the web application, this is helpful.
+  * **Results:** Vulnerabilities with varying severity levels (low, medium, high, critical) are shown in the Alerts tab.
+  * **Customizing the Scan Policy:** You can adjust the scan policy by enabling or disabling specific attack types.
   * You can view detailed information about each alert, including the risk level and possible exploitations.
 
 ### **Example:** 
