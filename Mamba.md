@@ -184,5 +184,9 @@ CMD ["app.py"]
 1. Ensure that Mamba is being installed to the `base` environment
     * Do not install any other other packages on `base`
 2. Ensure the Mamba download file to ensure it matches the system architecture
+    * Miniforge3 only supports
+        * Linux running AMD64, ARM64 and POWER8/9
+        * OSX running x86_64, ARM64 (Apple Silicon)
+        * Windows running x86_64
 
-### Check the official Mamba troubleshooting available [here](https://mamba.readthedocs.io/en/latest/user_guide/troubleshooting.html)
+If these do not work, check the official Mamba troubleshooting available [here](https://mamba.readthedocs.io/en/latest/user_guide/troubleshooting.html)
