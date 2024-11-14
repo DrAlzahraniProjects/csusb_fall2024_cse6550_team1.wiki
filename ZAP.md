@@ -113,6 +113,10 @@ After downloading, follow the installation prompts:
   * After scanning, you can generate an **HTML** report by going to Reports > **Generate Report**.
   * Choose the format and location to **save** the file.
 
+## **ZAP Report**
+
+[reports/ZAP-Report-.pdf](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/blob/b97af855416b72b3d0521d51e621773f082e8d48/reports/ZAP-Report-.pdf)
+
 ### **Example:**
 
 ![gene](https://github.com/user-attachments/assets/1e59ef9c-e2d6-4177-9e08-01eae9da4944)
@@ -144,28 +148,6 @@ After downloading, follow the installation prompts:
  * Viewing Alerts of the website inside ZAP tool
 
 ![risk](https://github.com/user-attachments/assets/1045b26b-031c-4b60-a379-7acd3c4b4bb5)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # **Troubleshooting**
 
