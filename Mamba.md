@@ -179,3 +179,8 @@ CMD ["app.py"]
 4. Manually modify the installation command to specify hardware
     * If you are running Linux x86_64 (AMD64) change installation to
         * ``` RUN wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh" -O mambaforge.sh ```
+
+### Mamba setup failed
+1. Ensure that Mamba is being installed to the `base` environment
+    * Do not install any other other packages on `base`
+2. Ensure the Mamba download file to ensure it matches the system architecture
