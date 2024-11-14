@@ -107,31 +107,43 @@ After downloading, follow the installation prompts:
 
 ![pass](https://github.com/user-attachments/assets/96e74eac-a008-479d-bca1-926246ace108)
 
-## **Step 2: Generate Scan Report**
+## **Step 2: Saving and Analyzing Reports**
 
-Once you have performed a scan (whether passive, active, or spidering), you can generate a detailed report of the findings.
+### **Generate a Report:**
+  * After scanning, you can generate an **HTML** report by going to Reports > **Generate Report**.
+  * Choose the format and location to **save** the file.
 
-### **Steps to Generate a Report:**
-  1. Open **ZAP** and make sure you have completed a scan.
-  2. Go to the **Report** tab on the top menu.
-  3. Select **Generate HTML Report** or **Generate XML Report**, depending on your preference.
-  4. Choose a location to save the report file and click **Save**.
+### **Example:**
+
+![gene](https://github.com/user-attachments/assets/1e59ef9c-e2d6-4177-9e08-01eae9da4944)
+
+### **Review Alerts:**
+
+  * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes.
+**Example:**
+
+* **Fig1:** The summery of the alerts in side the report
+
+![sq](https://github.com/user-attachments/assets/b4c1c626-bcf7-4282-980c-f958ea22efc1)
+
+* **Fig2:** The fig represents the types of alerts, Risk level and no of instances.
+
+![alt](https://github.com/user-attachments/assets/65e8ce7a-780a-48c9-ae87-e2bef5d0c407)
+
+* **Fig3:** The fig represents the alert Missing click-jacking header.
+
+![misss](https://github.com/user-attachments/assets/2db8321f-c57b-424b-8ffa-3dd703b51ee6)
+
+## **Step 3: Viewing Results**
+
+  * **Results:** As the scan goes on, vulnerabilities with varying severity levels (low, medium, high, and critical) will be shown on the Alerts tab. Each warning may be clicked to provide comprehensive details, such as the issue's discovery method and possible corrective actions.
+  * **Customizing the Scan Policy:** By turning on or off particular attack types, you may alter the scan policy. If you're testing particular features of the web application, this is helpful.
+  * You can view detailed information about each alert, including the risk level and possible exploitations.
 
 ### **Example:** 
+ * Viewing Alerts of the website inside ZAP tool
 
-  After generating the report, you'll receive a downloadable file that summarizes the vulnerabilities found during the scan. Here’s an example of a report that was generated:
-
-  [Download ZAP Scan Report](https://downloads1.sejda.com/api/tasks/WRAWFUIC-202411130833/download/ZAP%20by%20Checkmarx%20Scanning%20Report.pdf?s=web-oIqvXMZ%3Db2wOYUs5G6o5M7yRJM%3DgyxlwW3xA7&d=true&_s=36)
-
-### **Note:** 
-You can use this process to create detailed security reports based on the results of your scans. The reports provide an overview of the findings and can be shared with stakeholders for further analysis.
-
-
-
-
-
-
-
+![risk](https://github.com/user-attachments/assets/1045b26b-031c-4b60-a379-7acd3c4b4bb5)
 
 
 
