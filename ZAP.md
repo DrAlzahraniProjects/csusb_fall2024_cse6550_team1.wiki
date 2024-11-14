@@ -107,6 +107,54 @@ After downloading, follow the installation prompts:
 
 ![pass](https://github.com/user-attachments/assets/96e74eac-a008-479d-bca1-926246ace108)
 
+## **Step 2: Generate Scan Report**
+
+Once you have performed a scan (whether passive, active, or spidering), you can generate a detailed report of the findings.
+
+### **Steps to Generate a Report:**
+  1. Open **ZAP** and make sure you have completed a scan.
+  2. Go to the **Report** tab on the top menu.
+  3. Select **Generate HTML Report** or **Generate XML Report**, depending on your preference.
+  4. Choose a location to save the report file and click **Save**.
+
+### **Example:** 
+
+  After generating the report, you'll receive a downloadable file that summarizes the vulnerabilities found during the scan. Here’s an example of a report that was generated:
+
+  [Download ZAP Scan Report](https://downloads1.sejda.com/api/tasks/WRAWFUIC-202411130833/download/ZAP%20by%20Checkmarx%20Scanning%20Report.pdf?s=web-oIqvXMZ%3Db2wOYUs5G6o5M7yRJM%3DgyxlwW3xA7&d=true&_s=36)
+
+### **Note:** 
+You can use this process to create detailed security reports based on the results of your scans. The reports provide an overview of the findings and can be shared with stakeholders for further analysis.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # **Troubleshooting**
 
 ## **Issue 1: ZAP Not Opening on macOS**
