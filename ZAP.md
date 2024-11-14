@@ -172,6 +172,13 @@ If ZAP fails to open, go to **System Preferences** > **Security & Privacy** > **
 
 ![run](https://github.com/user-attachments/assets/4c06e2c6-1465-48de-89e4-605b991270a5)
 
+## **Resources**
 
+### **ZAP User Guide:**
+  * The official documentation provides detailed explanations on ZAP’s features, configuration, and usage:
+  * [ZAP User Guide](https://www.zaproxy.org/docs/desktop/)
+### **API Documentation: ZAP has a powerful REST API for automation and integration:**
+
+  * [ZAP API Documentation](https://www.zaproxy.org/docs/api/#introduction)
 
 
