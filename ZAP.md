@@ -11,6 +11,19 @@ This guide provides detailed instructions on setting up, configuring, implementi
 
 # **Installation**
 
+## **Prerequisites:**
+
+  * Download Java JDK from the official [Oracle download page](https://www.oracle.com/java/technologies/javase-downloads.html). Choose the version that corresponds to your system (e.g., Windows, macOS, Linux).
+  * Install Java following the on-screen instructions.
+
+* Open a new Command Prompt and check the Java version:
+
+         java -version
+
+### **Example:**
+
+![java](https://github.com/user-attachments/assets/c8f80ec1-3e70-40bb-a7d2-784f6d7ac6b6)
+
 ## Step 1: Downloading ZAP
 **For macOS:**
 
@@ -32,6 +45,11 @@ After downloading, follow the installation prompts:
 
   * On **macOS**, open the downloaded `.dmg` file and drag ZAP into the **Applications** folder.
   * On **Windows**, run the installer and follow the on-screen instructions to complete the installation.
+  * Run the following command to verify the version:
+
+        zap --version
+
+  * This will output the version of ZAP installed, `e.g., OWASP ZAP 2.11.1`
 
 # **Configuration**
 
@@ -124,6 +142,7 @@ After downloading, follow the installation prompts:
 ### **Review Alerts:**
 
   * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes.
+
 **Example:**
 
 * **Fig1:** The summery of the alerts in side the report
