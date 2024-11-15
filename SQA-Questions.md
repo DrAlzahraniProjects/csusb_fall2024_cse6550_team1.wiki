@@ -26,8 +26,3 @@ The following table categorizes the questions that the chatbot can answer and th
 ## Notes:
 - **Answerable Questions**: These are IT support or campus resource-related queries the chatbot is designed to handle.
 - **Unanswerable Questions**: These fall outside the chatbot’s current knowledge or capabilities and require human assistance or specialized expertise.
-  
-For contributions or enhancements to the chatbot's capabilities, please refer to the [Contribution Guidelines](#).
-
-
-
