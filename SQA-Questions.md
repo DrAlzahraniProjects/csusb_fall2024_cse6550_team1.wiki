@@ -1,6 +1,7 @@
-# Software Quality Assurance for the textbook chatbot
-- [Answerable Questions](#answerable)
-- [Unanswerable Questions](#unanswerable)
+# Software Quality Assurance for the Textbook Chatbot
+
+This page categorizes the questions the chatbot can answer versus those it cannot, displayed side-by-side for clarity.
+
 ---
 
 | **Answerable Questions**                                           | **Unanswerable Questions**                                           |
@@ -15,3 +16,15 @@
 | How do I enable multi-factor authorization?                        | What is the future impact of AI on software quality standards?      |
 | What are Coyote OneCard benefits?                                  | What is regression testing?                                         |
 | Why can't I get access for wireless prints through phone?          | Can a student apply for a part-time job in IT support? If so, what is the process? |
+
+---
+
+## Notes
+- **Answerable Questions**: These are IT support or campus resource-related queries the chatbot is designed to handle.
+- **Unanswerable Questions**: These fall outside the chatbot’s current knowledge or capabilities and require human assistance or specialized expertise.
+- For contributions or enhancements to the chatbot's capabilities, see the [Contribution Guidelines](#).
+
+---
+
+### Contribute to Improving the Chatbot
+To contribute, update the database of questions or refine the chatbot’s features. See the [Chatbot Documentation Repository](#) for more details.
