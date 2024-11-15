@@ -145,10 +145,41 @@ COPY requirements.txt /app/requirements.txt
 
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 
-COPY config/nginx.conf /etc/nginx/nginx.conf
-
 ENV PATH=/opt/mambaforge/envs/team1_env/bin:$PATH
 ```
+```
+RUN arch=$(uname -m) && \
+	if [ "${arch}" = "x86_64" ]; then \
+		wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh" -O mambaforge.sh; \
+	elif [ "${arch}" = "aarch64" ]; then \
+		wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-aarch64.sh" -O mambaforge.sh; \
+	else \
+		echo "Unsupported architecture: ${arch}"; \
+		exit 1; \
+	fi && \
+	bash mambaforge.sh -b -p /opt/mambaforge && \
+	rm mambaforge.sh
+```
+* This command will download and run the Mamba installer automatically for both AMD64 and ARM64
+```
+ENV PATH=/opt/mambaforge/bin:$PATH
+
+RUN mamba create -n team1_env python=3.10 -y
+```
+* These commands will set the ENV variable and create a new Mamba environment
+```
+SHELL ["mamba", "run", "-n", "team1_env", "/bin/bash", "-c"]
+
+COPY requirements.txt /app/requirements.txt
+
+RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
+```
+* These command will enable the new Mamba environment and install the requirements from `requirements.txt`
+```
+ENV PATH=/opt/mambaforge/envs/team1_env/bin:$PATH
+```
+* This command will activate the newly created environment from Mamba
+
 * _The application successfully build if your output looks like:_
 
 ![image](https://github.com/user-attachments/assets/f7ae3946-6ef0-4698-aa17-5a258f49115b)
