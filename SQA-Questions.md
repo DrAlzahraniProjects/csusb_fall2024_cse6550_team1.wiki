@@ -29,11 +29,5 @@ The following table categorizes the questions that the chatbot can answer and th
   
 For contributions or enhancements to the chatbot's capabilities, please refer to the [Contribution Guidelines](#).
 
----
 
-### Contribute to Improving the Chatbot
-
-To contribute, you can update the database of questions or refine the chatbot’s features. See the [Chatbot Documentation Repository](#) for more details. If you notice any mistakes, please report them for correction.
-
----
 
