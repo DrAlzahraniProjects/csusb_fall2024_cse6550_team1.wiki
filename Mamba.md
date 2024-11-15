@@ -20,7 +20,7 @@ Further installation instructions can be found on the [miniforge repository](htt
 ```
 RUN wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh" -O mambaforge.sh
 ```
-* _Your output should be blank:_
+* _Your output should be blank like the screenshot below:_
 
 ![image](https://github.com/user-attachments/assets/0162a87f-30fd-47f0-9ceb-5f4a6a782fb6)
 
@@ -43,7 +43,7 @@ RUN bash mambaforge.sh -b -p /opt/mambaforge
 ```
 RUN rm mambaforge.sh
 ```
-* _Your output should be blank:_
+* _Your output should be blank like the screenshot below:_
 
 ![image](https://github.com/user-attachments/assets/24db1942-9827-4a3a-959c-b162232b75ef)
 
