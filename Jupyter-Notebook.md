@@ -117,7 +117,7 @@ pip install jupyterlab
 ## Creating a Notebook
 1. Open Jupyter in a browser.
 2. Click on "New" → "Python 3" to create a new Python notebook.
-3. Each notebook consists of cells where you can enter Python code or markdown for documentation.
+3. Each notebook consists of cells where you can enter Python code or markdown for the documentation.
 
 ## Example Code
 ```
