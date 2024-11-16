@@ -150,6 +150,7 @@ st.write("### Confusion Matrix")
 for key, value in confusion_matrix.items():
     st.write(f"{key}: {value}")
 ```
+<img width="326" alt="Screenshot 2024-11-16 at 2 23 59 PM" src="https://github.com/user-attachments/assets/d1153930-3dd6-4086-a057-0596e1453b09">
 
 
 * ### User Input and Assistant Response Handling
@@ -184,7 +185,7 @@ User messages are input using the Streamlit `st.chat_input` widget, which stores
                 st.session_state.messages[assistant_message_id] = {"role": "assistant", "content": answer, "sources": sources}
                 st.rerun()
 ```
-<img width="849" alt="Screenshot 2024-10-16 at 11 22 09 AM" src="https://github.com/user-attachments/assets/d845ca67-08d3-4da2-9d8f-32420c6ce872">
+<img width="1114" alt="Screenshot 2024-11-16 at 2 24 16 PM" src="https://github.com/user-attachments/assets/78ebfdd1-4cb6-491f-affd-9d9e278dea53">
 
 * ### Feedback Functionality
 Each response includes "like" and "dislike" feedback buttons to gather user sentiment on assistant messages. This feature uses `handle_feedback()` to update message feedback in `st.session_state`:
@@ -247,7 +248,7 @@ def handle_feedback(assistant_message_id):
     db_client.update_performance_metrics()
  
 ```
-<img width="348" alt="Screenshot 2024-10-27 at 7 04 55 AM" src="https://github.com/user-attachments/assets/ed47be6b-040b-4eeb-b20d-1a83f7f2e2f3">
+<img width="1106" alt="Screenshot 2024-11-16 at 2 29 02 PM" src="https://github.com/user-attachments/assets/01f20c13-a88d-4154-81d9-44921582da71">
 
 * ### App Execution and Environment Check
 Finally, the main function runs the Streamlit app with a specified server configuration. The environment variable `STREAMLIT_RUNNING` ensures that only a single instance is initiated, and a specified port and server address are set for deployment:
