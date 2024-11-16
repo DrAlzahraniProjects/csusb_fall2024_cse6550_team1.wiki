@@ -125,21 +125,32 @@ header.write("""<div class='fixed-header'/>""", unsafe_allow_html=True)
 
 <img width="578" alt="Screenshot 2024-10-16 at 11 25 04 AM" src="https://github.com/user-attachments/assets/27fdb398-678d-4557-82f6-142d05539cf0">
 
-* ### Sidebar for Statistics
-A sidebar shows various statistics related to the chatbot’s performance, such as user engagement metrics and accuracy rate:
+
+* ###Displaying the Confusion Matrix
+The confusion matrix shows the count of `True Positives`, `False Positives`, `True Negatives`, and `False Negatives`. It updates as users interact with the chatbot:
 ```
-st.sidebar.title("10 Statistics Reports")
-statistics = [
-    "Number of questions", "Number of correct answers", "Number of incorrect answers",
-    "User engagement metrics", "Response time analysis", "Accuracy rate",
-    "Common topics or keywords", "User satisfaction ratings", "Improvement over time",
-    "Feedback summary", "Statistics per day and overall"
-]
-for stat in statistics:
-    st.sidebar.write(stat)
+confusion_matrix = {
+    "True Positives": 0,
+    "False Positives": 0,
+    "True Negatives": 0,
+    "False Negatives": 0
+}
+
+def update_confusion_matrix(key, increment=1):
+    """
+    Updates the confusion matrix based on feedback.
+
+    Args:
+        key (str): Metric to update (e.g., 'True Positives').
+        increment (int): Value to add to the metric (default is 1).
+    """
+    confusion_matrix[key] += increment
+
+st.write("### Confusion Matrix")
+for key, value in confusion_matrix.items():
+    st.write(f"{key}: {value}")
 ```
 
-<img width="323" alt="Screenshot 2024-10-16 at 11 21 57 AM" src="https://github.com/user-attachments/assets/0f4d4d5a-ceaa-490f-ac29-3adaf1b21301">
 
 * ### User Input and Assistant Response Handling
 User messages are input using the Streamlit `st.chat_input` widget, which stores messages in `st.session_state` to enable persistent storage across reruns. The chatbot retrieves the response through the `query_rag` function and displays it alongside user messages:
@@ -259,16 +270,46 @@ if __name__ == "__main__":
 Run the Docker container containing your Streamlit app, and it should automatically launch the application on the specified port (e.g., `5001`). You can access it via:
 * `http://localhost:5001/team1 `
 * `http://127.0.0.1:5001/team1`
-## Interacting with the Chatbot:
-Users can enter questions and receive responses from the chatbot, navigating through the app's features.
-Here are some basic widgets and elements commonly used in Streamlit:
+## 2. Confusion Matrix Display
+The application dynamically displays a confusion matrix summarizing chatbot performance. This is shown in the main app body:
+```
+# Initialize and display the confusion matrix
+confusion_matrix = {
+    "True Positives": 0,
+    "False Positives": 0,
+    "True Negatives": 0,
+    "False Negatives": 0
+}
 
-*  Sidebar for chat history and statistics
- `st.sidebar.title("10 Statistics Reports")`
-* Handle user input
-`st.chat_input("Message Team1 support chatbot")`
-*  Display statistics in the sidebar
- `st.sidebar.write(stat)`
+st.write("### Confusion Matrix")
+for key, value in confusion_matrix.items():
+    st.write(f"{key}: {value}")
+```
+## 3. User Input Handling
+The chatbot uses the `st.chat_input` widget for user inputs, creating a conversational experience:
+```
+user_input = st.chat_input("Message Team1 support chatbot")
+```
+## 4. Chat Interface
+The conversation is displayed sequentially using the `st.chat_message` widget, ensuring a smooth flow of communication between the user and the chatbot:
+# Chat display
+```
+if "messages" not in st.session_state:
+    st.session_state.messages = []
+
+for message in st.session_state.messages:
+    with st.chat_message(message["role"]):
+        st.markdown(message["content"])
+```
+## 5. Feedback Mechanism (Like/Dislike Buttons)
+User feedback on chatbot responses is collected using interactive buttons. These buttons allow users to indicate whether they found a response helpful or not:
+```
+if st.button("Like", key=f"like_{assistant_message_id}"):
+    handle_feedback(assistant_message_id, "like")
+if st.button("Dislike", key=f"dislike_{assistant_message_id}"):
+    handle_feedback(assistant_message_id, "dislike")
+```
+
 
 ***
 
