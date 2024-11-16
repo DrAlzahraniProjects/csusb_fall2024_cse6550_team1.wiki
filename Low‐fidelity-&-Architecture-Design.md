@@ -1,4 +1,4 @@
-# Low-Fidelity Design: A Comprehensive Guide to Quick and Effective Prototyping
+### # Low-Fidelity Design: A Comprehensive Guide to Quick and Effective Prototyping
 
 ## Introduction
 Low-fidelity design is a **simple, often rough, and quick** representation of a user interface (UI) or system. This approach emphasizes the **layout, structure, and core functionality** rather than visual details like colors or typography. As a crucial step in early design, it facilitates rapid prototyping and feedback collection, setting the stage for more detailed design phases.
@@ -59,7 +59,7 @@ User flow diagrams provide a visual path for how users navigate the system:
 **Sample User Flow Diagram**  
 This sample diagram shows each user interaction step-by-step, from the starting point to the final action, labeled with actions and decision points for clarity.
 
-![Annotated User Flow Diagram Example](https://github.com/user-attachments/assets/0f818772-843b-4dc9-82ea-b0d55db61b02)
+![image](https://github.com/user-attachments/assets/cc42a253-5d2f-4f69-9301-8398fa3e6680)
 
 ### 6. Gather Feedback Through Iterative Loops
 The flexibility of low-fidelity designs allows for rapid feedback collection:
