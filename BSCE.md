@@ -1,5 +1,5 @@
 # Burp Suite Community Edition
-This guide provides detailed instructions on setting up, configuring, implementing, and troubleshooting Burp Suite API for web application security testing. It covers all necessary steps, including how to interact with Burp Suite's API for automated testing and vulnerability scanning, with relevant screenshots and examples.
+This guide provides detailed instructions on installing, setting up, configuring, implementing, and troubleshooting Burp Suite API for web application security testing of this project. It covers all necessary steps, including how to interact with Burp Suite's API for automated testing and vulnerability scanning, with relevant screenshots and examples.
 
 # Contents
 1. [Installation](#Installation)
