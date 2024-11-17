@@ -343,10 +343,17 @@ ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH
 > *  Verify that you’re accessing the correct port (e.g., `5001`) as configured in the Dockerfile.
 > *  Check that no other applications are using the same port.
 ## 5. Application Not Updating Changes
-* **Issues:** Changes to `app.py` don’t appear when you reload the page.
-* **Solution:** Restart the Docker container to apply changes. Alternatively, use Streamlit’s development mode by running the app locally before pushing updates to the Docker container:
+* **Issues:** Modifications made to app.py or other files are not reflected when you run the app.
+* **Solution:**
+
+ Rebuild the Docker container to ensure changes are applied:
 ```
-streamlit run app.py
+docker build -t <your_image_name> .
+docker run -p 5001:5001 <your_image_name>
+```
+If developing locally without Docker, clear the Streamlit cache by running:
+```
+streamlit cache clear
 ```
 ## 6.Style and Formatting Issues
 * **Issues:** CSS styling or themes are not applying as expected.
