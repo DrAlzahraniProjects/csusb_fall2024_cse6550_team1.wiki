@@ -317,8 +317,8 @@ if st.button("Dislike", key=f"dislike_{assistant_message_id}"):
 # Troubleshooting
 Here are some common issues and solutions:
 ## 1. Port Conflicts
-* **Issues:** You get an error indicating the port is already in use.
-* **Solution:** Change the port by updating the Dockerfile’s port setting or using the command line when starting the container:
+* **Issues:** You encounter an error indicating that the port is already in use.
+* **Solution:** Change the port by updating the Dockerfile’s port setting or use the following command when starting the container:
 ``` 
 docker run -p 5001:5001 <your_image>
 ```
@@ -343,7 +343,7 @@ ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH
 > *  Verify that you’re accessing the correct port (e.g., `5001`) as configured in the Dockerfile.
 > *  Check that no other applications are using the same port.
 ## 5. Application Not Updating Changes
-* **Issues:** Modifications made to app.py or other files are not reflected when you run the app.
+* **Issues:** Modifications made to `app.py` or other files are not reflected when you run the app.
 * **Solution:**
 
  Rebuild the Docker container to ensure changes are applied:
@@ -357,6 +357,6 @@ streamlit cache clear
 ```
 ## 6.Style and Formatting Issues
 * **Issues:** CSS styling or themes are not applying as expected.
-* **Solution:** Ensure that the CSS file is in the correct path and loaded with st.markdown. Use absolute paths if necessary.
+* **Solution:** Ensure that the CSS file is correctly located and loaded using `st.markdown`. If needed, use absolute paths for referencing the file.
 
 ***
