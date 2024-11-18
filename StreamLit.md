@@ -322,14 +322,17 @@ Here are some common issues and solutions:
 ``` 
 docker run -p 5001:5001 <your_image>
 ```
+This ensures the application runs on port `5001`, or another port of your choosing.
+
 <img width="456" alt="Screenshot 2024-10-27 at 3 21 30 PM" src="https://github.com/user-attachments/assets/aca3f05d-b731-4b8d-9b9f-0129987fc23b">
 
 ## 2. Environment Path Issues
 * **Issues:** Streamlit can’t find installed libraries, even though they’re in the container.
-* **Solution:** Ensure the environment’s bin directory is correctly added to the PATH in your Dockerfile.
+* **Solution:** Ensure the environment’s bin directory is correctly added to the PATH in your Dockerfile:
 ```
 ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH
 ```
+This ensures that the libraries installed in the container are accessible to the Streamlit app.
 ## 3. Application Fails to Start
 * **Issues:** The app crashes immediately upon running.
 * **Solution:** Check the following:
