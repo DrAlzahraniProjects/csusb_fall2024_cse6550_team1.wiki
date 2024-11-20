@@ -150,19 +150,24 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 
 
 # Usage
-## 1. Generating Text and Producing Content
+## 1. Running the Application
 
-* **Application:** Mistral is perfect for content generation, blog writing, and marketing materials since it can produce high-quality, human-like prose.
+To run the mistral application we need to use the following command
+```bash
+streamlit run app.py
+```
+Keeping in mind that we have all the required softwares and libraries that has been installed in our machine as discussed in the previous steps and by running this command it will start the streamlit app allowing the users to interact with the chatbot
 
-* **Usage:** Give Mistral a prompt, and it will produce a thorough, contextually relevant response. Customising response duration and style is possible by adjusting parameters such as `temperature` and `max_tokens`.
 
-## 2. Chatbots and Customer Care
+## 2. Interacting with the Chatbot
 
-* **Application:** Because of its conversational capabilities, Mistral may be integrated into chatbots to help clients with questions, offer technical assistance, or respond to frequently asked questions.
+Users interact with the system through an intuitive chat interface designed to make communication seamless and efficient. When a user submits a question or request, the query enters a sophisticated processing pipeline powered by the Mistral model. This model, a state-of-the-art language generation system, is specifically designed to interpret natural language input with high accuracy.
 
-* **Usage:** To provide precise, real-time answers to consumer enquiries, integrate Mistral with customer data or knowledge bases (using a retriever such as FAISS).
+Upon receiving the query, the Mistral model works in tandem with the Milvus vector store, which serves as the core repository for knowledge. The Milvus vector store contains a comprehensive collection of indexed documents and embeddings, created from processed data sources. These embeddings represent the semantic meaning of the information, enabling the system to locate and retrieve contextually relevant pieces of knowledge efficiently.
 
-## 3. Assistance for Programming
+The Mistral model uses the retrieved data as the basis for constructing an accurate and contextually appropriate response. Its advanced capabilities ensure that the response is not only factually correct but also tailored to the user’s intent and context. The generated answer is then presented to the user through the chat interface, providing a seamless and interactive experience. This process empowers users to receive detailed, precise, and context-aware answers in real-time, enhancing their overall engagement with the system.
+
+## 3.  Feedback Handling
 
 * **Application:** Mistral is helpful in integrated development environments (IDEs) and coding platforms since it can assist with code creation, issue discovery, and code snippet explanation.
 
