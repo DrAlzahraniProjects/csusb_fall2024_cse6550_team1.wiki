@@ -2,7 +2,7 @@
 This guide provides detailed instructions on installing, setting up, configuring, implementing, and troubleshooting Burp Suite API for web application security testing of this project. It covers all necessary steps, including how to interact with Burp Suite's API for automated testing and vulnerability scanning, with relevant screenshots and examples.
 
 # Contents
-1. [Installation](#Installation)
+1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/BSCE#Installation)
 2. [Configuration](#Configuration)
 3. [Implementation](#Implementation)
 5. [Usage](#Usage)
