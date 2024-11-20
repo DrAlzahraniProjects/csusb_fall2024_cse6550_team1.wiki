@@ -122,7 +122,7 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 
 ![Screenshot 2024-10-28 044248](https://github.com/user-attachments/assets/a8b0d505-2f6b-4d40-93d4-5dff73ba1551)
 
-Contents
+
 
 
 2. Load Environment Variables:
