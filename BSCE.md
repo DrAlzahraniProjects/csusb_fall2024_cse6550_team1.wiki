@@ -104,7 +104,7 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 
 2. ### SSL/TLS Certificate Error
 * If you encounter SSL/TLS certificate errors, ensure Burp Suite's certificate is installed in your browser.
-* Go to Proxy > Options > Import / export CA Certificate, and follow instructions.
+* Go to Proxy > Options > Import / export CA Certificate, and follow the instructions.
 
 3. ### High CPU Usage
    * Reduce threads in Burp Suite settings:
