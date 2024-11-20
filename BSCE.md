@@ -24,6 +24,7 @@ Run the installer script to set up Burp Suite.
 ```bash
 burpsuite_community_installer.sh
 ```
+***
 
 # Configuration
 ## Launch Burp Suite
@@ -38,6 +39,7 @@ burpsuite_community_installer.sh
 
 ![Screenshot 2024-10-12 002816](https://github.com/user-attachments/assets/76a33e91-c82f-422d-aff2-0cc5ed490ce2)
 
+***
 
 # Implementation
 ## Capturing HTTP Requests
@@ -60,7 +62,7 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 
 ![Screenshot 2024-10-12 003439](https://github.com/user-attachments/assets/9dc859d6-3490-4807-ad47-255941c5430f)
 
-
+***
 
 # Usage
 ## Using Repeater for Testing WebSocket Vulnerabilities
@@ -97,7 +99,7 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 
 ![Screenshot 2024-10-12 010234](https://github.com/user-attachments/assets/c25654bb-461d-4410-9298-50e33f976e87)
 
-
+***
 
 # Troubleshooting
 1. ### Unable to Launch Burp Suite
@@ -112,3 +114,5 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 3. ### High CPU Usage
    * Reduce threads in Burp Suite settings:
      * Go to Settings > Project Options > Connections > Reduce threads.
+
+***
