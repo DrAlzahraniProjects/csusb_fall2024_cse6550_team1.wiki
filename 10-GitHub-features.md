@@ -7,6 +7,9 @@ This Wiki provides a detailed overview of 10 essential GitHub features, includin
 1. Click on the Code button, then select Codespaces.
 1. Create a New Codespace on the branch you want to work on.
 1. Customize your environment using the devcontainer.json file for specific language or tool configurations.
+
+![git](https://github.com/user-attachments/assets/e737651c-62bd-47b5-b28d-834b20140021)
+
 ### Usage
 * Launch a cloud environment from GitHub or VS Code.
 * Customize your development environment with Docker containers.
