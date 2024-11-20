@@ -71,6 +71,24 @@ Pass environment variables to containers using the `-e` option:
 docker run -e MY_VARIABLE=value my-container
 ```
 
+### Working Directory
+Set the applications working directory:
+```bash
+WORKDIR /app
+```
+![image](https://github.com/user-attachments/assets/224e6865-5945-4a65-9e83-79cc9027142e)
+
+### Docker Entry Point and Execution
+Set the `python` as the program to execute when the container starts:
+```
+ENTRYPOINT ["python'] 
+```
+
+Set the default script that `python` should run:
+```
+CMD ["app.py"]
+```
+![image](https://github.com/user-attachments/assets/5a25ca65-371d-46e9-886c-5f1a527f52ec)
 
 
 ---
