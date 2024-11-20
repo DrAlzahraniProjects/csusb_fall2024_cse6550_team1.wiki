@@ -3,10 +3,10 @@ This guide provides detailed instructions on installing, setting up, configuring
 
 # Contents
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/BSCE#Installation)
-2. [Configuration](#Configuration)
-3. [Implementation](#Implementation)
-5. [Usage](#Usage)
-6. [Troubleshooting](#Troubleshooting)
+2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/BSCE#Configuration)
+3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/BSCE#Implementation)
+5. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/BSCE#Usage)
+6. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/BSCE#Troubleshooting)
 # Installation
   Further installation instructions can be found on the [PortSwigger website](https://portswigger.net/burp/communitydownload)
 ## Installing Burp Suite on Mac
