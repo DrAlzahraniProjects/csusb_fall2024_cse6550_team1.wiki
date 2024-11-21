@@ -49,6 +49,8 @@ Welcome to the **GitHub Features**, a comprehensive guide designed to help you u
 - Update content by committing changes to your repository.
 - Use static site generators like Jekyll or Hugo for advanced theming.
 
+[GitHub Pages Settings](https://github.com/settings/pages)
+
 ---
 
 ## Wiki
