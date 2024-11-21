@@ -245,7 +245,7 @@ print("Function `load_documents_from_web` defined.")
 Verify port configuration: Ensure that port `6001` is properly exposed and correctly mapped in your Docker run command
 
 2. Check firewall settings: Make sure no firewall rules are restricting access to port 6001.       
-3. **Kernel Errors**: Restart the kernel by clicking **Kernel → Restart**.
+3. Kernel Errors: Restart the kernel by clicking Kernel → Restart.
 4. Ensure the IP address is correct: Confirm you are using the appropriate IP address or localhost if the service is running locally.
 
 
