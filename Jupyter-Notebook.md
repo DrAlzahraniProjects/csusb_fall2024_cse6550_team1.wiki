@@ -242,7 +242,7 @@ print("Function `load_documents_from_web` defined.")
 
 
 ## Exporting as Reports
-* Use `nbconvert` to convert notebooks  
+* Use `nbconvert` to convert   
 
 # 5. Troubleshooting
 ## Common Issues
