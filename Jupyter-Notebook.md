@@ -153,16 +153,9 @@ CMD ["jupyter", "notebook", "--port=6001", "--no-browser", "--ip=0.0.0.0"]
 ## Example Code
 ```
 # Sample Python code in a Jupyter cell
-import numpy as np
-import matplotlib.pyplot as plt
-
-x = np.linspace(0, 10, 100)
-y = np.sin(x)
-
-plt.plot(x, y)
-plt.show()
+print ("Hello world-Team 1!!!")
 ```
-![879](https://github.com/user-attachments/assets/eb8b5ba1-3ba2-4032-a904-1eede0e4ef0e)
+![Screenshot 2024-11-21 114851](https://github.com/user-attachments/assets/17e2be02-4cc9-43b5-a0d1-a76fe1294f0c)
 
 
 
