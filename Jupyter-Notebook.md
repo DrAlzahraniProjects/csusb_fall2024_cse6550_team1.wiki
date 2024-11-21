@@ -210,7 +210,30 @@ print("Function `clean_text_from_html` defined.")
 ## Function for loading documents from the web
 * Recursively load documents from the web according to CORPUS_SOURCE, ensuring that only pages within the base_url of CORPUS_SOURCE are retrieved. The function returns the loaded documents.
 ```
+def load_documents_from_web():
+    """
+    Load the documents from the web and store the page contents
 
+    Returns:
+        list: The documents loaded from the web
+    """
+    loader = RecursiveUrlLoader(
+        url=CORPUS_SOURCE,
+        prevent_outside=True,
+        base_url=CORPUS_SOURCE
+        )
+    raw_documents = loader.load()
+    
+    # Ensure documents are cleaned
+    cleaned_documents = []
+    for doc in raw_documents:
+        cleaned_text = clean_text_from_html(doc.page_content)
+        cleaned_documents.append(Document(page_content=cleaned_text, metadata=doc.metadata))
+
+    return cleaned_documents
+
+print("Function `load_documents_from_web` defined.")
+```
 
 
 
