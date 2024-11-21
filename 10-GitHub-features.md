@@ -88,6 +88,8 @@ Welcome to the **GitHub Features**, a comprehensive guide designed to help you u
 - Get real-time suggestions, explanations, or debugging help.
 - Use commands like "explain this code" or "generate function" to speed up development.
 
+    https://github.com/copilot
+
 ---
 
 ## Copilot X
@@ -107,6 +109,8 @@ Welcome to the **GitHub Features**, a comprehensive guide designed to help you u
 - Works seamlessly with multiple programming languages and frameworks.
 - Boosts productivity and helps avoid syntax errors.
 
+   https://github.com/settings/copilot
+
 ---
 
 ## GitHub Actions
@@ -123,6 +127,8 @@ Welcome to the **GitHub Features**, a comprehensive guide designed to help you u
 - Automate tasks like testing, building, and deploying code.
 - Integrate third-party actions from the GitHub Marketplace.
 - View workflow results in the **Actions** tab.
+
+   https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/actions
 
 ---
 
@@ -142,6 +148,9 @@ Welcome to the **GitHub Features**, a comprehensive guide designed to help you u
 - Use boards to track the status of tasks and milestones.
 - Link issues or pull requests to project tasks.
 - Automate task movement across columns based on status changes.
+
+   
+  https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/projects?query=is%3Aopen
 
 ---
 
