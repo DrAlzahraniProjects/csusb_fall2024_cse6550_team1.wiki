@@ -247,6 +247,11 @@ Verify port configuration: Ensure that port `6001` is properly exposed and corre
 2. Check firewall settings: Make sure no firewall rules are restricting access to port 6001.       
 3. Kernel Errors: Restart the kernel by clicking Kernel → Restart.
 4. Ensure the IP address is correct: Confirm you are using the appropriate IP address or localhost if the service is running locally.
+5. Notebook Missing: Verify the directory you used to launch the Jupyter Notebook.
+6. Rebuild the container: If changes to Jupyter are not applied after updating the Dockerfile, rebuild the Docker image.
+```
+docker build -t team1-app 
+```
 
 
 
