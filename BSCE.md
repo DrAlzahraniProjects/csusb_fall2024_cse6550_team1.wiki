@@ -50,17 +50,17 @@ In the Proxy tab, click "Open Browser" to launch Burp's browser and begin interc
 * ### Step 2: Capture Team Project URL Requests
 Enter the team project URL in Burp's browser to see the intercepted HTTP requests.
 
-![Screenshot 2024-10-12 002927](https://github.com/user-attachments/assets/000dd012-096a-43d9-af9a-222cd2c8a6c2)
+![Screenshot 2024-10-12 002927](https://bit.ly/3OksTpq)
 
 
 * ### Step 3: Forward and Monitor Requests
 In the Proxy tab, click "Forward" to pass through requests, and use "HTTP history" to monitor all HTTP traffic.
 
-![Screenshot 2024-10-12 002940](https://github.com/user-attachments/assets/836380e5-84d9-4628-91a8-96ca16b93e58)
+![Screenshot 2024-10-12 002940](https://bit.ly/40Z1DUY)
 
 * ### Step 4: Click Forward to allow the requests to pass through while monitoring the traffic and select http history option
 
-![Screenshot 2024-10-12 003439](https://github.com/user-attachments/assets/9dc859d6-3490-4807-ad47-255941c5430f)
+![Screenshot 2024-10-12 003439](https://bit.ly/4eOcN28)
 
 ***
 
@@ -68,7 +68,7 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 ## Using Repeater for Testing WebSocket Vulnerabilities
 * ### Step 1: Select a WebSocket request to test for vulnerabilities by sending it to the Repeater tab.
 
-![Screenshot 2024-10-12 005241](https://github.com/user-attachments/assets/689873b2-2b34-42b6-9a70-355831b35372)
+![Screenshot 2024-10-12 005241](https://bit.ly/3UXKcjO)
 
 
 * The request is attempting to upgrade the connection to a WebSocket.
@@ -80,16 +80,16 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 * Sec-WebSocket-Key: Altering this key tests if the server verifies requests, which prevents unauthorized access.
 * Sec-WebSocket-Protocol: Removing this tests server response to missing protocols, identifying if protocol validation is enforced.
 
-![Screenshot 2024-10-12 010039](https://github.com/user-attachments/assets/6e283942-976c-4fba-acfc-fcdf2f06f03e)
+![Screenshot 2024-10-12 010039](https://bit.ly/40SFO9t)
 
 
 * ### Step 3: Click "Send" to observe server response and verify if connections from unauthorized origins are blocked.
 
-![Screenshot 2024-10-12 010136](https://github.com/user-attachments/assets/7b26ebd1-4d76-4e4a-81f6-f2304d1b7924)
+![Screenshot 2024-10-12 010136](https://bit.ly/4fAvurf)
 
 * ### Step 4: Response from the server will be displayed at the right side
 
-![Screenshot 2024-10-12 005857](https://github.com/user-attachments/assets/c45389cc-463d-4b2a-9c57-642805dda3e7)
+![Screenshot 2024-10-12 005857](https://bit.ly/4i1QYP9)
 
 * The response we received is "Cross origin websockets not allowed", It prevents WebSocket connections from unauthorized origins
 * The server is blocking WebSocket requests from any origins that aren't the anticipated one.
@@ -97,7 +97,7 @@ In the Proxy tab, click "Forward" to pass through requests, and use "HTTP histor
 
 * ### Step 5: Original request response
 
-![Screenshot 2024-10-12 010234](https://github.com/user-attachments/assets/c25654bb-461d-4410-9298-50e33f976e87)
+![Screenshot 2024-10-12 010234](https://bit.ly/497QJhG)
 
 ***
 
