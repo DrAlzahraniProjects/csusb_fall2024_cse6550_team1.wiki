@@ -29,7 +29,7 @@ burpsuite_community_installer.sh
 # Configuration
 ## Launch Burp Suite
 * ### Step 1: Launch Burp Suite from the Applications folder and choose "Temporary Project" to create a new project session. 
-<img width="1429" alt="Screenshot 2024-10-04 at 12 54 46 PM" src="https://github.com/user-attachments/assets/2a002186-6036-4d64-a6da-d13293e0c17f">
+<img width="1429" alt="Screenshot 2024-10-04 at 12 54 46 PM" src="https://bit.ly/4gg23e3">
 
 * ### Step 2:  Select "Use Burp Defaults" and click "Start Burp." This will open the main dashboard, where tabs like Proxy, Target, and Repeater are accessible.
 
