@@ -1,4 +1,4 @@
-### Low-Fidelity Design: A Comprehensive Guide to Quick and Effective Prototyping
+### # Low-Fidelity Design: A Comprehensive Guide to Quick and Effective Prototyping
 
 ## Introduction
 Low-fidelity design is a **simple, often rough, and quick** representation of a user interface (UI) or system. This approach emphasizes the **layout, structure, and core functionality** rather than visual details like colors or typography. As a crucial step in early design, it facilitates rapid prototyping and feedback collection, setting the stage for more detailed design phases.
