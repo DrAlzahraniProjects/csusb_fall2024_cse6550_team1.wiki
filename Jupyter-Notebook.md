@@ -242,7 +242,7 @@ print("Function `load_documents_from_web` defined.")
 
 
 ## Exporting as Reports
-* Use `nbconvert` to convert notebooks into reports (PDF, HTML):
+* Use `nbconvert` to convert notebooks into reports 
 
 # 5. Troubleshooting
 ## Common Issues
