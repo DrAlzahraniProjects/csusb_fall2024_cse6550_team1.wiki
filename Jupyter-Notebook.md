@@ -146,25 +146,47 @@ plt.show()
 * Save your work by clicking the **Save** button or pressing `Ctrl+S`.
 * Export notebooks as PDFs, HTML, or LaTeX via **File → Download as**.
 # 4. Usage (for Producing Results/Reports)
-## Markdown Cells
-* Use Markdown cells to create well-formatted reports with titles, headings, bullet points, links, and code formatting.
+## Function to create Vector Store (Milvus database)
+* Creates the milvus directory if it doesn’t already exist, then attempts to connect to the database file. Returns a boolean indicating whether the database was successfully found
+```
+def vector_store_check(uri):
+    """
+    Returns response on whether the vector storage exists
 
-Example:
+    Returns:
+        boolean
+    """
+    # Create the directory if it does not exist
+    head = os.path.split(uri)
+    os.makedirs(head[0], exist_ok=True)
+    
+    # Connect to the Milvus database
+    connections.connect("default", uri=uri)
 
+    # Return True if exists, False otherwise
+    return utility.has_collection("IT_support")
+
+print("Function `vector_store_check` defined.")
 ```
-# Heading 1
-## Heading 2
-- Bullet point
+
+![Screenshot 2024-11-21 101130](https://github.com/user-attachments/assets/9b0e8e01-5f2d-4eae-8f43-36cc951eb78b)
+
+
+## Function to clean the text 
+* This function removes extra whitespace and blank lines from given input,returning a more readable,compact version of the text.
 ```
-## Visualization and Reporting
-* Jupyter is excellent for creating visual reports:
+def clean_text(text):
+    """Further clean the text by removing extra whitespace and new lines."""
+    lines = (line.strip() for line in text.splitlines())
+    cleaned_lines = [line for line in lines if line]
+    return '\n'.join(cleaned_lines)
+
+print("Function `clean_text` defined.")
 ```
-import seaborn as sns
-sns.set(style="darkgrid")
-iris = sns.load_dataset("iris")
-sns.pairplot(iris, hue="species")
-```
-![892](https://github.com/user-attachments/assets/450035d5-767d-41c0-96b8-9903be9ce5f2)
+![Screenshot 2024-11-21 100459](https://github.com/user-attachments/assets/21e3e42c-ee7c-4e32-ab0f-0e071d507034)
+
+
+
 
 
 ## Exporting as Reports
