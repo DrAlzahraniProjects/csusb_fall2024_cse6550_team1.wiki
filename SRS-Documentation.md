@@ -133,7 +133,7 @@ Figma link
 https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0
 ```
 
-![image](https://github.com/user-attachments/assets/6023d378-fd8e-4d73-8bb4-edb622a4ea33)
+![WhatsApp Image 2024-11-07 at 7 43 08 PM](https://github.com/user-attachments/assets/adf880e6-f0db-4bf9-8a65-f9e8ec631dee)
 
 
 
