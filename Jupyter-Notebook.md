@@ -135,6 +135,14 @@ RUN /root/miniconda3/envs/team1_env/bin/python -m ipykernel install --name team1
 EXPOSE 6001
 ```
 ![Screenshot 2024-11-21 113236](https://github.com/user-attachments/assets/96e8b1c6-7d9e-48b8-9893-4160fcc10524)
+## Launching the jupyter
+```
+jupyter notebook
+```
+* Configure the default command to launch Jupyter
+```
+CMD ["jupyter", "notebook", "--port=6001", "--no-browser", "--ip=0.0.0.0"]
+```
 
 
 ## Creating a Notebook
