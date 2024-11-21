@@ -145,7 +145,7 @@ plt.show()
 ## Saving and Exporting Notebooks
 * Save your work by clicking the **Save** button or pressing `Ctrl+S`.
 * Export notebooks as PDFs, HTML, or LaTeX via **File → Download as**.
-# 4. Usage (for Producing 
+# 4. Usage 
 ## Function to create Vector Store (Milvus database)
 * Creates the milvus directory if it doesn’t already exist, then attempts to connect to the database file. Returns a boolean indicating whether the database was successfully found
 ```
