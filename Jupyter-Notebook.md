@@ -241,7 +241,7 @@ print("Function `load_documents_from_web` defined.")
 
 
 
-## Exporting as Reports
+## Exporting as
     
 
 # 5. Troubleshooting
