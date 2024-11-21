@@ -47,6 +47,7 @@ jupyter notebook
 
 This will open a browser window where you can create and manage notebooks.
 ![Untitled 102](https://github.com/user-attachments/assets/02c8a594-b91c-491b-8069-87903d437c56)
+* You can even access the notebook by this url [http://localhost:6001/team1/jupyter](http://localhost:6001/team1/jupyter)
 
 
 
@@ -87,6 +88,12 @@ jupyter notebook password
 
 
 ## Custom Themes & Extensions
+* Change the default notebook directory
+* Edit `jupyter_notebook_config.py` to set the desired folder:
+```
+c.NotebookApp.notebook_dir = '/path/to/project-folder'
+ 
+```
 * Install Jupyter themes for a customized interface:
 
 ```
