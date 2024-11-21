@@ -243,9 +243,7 @@ print("Function `load_documents_from_web` defined.")
 
 ## Exporting as Reports
 * Use `nbconvert` to convert notebooks into reports (PDF, HTML):
-```
-jupyter nbconvert --to pdf my_notebook.ipynb
-```
+
 # 5. Troubleshooting
 ## Common Issues
 1. **Jupyter doesn’t launch in a browser**: Ensure that the port 8888 is not blocked and use:
