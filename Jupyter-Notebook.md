@@ -184,6 +184,8 @@ def clean_text(text):
 print("Function `clean_text` defined.")
 ```
 ![Screenshot 2024-11-21 100459](https://github.com/user-attachments/assets/21e3e42c-ee7c-4e32-ab0f-0e071d507034)
+## Function to Clean and Extract Text from HTML Content
+* This function parses HTML content, removes unnecessary elements scripts, styles, headers, footers, and navigation elements, and extracts the main text. If a element is present, the function prioritizes its content. The cleaned content is returned as plain text, free from HTML tags and unnecessary whitespace.
 
 
 
