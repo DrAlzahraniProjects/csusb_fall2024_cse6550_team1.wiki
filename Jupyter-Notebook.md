@@ -237,11 +237,6 @@ print("Function `load_documents_from_web` defined.")
 ![Screenshot 2024-11-21 102724](https://github.com/user-attachments/assets/abbfe454-0650-429d-ae5d-2ab3d6d5c0f5)
 
 
-
-
-
-
-## 
     
 
 # 5. Troubleshooting
