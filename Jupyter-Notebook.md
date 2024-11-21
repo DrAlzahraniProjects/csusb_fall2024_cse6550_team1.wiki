@@ -207,6 +207,9 @@ print("Function `clean_text_from_html` defined.")
 
 ```
 ![Screenshot 2024-11-21 102005](https://github.com/user-attachments/assets/1d765eaa-95af-4a7a-8005-84e5b7ff1d0a)
+## Function for loading documents from the web
+* Recursively load documents from the web according to CORPUS_SOURCE, ensuring that only pages within the base_url of CORPUS_SOURCE are retrieved. The function returns the loaded documents.
+```
 
 
 
