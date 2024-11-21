@@ -33,7 +33,7 @@ burpsuite_community_installer.sh
 
 * ### Step 2:  Select "Use Burp Defaults" and click "Start Burp." This will open the main dashboard, where tabs like Proxy, Target, and Repeater are accessible.
 
-<img width="1428" alt="Screenshot 2024-10-04 at 12 55 57 PM" src="https://github.com/user-attachments/assets/5869103d-605b-42b4-b6ca-107f742bfba7">
+<img width="1428" alt="Screenshot 2024-10-04 at 12 55 57 PM" src="https://bit.ly/3ANt89h">
 
 * ### Step 3: Go to the Proxy tab and turn on "Intercept" mode to capture and view HTTP requests as you load pages.
 
