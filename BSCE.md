@@ -45,7 +45,7 @@ burpsuite_community_installer.sh
 ## Capturing HTTP Requests
 * ### Step 1: Set Up the Intercept
 In the Proxy tab, click "Open Browser" to launch Burp's browser and begin intercepting requests.
-![Screenshot 2024-10-12 002845](https://github.com/user-attachments/assets/9a757d1d-bbba-4d06-92d3-2070577ee74a)
+![Screenshot 2024-10-12 002845](https://bit.ly/4fAt9MF)
 
 * ### Step 2: Capture Team Project URL Requests
 Enter the team project URL in Burp's browser to see the intercepted HTTP requests.
