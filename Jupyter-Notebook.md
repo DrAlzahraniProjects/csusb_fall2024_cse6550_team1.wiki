@@ -121,6 +121,22 @@ pip install jupyterlab
 
 
 # 3. Implementation
+## Installing Jupyter and IPython kernel
+* To include Jupyter and the IPython kernel, add the following lines to your Dockerfile: 
+```
+RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter ipykernel"
+```
+## Installing kernel for the environment
+```
+RUN /root/miniconda3/envs/team1_env/bin/python -m ipykernel install --name team1_env --display-name "Python (team1_env)"
+```
+## Specify the required ports in the Dockerfile
+```
+EXPOSE 6001
+```
+![Screenshot 2024-11-21 113236](https://github.com/user-attachments/assets/96e8b1c6-7d9e-48b8-9893-4160fcc10524)
+
+
 ## Creating a Notebook
 1. Open Jupyter in a browser.
 2. Click on "New" → "Python 3" to create a new Python notebook.
