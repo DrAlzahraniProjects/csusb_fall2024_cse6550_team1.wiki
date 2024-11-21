@@ -18,9 +18,12 @@ Most of us get a question like why to use only the 3.11 version it is because of
 ## 1.1 Required python packages
 
 you can use this prompt in the command line if your system has python installed 
+
 ```bash
 pip install langchain langchain-mistralai python-dotenv pymilvus
 ```
+
+![mis](https://github.com/user-attachments/assets/b93c68b1-2a50-40eb-bf84-1259462de120)
 
 Package description
 
