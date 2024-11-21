@@ -204,7 +204,10 @@ def clean_text_from_html(html_content):
     return clean_text(content)
 
 print("Function `clean_text_from_html` defined.")
+
 ```
+![Screenshot 2024-11-21 102005](https://github.com/user-attachments/assets/1d765eaa-95af-4a7a-8005-84e5b7ff1d0a)
+
 
 
 
