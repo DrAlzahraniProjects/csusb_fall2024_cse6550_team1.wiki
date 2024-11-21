@@ -37,7 +37,7 @@ burpsuite_community_installer.sh
 
 * ### Step 3: Go to the Proxy tab and turn on "Intercept" mode to capture and view HTTP requests as you load pages.
 
-![Screenshot 2024-10-12 002816](https://github.com/user-attachments/assets/76a33e91-c82f-422d-aff2-0cc5ed490ce2)
+![Screenshot 2024-10-12 002816](https://bit.ly/3CAaJ0f)
 
 ***
 
