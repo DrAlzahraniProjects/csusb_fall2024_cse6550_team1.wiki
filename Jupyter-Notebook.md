@@ -243,21 +243,9 @@ print("Function `load_documents_from_web` defined.")
 ## Common Issues
 1. Unable to access Jupyter in browser
 * If you cannot access Jupyter Notebook from your browser, try the following steps:
+* Verify port configuration: Ensure that port `6001` is properly exposed and correctly mapped in your Docker run command
 
-1. **Jupyter doesn’t launch in a browser**: Ensure that the port 8888 is not blocked and use:
-
-```
-jupyter notebook --no-browser
-```
-![786](https://github.com/user-attachments/assets/4194b374-f852-4dd3-9ccb-e323c2f41b0f)
-
-
-
-
-
-        
-   Open the provided link in your browser manually.
-
+2. Check firewall settings: Make sure no firewall rules are restricting access to port 6001.       
 2. **Kernel Errors**: Restart the kernel by clicking **Kernel → Restart**.
 
 3. **Libraries not found**: Ensure you have the required libraries installed by running:
