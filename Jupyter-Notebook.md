@@ -241,6 +241,9 @@ print("Function `load_documents_from_web` defined.")
 
 # 5. Troubleshooting
 ## Common Issues
+1. Unable to access Jupyter in browser
+* If you cannot access Jupyter Notebook from your browser, try the following steps:
+
 1. **Jupyter doesn’t launch in a browser**: Ensure that the port 8888 is not blocked and use:
 
 ```
