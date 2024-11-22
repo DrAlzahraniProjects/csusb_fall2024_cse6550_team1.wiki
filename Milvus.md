@@ -67,7 +67,7 @@ This section provides the steps to configure Milvus for the project.
 
 
 3. **Set Indexing Parameters:**
-   - Create an index for the "embedding" field to improve search performance:
+   - Create an index for the `embedding` field to improve search performance:
      ```python
      collection.create_index(
          field_name="embedding",
