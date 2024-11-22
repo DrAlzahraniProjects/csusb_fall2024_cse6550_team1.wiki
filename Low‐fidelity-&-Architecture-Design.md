@@ -11,7 +11,7 @@ The primary objective of low-fidelity design is to **prototype and iterate on co
 **Key Benefits**:
 - **Fosters Collaboration**: Encourages input from all team members early in the design process.
 - **Reduces Time and Costs**: Saves time and resources by identifying potential issues before high-fidelity design work begins.
-- **Enhances User-Centricity**: Prioritizes user feedback and needs from the outset.
+- **Enhances User-Centricity**: Low-Fidelity prioritizes user feedback and needs from the outset.
 
 ---
 
