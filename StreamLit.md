@@ -8,7 +8,7 @@
 
 ***
 
-# Installation
+# 1. Installation
 ## Inside the Dockerfile
 To set up Streamlit in a Docker container, create a Dockerfile with these steps:
 * ### Add Python Packages and Requirements
@@ -61,7 +61,7 @@ Once running, the app will be accessible at:
 
 ***
 
-# Configuration
+# 2. Configuration
 * ###  Add CSS for Styling
 
 To add custom styling, load the `style.css` file within `app.p`y:
@@ -83,7 +83,7 @@ To add custom styling, load the `style.css` file within `app.p`y:
 ***
 
 
-# Implementation
+# 3. Implementation
 
 * ## Import Streamlit and Other Packages
 
@@ -266,7 +266,7 @@ if __name__ == "__main__":
 
 ***
 
-# Usage
+# 4. Usage
 ## 1. Starting the Application
 Run the Docker container containing your Streamlit app, and it should automatically launch the application on the specified port (e.g., `5001`). You can access it via:
 * `http://localhost:5001/team1 `
@@ -314,7 +314,7 @@ if st.button("Dislike", key=f"dislike_{assistant_message_id}"):
 
 ***
 
-# Troubleshooting
+# 5. Troubleshooting
 Here are some common issues and solutions:
 ## 1. Port Conflicts
 * **Issues:** You encounter an error indicating that the port is already in use.
