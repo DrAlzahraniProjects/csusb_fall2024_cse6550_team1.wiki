@@ -3,6 +3,8 @@
 ## Introduction
 Low-fidelity design is a **simple, often rough, and quick** representation of a user interface (UI) or system. This approach emphasizes the **layout, structure, and core functionality** rather than visual details like colors or typography. As a crucial step in early design, it facilitates rapid prototyping and feedback collection, setting the stage for more detailed design phases.
 
+Low-fidelity designs are also non-interactive and typically static, offering an essential opportunity to focus on functionality and layout rather than intricate visual elements.
+
 ---
 
 ## Purpose of Low-Fidelity Design
