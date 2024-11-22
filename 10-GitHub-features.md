@@ -18,7 +18,7 @@ Welcome to the **GitHub Features**, a comprehensive guide designed to help you u
 
 ## Codespaces
 
-### Setup
+### Installation
 1. Navigate to your GitHub repository.
 2. Click the **Code** button and select **Codespaces**.
 3. Create a new Codespace on your desired branch.
@@ -26,10 +26,24 @@ Welcome to the **GitHub Features**, a comprehensive guide designed to help you u
 
 ![git](https://github.com/user-attachments/assets/e737651c-62bd-47b5-b28d-834b20140021)
 
+### Configuration
+1. Customize the environment by using a devcontainer.json file for specific languages or tools.
+2. Use Docker containers to define dependencies and settings.
+
+### Implementation
+1. Launch a Codespace from GitHub or Visual Studio Code.
+2. Set up and debug your project in the cloud.
+
 ### Usage
-- Launch a cloud environment from GitHub or VS Code.
-- Customize development environments using Docker containers.
-- Collaborate in real-time with team members.
+* Launch a cloud environment from GitHub or VS Code.
+* Customize development environments using Docker containers.
+* Collaborate in real-time with team members.
+
+### Troubleshooting
+
+* Verify Codespace availability under Settings > Codespaces.
+* Ensure the devcontainer.json file is correctly formatted.
+
 
 [Codespaces](https://github.com/codespaces)
 
@@ -37,17 +51,38 @@ Welcome to the **GitHub Features**, a comprehensive guide designed to help you u
 
 ## GitHub Pages
 
-### Setup
+### Installation
 1. Open your repository’s **Settings**.
 2. Scroll to the **Pages** section.
 3. Select the source branch and directory (default: `/docs` or the root).
 4. GitHub automatically builds and hosts the site.
 5. Optionally, configure a custom domain for your project.
 
+### Configuration
+
+* Verify the **Pages** section shows the deployment status as **Active**.  
+* Enable **HTTPS** for a secure site (toggle **Enforce HTTPS**).  
+* Add a theme using the **Theme Chooser** in the Pages settings.  
+* Configure static site generators like **Jekyll** with a `_config.yml` file.
+
+### Implementation
+
+* Add HTML, Markdown, or static files to the selected branch/directory.  
+* Create `index.html` or `README.md` to set the homepage.  
+* Automate deployments using **GitHub Actions** workflows.  
+* Test the site locally with Jekyll (`bundle exec jekyll serve`).   
+
 ### Usage
-- Host project documentation, landing pages, or personal websites directly from your repository.
-- Update content by committing changes to your repository.
-- Use static site generators like Jekyll or Hugo for advanced theming.
+* Host project documentation, landing pages, or personal websites directly from your repository.
+* Update content by committing changes to your repository.
+* Use static site generators like Jekyll or Hugo for advanced theming.
+
+### Troubleshooting
+
+* Ensure the correct branch and directory are selected in Pages settings.  
+* Check for missing `index.html` or `README.md` files in the configured directory.  
+* Verify DNS settings for custom domains, including the `CNAME` file.  
+* Review GitHub Actions logs for deployment errors if CI/CD is enabled.
 
 [GitHub Pages Settings](https://github.com/settings/pages)
 
