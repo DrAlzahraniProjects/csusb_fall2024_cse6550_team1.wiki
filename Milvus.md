@@ -93,47 +93,6 @@ This section provides the steps to configure Milvus for the project.
      print(utility.list_collections())
      ```
    
-
----
-
-Once you're good with this section, I’ll move on to **Implementation**! Let me know.
-
-## Step 3: Establishing Connection to Milvus Server
-* This step connects the chatbot to the Milvus vector database server, allowing it to access and retrieve vector data efficiently during runtime.
-
-   <img width="316" alt="Config2" src="https://github.com/user-attachments/assets/f9140e0b-c105-4e25-a02b-0436a9bddaa7">
-
-#### `connections` 
-* Connecting to the Milvus server to effectively manage and query the vector store, ensuring that the chatbot can access and utilize the stored embeddings as needed
-#### `utility`
-* Importing utility functions from PyMilvus for efficient vector management and to verify the server's operational status, which is vital for maintaining a reliable backend of the chatbot
-
-      from pymilvus import connections, utility
-* Set up a default connection to the Milvus database using the specified `uri`, enabling access to vector data for efficient retrieval and management.
-      # Connect to the Milvus database
-      connections.connect("default",uri=uri)
-
-## Step 4: Connect to Milvus in Docker
-* Ensure that milvus is either running locally or in a network accessible by the Docker container. Modify the `initialize_milvus` function to match your milvus instance's configuration, using the appropriate IP address or hostname
-
-## Step 5: Testing Milvus Connection
-* Test your Milvus setup by running a simple query to ensure connectivity
-
-       vector_store = initialize_milvus()
-       # Run a test query to ensure connectivity
-       vector_store.query("Your test query")
-
-## Step 6: Configuring Database and Embedding Model
-* Defining the URI for the Milvus database file to pinpoint where the embeddings are stored, thus guaranteeing that the chatbot's vector store remains accessible for retrieval operations
-
-       MILVUS_URI = "milvus/milvus_vector.db"
-
-* Specifying the model name for generating embeddings, which allows the chatbot to convert text into vector representations using the designated sentence-transformers model
-
-       MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-
-   <img width="413" alt="Screenshot 2024-11-02 at 5 09 46 PM" src="https://github.com/user-attachments/assets/16af3042-43ca-4652-8c50-b46a27451a14">
-
 # Implementation
 
 ## Step 1: Loading Vector Store and Configuring Retrieval Mechanisms
