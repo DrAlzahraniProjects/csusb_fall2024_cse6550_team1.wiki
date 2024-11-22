@@ -19,12 +19,12 @@
 7. [Resources for Low-Fidelity Design](#Resources-for-Low-Fidelity-Design)
 ---
 
-## 1 Introduction
+## 1. Introduction
 Low-fidelity design is a **simple, often rough, and quick** representation of a user interface (UI) or system. This approach emphasizes the **layout, structure, and core functionality** rather than visual details like colors or typography. As a crucial step in early design, it facilitates rapid prototyping and feedback collection, setting the stage for more detailed design phases. Low-fidelity designs are also non-interactive and typically static, offering an essential opportunity to focus on functionality and layout rather than intricate visual elements.
 
 ---
 
-## 2 Purpose of Low-Fidelity Design
+## 2. Purpose of Low-Fidelity Design
 The primary objective of low-fidelity design is to **prototype and iterate on concepts quickly**. This allows designers, stakeholders, and team members to collaboratively discuss and refine the project’s foundation—such as layout, navigation, and interaction flow—without distraction from visual details. 
 
 **Key Benefits**:
@@ -34,7 +34,7 @@ The primary objective of low-fidelity design is to **prototype and iterate on co
 
 ---
 
-## 3 Implementation Steps
+## 3. Implementation Steps
 Effective low-fidelity design involves several stages to ensure the interface’s **basic structure** is effectively captured and iterated upon:
 
 ### 3.1 Define the Objective
@@ -102,7 +102,7 @@ Once the low-fidelity design is approved, transition to a high-fidelity design b
 
 ---
 
-## 4 Usage of Low-Fidelity Design
+## 4. Usage of Low-Fidelity Design
 Low-fidelity designs are particularly valuable because they:
 - **Provide a Rough Visualization**: Offer a basic overview of the interface.
 - **Emphasize Key Elements**: Focus on primary components like buttons, forms, and navigation.
@@ -112,7 +112,7 @@ Low-fidelity designs are particularly valuable because they:
 
 ---
 
-## 5 Summary
+## 5. Summary
 Low-fidelity design offers a powerful way to rapidly conceptualize and iterate on UI ideas, making it invaluable in early-stage development. Through simple sketches and basic wireframes, designers and stakeholders can align on structure and flow before investing in high-fidelity details. By incorporating user feedback and refining prototypes, teams can create effective, user-centered interfaces that serve as a strong foundation for further design stages.
 
 ### **Common Pitfalls**
@@ -123,7 +123,7 @@ Be aware of common pitfalls in low-fidelity design, such as:
 
 ---
 
-## 6 Next Steps
+## 6. Next Steps
 If you’re ready to take your low-fidelity designs further, explore transitioning to high-fidelity designs by:
 - Adding brand-specific visual elements
 - Incorporating animations and transitions for interactive experiences
@@ -137,7 +137,7 @@ Access our low-fidelity Figma prototype for a hands-on view: [Figma Prototype](h
 - Explore different paths in the user flow to see how layouts are connected.
 
 ---
-## 7 Resources for Low-Fidelity Design
+## 7. Resources for Low-Fidelity Design
 
 Here are a few resources to help you get started with low-fidelity designs:
 
