@@ -85,7 +85,7 @@ To add custom styling, load the `style.css` file within `app.p`y:
 
 # 3. Implementation
 
-* ## Import Streamlit and Other Packages
+## 3.1 Import Streamlit and Other Packages
 
 Import Streamlit and other necessary libraries in `app.py`:
 
@@ -97,10 +97,10 @@ from RAG import *
 ```
 <img width="280" alt="Screenshot 2024-10-27 at 3 04 04 PM" src="https://github.com/user-attachments/assets/9896f9d8-e173-4799-b01a-3303e39f3f7b">
 
-* ## Define the Main Application Logic
+## 3.2  Define the Main Application Logic
 
 The main application logic is encapsulated within the `main()` function, which sets up the Streamlit interface, loads custom CSS, handles user input, and displays responses.
-* ## Load Custom CSS
+## 3.3 Load Custom CSS
 
 The `load_css()` function loads an external CSS file (`assets/style.css`) to style the chatbot's appearance. This enhances UI elements and customizes button styles.
 ```
@@ -113,8 +113,8 @@ def load_css(file_name):
 ```
 <img width="731" alt="Screenshot 2024-10-27 at 3 04 38 PM" src="https://github.com/user-attachments/assets/5da2abe1-1894-4e60-a2cb-5a8ce1f5b29e">
 
-* ## Interface Design with Streamlit Widgets
-* ### Headers and Layout
+## 3.4 Interface Design with Streamlit Widgets
+### 3.4.1 Headers and Layout
 Streamlit containers are used to define the chatbot’s title and layout. Additionally, custom CSS is added for styling assistant and feedback messages:
 ```
 header = st.container()
@@ -126,7 +126,7 @@ header.write("""<div class='fixed-header'/>""", unsafe_allow_html=True)
 <img width="578" alt="Screenshot 2024-10-16 at 11 25 04 AM" src="https://github.com/user-attachments/assets/27fdb398-678d-4557-82f6-142d05539cf0">
 
 
-* ###Displaying the Confusion Matrix
+### 3.4.2 Displaying the Confusion Matrix
 The confusion matrix shows the count of `True Positives`, `False Positives`, `True Negatives`, and `False Negatives`. It updates as users interact with the chatbot:
 ```
 confusion_matrix = {
@@ -153,10 +153,10 @@ for key, value in confusion_matrix.items():
 <img width="326" alt="Screenshot 2024-11-16 at 2 23 59 PM" src="https://github.com/user-attachments/assets/d1153930-3dd6-4086-a057-0596e1453b09">
 
 
-* ### User Input and Assistant Response Handling
+### 3.4.3 User Input and Assistant Response Handling
 User messages are input using the Streamlit `st.chat_input` widget, which stores messages in `st.session_state` to enable persistent storage across reruns. The chatbot retrieves the response through the `query_rag` function and displays it alongside user messages:
 ```
-# Handle user input
+## 3.5 Handle user input
     if prompt := st.chat_input("Message Team1 support chatbot"):
 
         # creating user_message_id and assistant_message_id with the same unique "id" because they are related
@@ -187,7 +187,7 @@ User messages are input using the Streamlit `st.chat_input` widget, which stores
 ```
 <img width="1114" alt="Screenshot 2024-11-16 at 2 24 16 PM" src="https://github.com/user-attachments/assets/78ebfdd1-4cb6-491f-affd-9d9e278dea53">
 
-* ### Feedback Functionality
+## 3.5 Feedback Functionality
 Each response includes "like" and "dislike" feedback buttons to gather user sentiment on assistant messages. This feature uses `handle_feedback()` to update message feedback in `st.session_state`:
 ```
 def handle_feedback(assistant_message_id):
@@ -250,7 +250,7 @@ def handle_feedback(assistant_message_id):
 ```
 <img width="1106" alt="Screenshot 2024-11-16 at 2 29 02 PM" src="https://github.com/user-attachments/assets/01f20c13-a88d-4154-81d9-44921582da71">
 
-* ### App Execution and Environment Check
+## 3.6 App Execution and Environment Check
 Finally, the main function runs the Streamlit app with a specified server configuration. The environment variable `STREAMLIT_RUNNING` ensures that only a single instance is initiated, and a specified port and server address are set for deployment:
 ```
 if __name__ == "__main__":
@@ -267,11 +267,11 @@ if __name__ == "__main__":
 ***
 
 # 4. Usage
-## 1. Starting the Application
+## 4.1 Starting the Application
 Run the Docker container containing your Streamlit app, and it should automatically launch the application on the specified port (e.g., `5001`). You can access it via:
 * `http://localhost:5001/team1 `
 * `http://127.0.0.1:5001/team1`
-## 2. Confusion Matrix Display
+## 4.2 Confusion Matrix Display
 The application dynamically displays a confusion matrix summarizing chatbot performance. This is shown in the main app body:
 ```
 # Initialize and display the confusion matrix
@@ -286,12 +286,12 @@ st.write("### Confusion Matrix")
 for key, value in confusion_matrix.items():
     st.write(f"{key}: {value}")
 ```
-## 3. User Input Handling
+## 4.3 User Input Handling
 The chatbot uses the `st.chat_input` widget for user inputs, creating a conversational experience:
 ```
 user_input = st.chat_input("Message Team1 support chatbot")
 ```
-## 4. Chat Interface
+## 4.4 Chat Interface
 The conversation is displayed sequentially using the `st.chat_message` widget, ensuring a smooth flow of communication between the user and the chatbot:
 # Chat display
 ```
@@ -302,7 +302,7 @@ for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.markdown(message["content"])
 ```
-## 5. Feedback Mechanism (Like/Dislike Buttons)
+## 4.5 Feedback Mechanism (Like/Dislike Buttons)
 User feedback on chatbot responses is collected using interactive buttons. These buttons allow users to indicate whether they found a response helpful or not:
 ```
 if st.button("Like", key=f"like_{assistant_message_id}"):
@@ -316,7 +316,7 @@ if st.button("Dislike", key=f"dislike_{assistant_message_id}"):
 
 # 5. Troubleshooting
 Here are some common issues and solutions:
-## 1. Port Conflicts
+## 5.1 Port Conflicts
 * **Issues:** You encounter an error indicating that the port is already in use.
 * **Solution:** Change the port by updating the Dockerfile’s port setting or use the following command when starting the container:
 ``` 
@@ -326,26 +326,26 @@ This ensures the application runs on port `5001`, or another port of your choosi
 
 <img width="456" alt="Screenshot 2024-10-27 at 3 21 30 PM" src="https://github.com/user-attachments/assets/aca3f05d-b731-4b8d-9b9f-0129987fc23b">
 
-## 2. Environment Path Issues
+## 5.2 Environment Path Issues
 * **Issues:** Streamlit can’t find installed libraries, even though they’re in the container.
 * **Solution:** Ensure the environment’s bin directory is correctly added to the PATH in your Dockerfile:
 ```
 ENV PATH=/opt/miniforge/envs/team1_env/bin:$PATH
 ```
 This ensures that the libraries installed in the container are accessible to the Streamlit app.
-## 3. Application Fails to Start
+## 5.3 Application Fails to Start
 * **Issues:** The app crashes immediately upon running.
 * **Solution:** Check the following:
 > * Ensure `requirements.txt` includes all necessary packages, including Streamlit.
 > * Verify any syntax errors in `app.py`.
 > * Use `docker logs <container_id>` to view logs and identify the issue.
-## 4. Access Issues from Web Browser
+## 5.4 Access Issues from Web Browser
 * **Issues:** You can’t access the app at the specified URL.
 * **Solution:**
 >* Confirm that Docker Desktop or Docker Engine is running.
 > *  Verify that you’re accessing the correct port (e.g., `5001`) as configured in the Dockerfile.
 > *  Check that no other applications are using the same port.
-## 5. Application Not Updating Changes
+## 5.5 Application Not Updating Changes
 * **Issues:** Modifications made to `app.py` or other files are not reflected when you run the app.
 * **Solution:**
 
@@ -358,7 +358,7 @@ If developing locally without Docker, clear the Streamlit cache by running:
 ```
 streamlit cache clear
 ```
-## 6.Style and Formatting Issues
+## 5.6 Style and Formatting Issues
 * **Issues:** CSS styling or themes are not applying as expected.
 * **Solution:** Ensure that the CSS file is correctly located and loaded using `st.markdown`. If needed, use absolute paths for referencing the file.
 
