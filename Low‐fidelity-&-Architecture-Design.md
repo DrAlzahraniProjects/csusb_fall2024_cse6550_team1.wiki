@@ -3,8 +3,8 @@
 ---
 ## Contents
 1. [Introduction](#Introduction)
-2. [Purpose of Low-Fidelity Design](#Purpose of Low-Fidelity Design)
-3. [Implementation Steps](#Implementation Steps)
+2. [Purpose of Low-Fidelity Design](#Purpose-of-Low-Fidelity-Design)
+3. [Implementation Steps](#Implementation-Steps)
 - 3.1 Define the Objective
 - 3.2 Identify Key Components and Features
 - 3.3 Choose Your Tools
@@ -13,10 +13,10 @@
 - 3.6 Gather Feedback Through Iterative Loops
 - 3.7 Refinement and Prototyping
 - 3.8 Transition to High-Fidelity Design
-4. [Usage of Low-Fidelity Design](#Usage of Low-Fidelity Design)
+4. [Usage of Low-Fidelity Design](#Usage-of-Low-Fidelity-Design)
 5. [Summary](#Summary)
-6. [Common Pitfall](#Common Pitfall)
-7. [Next Steps](#Next Steps)
+6. [Common Pitfall](#Common-Pitfall)
+7. [Next Steps](#Next-Steps)
 8.[
 ---
 
