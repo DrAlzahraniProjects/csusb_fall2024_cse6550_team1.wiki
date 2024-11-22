@@ -34,7 +34,7 @@ Milvus is an open-source vector database optimized for handling and searching la
       <img width="500" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
 
 
-### **Configuration**
+#Configuration
 This section provides the steps to configure Milvus for the project.
 
 #### **Steps for Configuring Milvus**
