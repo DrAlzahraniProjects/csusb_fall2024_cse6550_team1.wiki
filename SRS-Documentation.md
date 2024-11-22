@@ -128,10 +128,8 @@ The Campus IT Support Chatbot communicates with users over standard HTTP/HTTPS p
 Secure communication is maintained through encryption standards to protect user privacy and data. The chatbot’s backend services, such as FAISS and LangChain, communicate via optimized internal APIs to facilitate fast and efficient data retrieval and processing. This architecture ensures smooth communication between different layers of the system, contributing to the chatbot’s overall efficiency and responsiveness.
 
 ### 3.5 Low Fidelity Design
-[Figma link](#https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0)
+[Figma link](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0)
 
-
-```
 
 ![WhatsApp Image 2024-11-07 at 7 43 08 PM](https://github.com/user-attachments/assets/adf880e6-f0db-4bf9-8a65-f9e8ec631dee)
 
