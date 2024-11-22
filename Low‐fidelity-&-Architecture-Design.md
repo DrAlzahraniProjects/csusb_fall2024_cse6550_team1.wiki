@@ -15,9 +15,8 @@
 - 3.8 Transition to High-Fidelity Design
 4. [Usage of Low-Fidelity Design](#Usage-of-Low-Fidelity-Design)
 5. [Summary](#Summary)
-6. [Common Pitfall](#Common-Pitfall)
-7. [Next Steps](#Next-Steps)
-8.[
+6. [Next Steps](#Next-Steps)
+7. [Resources for Low-Fidelity Design](#Resources-for-Low-Fidelity-Design)
 ---
 
 ## Introduction
