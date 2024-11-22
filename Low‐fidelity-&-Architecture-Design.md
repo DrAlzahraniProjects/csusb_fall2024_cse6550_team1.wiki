@@ -1,5 +1,25 @@
 # Low-Fidelity Design: A Comprehensive Guide to Quick and Effective Prototyping
 
+---
+## Contents
+1. [Introduction](#Introduction)
+2. [Purpose of Low-Fidelity Design](#Purpose of Low-Fidelity Design)
+3. [Implementation Steps](#Implementation Steps)
+- 3.1 Define the Objective
+- 3.2 Identify Key Components and Features
+- 3.3 Choose Your Tools
+- 3.4 Sketch the Layout and Structure
+- 3.5 Create User Flow Diagrams
+- 3.6 Gather Feedback Through Iterative Loops
+- 3.7 Refinement and Prototyping
+- 3.8 Transition to High-Fidelity Design
+4. [Usage of Low-Fidelity Design](#Usage of Low-Fidelity Design)
+5. [Summary](#Summary)
+6. [Common Pitfall](#Common Pitfall)
+7. [Next Steps](#Next Steps)
+8.[
+---
+
 ## Introduction
 Low-fidelity design is a **simple, often rough, and quick** representation of a user interface (UI) or system. This approach emphasizes the **layout, structure, and core functionality** rather than visual details like colors or typography. As a crucial step in early design, it facilitates rapid prototyping and feedback collection, setting the stage for more detailed design phases. Low-fidelity designs are also non-interactive and typically static, offering an essential opportunity to focus on functionality and layout rather than intricate visual elements.
 
