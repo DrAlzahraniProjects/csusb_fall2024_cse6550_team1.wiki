@@ -77,7 +77,7 @@ User flow diagrams provide a visual path for how users navigate the system:
 
 **Sample User Flow Diagram**  
 This sample diagram shows each user interaction step-by-step, from the starting point to the final action, labeled with actions and decision points for clarity.
-
+### [Figma link](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0)
 ![image](https://github.com/user-attachments/assets/cc42a253-5d2f-4f69-9301-8398fa3e6680)
 
 ### 3.6 Gather Feedback Through Iterative Loops
