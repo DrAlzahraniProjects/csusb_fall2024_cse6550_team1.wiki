@@ -121,7 +121,7 @@ Access our low-fidelity Figma prototype for a hands-on view: [Figma Prototype](h
 
 Here are a few resources to help you get started with low-fidelity designs:
 
-Pen & Paper: Ideal for quick sketches. [Getting Started with Pen & Paper](https://example.com/)
-Figma: A versatile design tool for collaborative prototyping. [Figma Guide](https://www.figma.com/resources)
-Balsamiq: Specialized for fast wireframing. [Balsamiq Tutorials](https://balsamiq.com/tutorials/)
-Adobe XD: Great for both low and high-fidelity designs. [Adobe XD Resources](https://helpx.adobe.com/xd/tutorials.html)
+- **Pen & Paper**: Ideal for quick sketches. [Getting Started with Pen & Paper](https://example.com/)
+- **Figma**: A versatile design tool for collaborative prototyping. [Figma Guide](https://www.figma.com/resources)
+- **Balsamiq**: Specialized for fast wireframing. [Balsamiq Tutorials](https://balsamiq.com/tutorials/)
+- **Adobe XD**: Great for both low and high-fidelity designs. [Adobe XD Resources](https://helpx.adobe.com/xd/tutorials.html)
