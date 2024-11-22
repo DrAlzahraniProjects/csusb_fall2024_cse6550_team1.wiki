@@ -64,7 +64,7 @@ This sample diagram shows each user interaction step-by-step, from the starting 
 ### 6. Gather Feedback Through Iterative Loops
 The flexibility of low-fidelity designs allows for rapid feedback collection:
    - **Collaboration with Team Members**: Share drafts with developers, product managers, and stakeholders for early feedback.
-   - **User Testing**: Show the design to a sample audience to test interaction flow and gather insights on usability. To ensure useful feedback Use specific prompts during user testing, such as Was it easy to navigate through the flow
+   - **User Testing**: Show the design to a sample audience to test interaction flow and gather insights on usability. To ensure useful feedback use specific prompts during user testing, such as Was it easy to navigate through the flow.
    - **Quick Iterations**: Refine the design based on feedback to address usability concerns.
 
 ### 7. Refinement and Prototyping
