@@ -34,17 +34,69 @@ Milvus is an open-source vector database optimized for handling and searching la
       <img width="500" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
 
 # Configuration
-## Step 1:Install Milvus Dependencies
-* Ensure Milvus-related Python packages are included in your `requirements.txt` file and installed during the Docker image setup
+Here’s the revised **Configuration** section with the placeholders for screenshots:
 
-       pymilvus
+---
 
-## Step 2: Importing Milvus
-* Importing the Milvus module from LangChain for using Milvus as a vector store to store and retrieve embeddings, crucial for similarity searches in the chatbot
+### **Configuration**
+This section provides the steps to configure Milvus for the project.
 
-      from langchain_milvus import Milvus
+#### **Steps for Configuring Milvus**
+1. **Define the Vector Schema:**
+   - Create a schema for the Milvus collection:
+     ```python
+     from pymilvus import CollectionSchema, FieldSchema, DataType
 
-   <img width="339" alt="Config1" src="https://github.com/user-attachments/assets/d30a316a-dd2e-41cf-8810-46bdfa9cf679">
+     fields = [
+         FieldSchema(name="hash_id", dtype=DataType.VARCHAR, max_length=32, is_primary=True),
+         FieldSchema(name="embedding", dtype=DataType.FLOAT_VECTOR, dim=384),
+         FieldSchema(name="text", dtype=DataType.VARCHAR, max_length=5000),
+         FieldSchema(name="title", dtype=DataType.VARCHAR, max_length=200),
+         FieldSchema(name="source", dtype=DataType.VARCHAR, max_length=200),
+     ]
+     schema = CollectionSchema(fields, description="Vector store schema")
+     ```
+   
+
+2. **Initialize the Collection:**
+   - Create a collection in Milvus using the schema:
+     ```python
+     from pymilvus import Collection
+     collection = Collection(name="MyCollection", schema=schema)
+     ```
+
+
+3. **Set Indexing Parameters:**
+   - Create an index for the `embedding` field to improve search performance:
+     ```python
+     collection.create_index(
+         field_name="embedding",
+         index_params={"index_type": "FLAT", "metric_type": "L2"}
+     )
+     ```
+  
+
+4. **Search Parameter Configuration:**
+   - Define the parameters for querying the collection:
+     ```python
+     search_params = {
+         "metric_type": "L2",
+         "params": {"nprobe": 10}
+     }
+     ```
+   
+
+5. **Verify Configuration:**
+   - Use the `utility.list_collections()` function to ensure the collection is registered:
+     ```python
+     from pymilvus import utility
+     print(utility.list_collections())
+     ```
+   
+
+---
+
+Once you're good with this section, I’ll move on to **Implementation**! Let me know.
 
 ## Step 3: Establishing Connection to Milvus Server
 * This step connects the chatbot to the Milvus vector database server, allowing it to access and retrieve vector data efficiently during runtime.
