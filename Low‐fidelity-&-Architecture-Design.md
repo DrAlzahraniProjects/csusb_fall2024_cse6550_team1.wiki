@@ -75,6 +75,7 @@ After gathering feedback, refine the structure and begin adding basic interactio
 
 ### 8. Transition to High-Fidelity Design
 Once the low-fidelity design is approved, transition to a high-fidelity design by:
+   - **Retaining core structure**: Ensure the basic user flow and layout remain intact.   
    - **Adding Visual Design**: Introduce brand colors, fonts, and other visual elements.
    - **Enhancing Interactivity**: Incorporate animations, transitions, and detailed interactivity.
    - **Replacing Placeholder Content**: Add real text and images for a more authentic representation.
