@@ -91,57 +91,107 @@ This section provides the steps to configure Milvus for the project.
    
 # Implementation
 
-## Step 1: Loading Vector Store and Configuring Retrieval Mechanisms
-* Loading the existing vector store database from the specified `MILVUS_URI`, enabling the chatbot to efficiently retrieve previously stored embeddings for processing queries
+#### **1. Load Documents**
+- Fetch and clean documents from the web using `RecursiveUrlLoader`:
+  ```python
+  from langchain_community.document_loaders import RecursiveUrlLoader
+  
+  loader = RecursiveUrlLoader(
+      url="https://www.csusb.edu/its",
+      prevent_outside=True,
+      base_url="https://www.csusb.edu/its"
+  )
+  raw_documents = loader.load()
+  ```
 
-       vector_store = load_existing_db(uri=MILVUS_URI)
-* Setting up the retriever to conduct searches within the vector store using the "mmr" search type, applying a score threshold and limiting results to the top 5 matches to enhance the relevance of the chatbot's responses
+---
 
-       retriever = vector_store.as_retriever(search_type="mmr", search_kwargs={"score_threshold": 0.7, "k": 5})
+#### **2. Clean and Split Documents**
+- Clean the documents to remove unnecessary HTML elements:
+  ```python
+  from bs4 import BeautifulSoup
+  
+  def clean_text_from_html(html_content):
+      soup = BeautifulSoup(html_content, 'html.parser')
+      for script_or_style in soup(['script', 'style', 'header', 'footer', 'nav']):
+          script_or_style.decompose()
+      main_content = soup.find('main')
+      if main_content:
+          return main_content.get_text(separator='\n')
+      return soup.get_text(separator='\n')
+  ```
+- Split documents into chunks for vectorization:
+  ```python
+  from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-* Creating a document chain to manage the input data for the chatbot, which will be processed to yield meaningful responses to user queries
+  def split_documents(documents):
+      text_splitter = RecursiveCharacterTextSplitter(
+          chunk_size=500,
+          chunk_overlap=200
+      )
+      return text_splitter.split_documents(documents)
+  ```
 
-      document_chain = create_stuff_documents_chain(model, prompt)
 
-* Establishing the retrieval chain to connect the retriever and document chain, facilitating an organized data flow for smooth document retrieval and response generation
+---
 
-      retrieval_chain = create_retrieval_chain(retriever, document_chain)
-* Generating user responses based on the retrieved documents while incorporating error handling to manage high traffic or other potential issues effectively
+#### **3. Generate Embeddings**
+- Use SentenceTransformers to encode document text into embeddings:
+  ```python
+  from sentence_transformers import SentenceTransformer
+  
+  model = SentenceTransformer("sentence-transformers/all-MiniLM-L12-v2")
+  embeddings = [model.encode(chunk.page_content) for chunk in chunks]
+  ```
 
-      response = retrieval_chain.invoke({"input": f"{query}"})
+---
 
-   <img width="794" alt="Screenshot 2024-11-02 at 5 11 18 PM" src="https://github.com/user-attachments/assets/00732e81-1279-4be0-b98d-e655c9363a6a">
+#### **4. Insert Data into Milvus**
+- Add document chunks and embeddings to Milvus using the `create_vector_store` function:
+  ```python
+  def create_vector_store(docs):
+      fields = [
+          FieldSchema(name="hash_id", dtype=DataType.VARCHAR, max_length=32, is_primary=True),
+          FieldSchema(name="embedding", dtype=DataType.FLOAT_VECTOR, dim=384),
+          FieldSchema(name="text", dtype=DataType.VARCHAR, max_length=5000),
+          FieldSchema(name="title", dtype=DataType.VARCHAR, max_length=200),
+          FieldSchema(name="source", dtype=DataType.VARCHAR, max_length=200),
+      ]
+      schema = CollectionSchema(fields, description="Vector Store Schema")
+      collection = Collection(name=re.sub(r'\W+', '', CORPUS_SOURCE), schema=schema)
 
-## Step 2: Initialize Milvus Vector Store
-* This function `initialize_milvus` is designed to initialize the Milvus vector store
-* First it checks if a vector store already exists at the specified `uri` by calling the `vector_store_check` function. If the store exists, it loads the existing vector store using the `load_existing_db` function
+      collection.create_index(
+          field_name="embedding",
+          index_params={"index_type": "FLAT", "metric_type": "L2"}
+      )
 
-       if vector_store_check(uri):
-          vector_store = load_existing_db(uri)
+      model = get_embedding_model()
+      for doc in docs:
+          text = doc.page_content[:MAX_TEXT_LENGTH]
+          hash_id = hash_text(text)
+          embedding = model.encode(text)
+          title = doc.metadata.get("title", "Untitled")
+          source = doc.metadata.get("source", "Unknown")
+          collection.insert([[hash_id], [embedding], [text], [title], [source]])
+      
+      collection.load()
+      print("Vector Store Created")
+  ```
 
-* If the vector store does not exist:
-   * Retrieve embeddings for document representation
+---
 
-          embeddings = get_embedding_function()
-
-   * Load documents from an external source
-
-          documents = load_documents_from_web()
-
-   * Count and log the total number of documents loaded
-
-          print(f"Total documents loaded: {len(documents)}")  # Outputs the total number of documents loaded
-
-   * Split documents into manageable chunks for processing
-
-          docs = split_documents(documents=documents)
-
-   * Create a new vector store with embeddings and chunks
-
-          vector_store = create_vector_store(docs, embeddings, uri)
-
-   <img width="512" alt="Initialize_Milvus" src="https://github.com/user-attachments/assets/9df31fc4-4a0b-4bfd-9eb8-749ab54c9517">
-
+#### **5. Test Querying**
+- Search for relevant documents using a query embedding:
+  ```python
+  query_embedding = model.encode("example query")
+  results = collection.search(
+      data=[query_embedding],
+      anns_field="embedding",
+      limit=5,
+      output_fields=["text", "title", "source"]
+  )
+  ```
+---
 
 # Usage
 ## Step 1: Check for Existing Vector Store
