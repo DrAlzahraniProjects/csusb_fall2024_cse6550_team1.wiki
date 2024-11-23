@@ -35,7 +35,6 @@ Milvus is an open-source vector database optimized for handling and searching la
 
 
 # Configuration
-This section provides the steps to configure Milvus for the project.
 
 #### **Steps for Configuring Milvus**
 1. **Define the Vector Schema:**
