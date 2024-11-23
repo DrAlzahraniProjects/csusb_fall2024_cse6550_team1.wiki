@@ -87,7 +87,7 @@ Milvus is an open-source vector database optimized for handling and searching la
      from pymilvus import utility
      print(utility.list_collections())
      ```
-![image](https://github.com/user-attachments/assets/80e578cb-0461-44b6-aae5-7c631ae08c65)
+     ![image](https://github.com/user-attachments/assets/80e578cb-0461-44b6-aae5-7c631ae08c65)
 
    
 # Implementation
