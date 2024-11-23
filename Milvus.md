@@ -112,48 +112,26 @@ print(utility.list_collections())
 
 #### **1. Load Documents**
 - Fetch and clean documents from the web using `RecursiveUrlLoader`:
-  ```python
-  CORPUS_SOURCE = "https://www.csusb.edu/its"
-  from langchain_community.document_loaders import RecursiveUrlLoader
   
-  loader = RecursiveUrlLoader(
-      url=CORPUS_SOURCE,
-      prevent_outside=True,
-      base_url=CORPUS_SOURCE
-  )
-  raw_documents = loader.load()
-  ```
+![image](https://github.com/user-attachments/assets/ca609b03-da1f-48eb-acf3-35f6092ca339)
 
----
+
 
 #### **2. Clean and Split Documents**
 - Clean the documents to remove unnecessary HTML elements:
   ```python
   from bs4 import BeautifulSoup
-  
-  def clean_text_from_html(html_content):
-      soup = BeautifulSoup(html_content, 'html.parser')
-      for script_or_style in soup(['script', 'style', 'header', 'footer', 'nav']):
-          script_or_style.decompose()
-      main_content = soup.find('main')
-      if main_content:
-          return main_content.get_text(separator='\n')
-      return soup.get_text(separator='\n')
   ```
+![image](https://github.com/user-attachments/assets/97b8a027-52b1-43a6-849d-511aba502901)
+![image](https://github.com/user-attachments/assets/dda3ddf2-67bc-4eb8-9699-2649115bb0a3)
+
 - Split documents into chunks for vectorization:
   ```python
   from langchain_text_splitters import RecursiveCharacterTextSplitter
-
-  def split_documents(documents):
-      text_splitter = RecursiveCharacterTextSplitter(
-          chunk_size=500,
-          chunk_overlap=200
-      )
-      return text_splitter.split_documents(documents)
   ```
+![image](https://github.com/user-attachments/assets/a24d393e-c063-4865-87ef-69ac977dd6a4)
 
 
----
 
 #### **3. Generate Embeddings**
 - Use SentenceTransformers to encode document text into embeddings:
@@ -164,41 +142,13 @@ print(utility.list_collections())
   embeddings = [model.encode(chunk.page_content) for chunk in chunks]
   ```
 
----
 
 #### **4. Insert Data into Milvus**
 - Add document chunks and embeddings to Milvus using the `create_vector_store` function:
-  ```python
-  def create_vector_store(docs):
-      fields = [
-          FieldSchema(name="hash_id", dtype=DataType.VARCHAR, max_length=32, is_primary=True),
-          FieldSchema(name="embedding", dtype=DataType.FLOAT_VECTOR, dim=384),
-          FieldSchema(name="text", dtype=DataType.VARCHAR, max_length=5000),
-          FieldSchema(name="title", dtype=DataType.VARCHAR, max_length=200),
-          FieldSchema(name="source", dtype=DataType.VARCHAR, max_length=200),
-      ]
-      schema = CollectionSchema(fields, description="Vector Store Schema")
-      collection = Collection(name=re.sub(r'\W+', '', CORPUS_SOURCE), schema=schema)
+  
+![image](https://github.com/user-attachments/assets/8a921cd1-392e-4189-8cb2-7f43779751ec)
 
-      collection.create_index(
-          field_name="embedding",
-          index_params={"index_type": "FLAT", "metric_type": "L2"}
-      )
 
-      model = get_embedding_model()
-      for doc in docs:
-          text = doc.page_content[:MAX_TEXT_LENGTH]
-          hash_id = hash_text(text)
-          embedding = model.encode(text)
-          title = doc.metadata.get("title", "Untitled")
-          source = doc.metadata.get("source", "Unknown")
-          collection.insert([[hash_id], [embedding], [text], [title], [source]])
-      
-      collection.load()
-      print("Vector Store Created")
-  ```
-
----
 
 #### **5. Test Querying**
 - Search for relevant documents using a query embedding:
@@ -211,7 +161,6 @@ print(utility.list_collections())
       output_fields=["text", "title", "source"]
   )
   ```
----
 
 # Usage
 ### Step 1: Initialize Milvus Connection
