@@ -201,43 +201,16 @@ Milvus is an open-source vector database optimized for handling and searching la
 ---
 
 # Usage
-## Step 1: Check for Existing Vector Store
-* The function `vector_store_check` verifies if a Milvus vector store already exists for the specified uri
+## Step 1: Document Retrieval
+*Use ScoreThresholdRetriever to fetch relevant documents:
 
-       def vector_store_check(uri):
+       retriever = ScoreThresholdRetriever(score_threshold=0.2, k=3)
+       relevant_docs = retriever.get_related_documents(query_embedding, collection=collection)
 
-* Extracts the directory path from the `uri`
+## Step 2: Generate Responses
+* Combine retrieved documents and generate an answers:
+      response = document_chain.invoke({"input": query, "context": relevant_docs})
 
-       head = os.path.split(uri)
-
-* Creates the directory path if it doesn't already exist to ensure that the application can store and access the Milvus vector store without encountering file-not-found errors.
-
-       os.makedirs(head[0], exist_ok=True)
-
-* Connects to the Milvus database using the default connection
-
-      connections.connect("default", uri=uri)
-
-* Checks if the collection "IT_support" exists in the database and returns True if it does, False otherwise
-
-       return utility.has_collection("IT_support")
-
-   <img width="388" alt="vect_str_check" src="https://github.com/user-attachments/assets/c77cb8ae-5fae-4ec6-b8cb-e695be6903f0">
-
-## Step 2: Create New Vector Store
-* The `create_vector_store` function creates a new vector store in Milvus using the provided documents and embeddings
-      def create_vector_store(docs, embeddings, uri):
-* Creates a new vector store by passing documents and embeddings to the Milvus database, with additional parameters for the collection name and connection URI
-* It also drops any existing collection with the same name before creating a new one
-
-          vector_store = Milvus.from_documents(
-             documents=docs,
-             embedding=embeddings,
-             collection_name="IT_support",
-             connection_args={"uri": uri},
-             drop_old=True,  # Drops any existing collection with the name "IT_support" to start fresh
-          )
-   <img width="448" alt="crt_vect_str" src="https://github.com/user-attachments/assets/effa677b-aee0-470f-91b0-516cbb768694">
 
 ## Step 3: Load Existing Vector Store
 * Loads the vector store from the specified collection name "IT_support" in Milvus, using an embedding function and connection URI(Uniform Resource Identifier)
