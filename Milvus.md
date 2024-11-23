@@ -95,12 +95,13 @@ Milvus is an open-source vector database optimized for handling and searching la
 #### **1. Load Documents**
 - Fetch and clean documents from the web using `RecursiveUrlLoader`:
   ```python
+  CORPUS_SOURCE = "https://www.csusb.edu/its"
   from langchain_community.document_loaders import RecursiveUrlLoader
   
   loader = RecursiveUrlLoader(
-      url="https://www.csusb.edu/its",
+      url=CORPUS_SOURCE,
       prevent_outside=True,
-      base_url="https://www.csusb.edu/its"
+      base_url=CORPUS_SOURCE
   )
   raw_documents = loader.load()
   ```
