@@ -173,22 +173,22 @@ print(utility.list_collections())
 # Usage
 ### Step 1: Initialize Milvus Connection
 * Establish a connection to the Milvus database:
-```python
-from pymilvus import connections
-connections.connect("default", uri="/app/milvus/milvus_vector.db")
-```
+   <img width="1075" alt="Screenshot 2024-11-23 at 2 40 25 AM" src="https://github.com/user-attachments/assets/7613b991-5fa7-4787-a463-8791c5aea218">
+
+
 ### Step 2: Retrieve Relevant Documents
 * Use the ScoreThresholdRetriever to retrieve documents based on query embeddings:
-       from retriever import ScoreThresholdRetriever
+
 ```python
-retriever = ScoreThresholdRetriever(score_threshold=0.2, k=3)
-relevant_docs = retriever.get_related_documents(query_embedding, collection=collection)
+from retriever import ScoreThresholdRetriever
 ```
+   <img width="1078" alt="Screenshot 2024-11-23 at 2 44 53 AM" src="https://github.com/user-attachments/assets/9614f670-4e5c-4367-a38e-145cd60039e5">
+
 ### Step 3: Generate Responses
 * Combine retrieved documents and generate an answers:
-```python
-response = document_chain.invoke({"input": query, "context": relevant_docs})
-```
+   <img width="970" alt="Screenshot 2024-11-23 at 2 49 34 AM" src="https://github.com/user-attachments/assets/07c50901-3d2f-46dc-9461-d7ee3c726d3e">
+
+
 
 ### Step 4: Synchronize updates
 * Update the Milvus collection by comparing hashes of new and existing documents:
