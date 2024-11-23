@@ -12,6 +12,8 @@ Milvus is an open-source vector database optimized for handling and searching la
 4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#usage)
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#troubleshooting)
 
+---
+
 # Installation
 ### Step 1: Download Milvus
    * Install Milvus locally or use Docker.
@@ -52,6 +54,9 @@ connections.connect("default", uri="/app/milvus/milvus_vector.db")
 from pymilvus import utility
 print(utility.list_collections())
 ```
+
+---
+
 # Configuration
 
 #### **Steps for Configuring Milvus**
@@ -107,7 +112,8 @@ print(utility.list_collections())
      ```
      ![image](https://github.com/user-attachments/assets/80e578cb-0461-44b6-aae5-7c631ae08c65)
 
-   
+---   
+
 # Implementation
 
 #### **1. Load Documents**
@@ -158,6 +164,8 @@ print(utility.list_collections())
   )
   ```
 
+---
+
 # Usage
 ### Step 1: Initialize Milvus Connection
 * Establish a connection to the Milvus database:
@@ -197,6 +205,8 @@ import logging
 logging.basicConfig(level=logging.INFO)
 logging.info("Milvus connection established and ready for querying.")
 ```
+
+---
 
 # Troubleshooting
 ### Connection Issues
