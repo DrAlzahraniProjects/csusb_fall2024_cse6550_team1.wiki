@@ -113,27 +113,27 @@ print(utility.list_collections())
 #### **1. Load Documents**
 - Fetch and clean documents from the web using `RecursiveUrlLoader`:
   
-  ![image](https://github.com/user-attachments/assets/ca609b03-da1f-48eb-acf3-35f6092ca339)
+  ![image](https://github.com/user-attachments/assets/00d5e53e-6ce9-40a3-81e3-37ac3be7a3cb)
 
 
 #### **2. Clean and Split Documents**
 - Clean the documents to remove unnecessary HTML elements:
-  ```python
-  from bs4 import BeautifulSoup
-  ```
+
+  Fetch the content from the main section of the webpage
   ![image](https://github.com/user-attachments/assets/97b8a027-52b1-43a6-849d-511aba502901)
+  Clean the data and remove spaces from the content, if any
   ![image](https://github.com/user-attachments/assets/dda3ddf2-67bc-4eb8-9699-2649115bb0a3)
 
 - Split documents into chunks for vectorization:
-  ```python
-  from langchain_text_splitters import RecursiveCharacterTextSplitter
-  ```
+  
   ![image](https://github.com/user-attachments/assets/a24d393e-c063-4865-87ef-69ac977dd6a4)
 
 
 #### **3. Generate Embeddings**
 - Use `SentenceTransformers` to encode document text into embeddings:
-  
+  Generate the embedding model based on the `SentenceTransformers` model
+  ![image](https://github.com/user-attachments/assets/38e0cc71-99ce-4e18-9810-110c808c30c6)
+  Embed each chunk of cleaned data and insert into the vector store
   ![image](https://github.com/user-attachments/assets/6dde9130-8099-4b0e-97bd-0d54d07a892e)
 
 #### **4. Insert Data into Milvus**
