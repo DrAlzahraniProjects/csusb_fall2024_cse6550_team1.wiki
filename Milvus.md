@@ -13,11 +13,21 @@ Milvus is an open-source vector database optimized for handling and searching la
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#troubleshooting)
 
 # Installation
-* Download Milvus
-* Install Python Dependencies
-* Set Environment Variables
-* Verify Connection
+1. Download Milvus
+* Install Milvus locally or use Docker.
+* For Docker:
 
+       docker pull milvusdb/milvus:standalone-latest
+       docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalone-latest
+
+2. Install Python Dependencies
+* Install required libraries using pip:
+
+       pip install pymilvus sentence-transformers langchain
+
+3. Set Environment Variables
+
+4. Verify Connection
 
 # Configuration
 
