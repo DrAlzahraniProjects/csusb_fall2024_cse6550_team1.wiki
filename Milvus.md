@@ -113,8 +113,7 @@ print(utility.list_collections())
 #### **1. Load Documents**
 - Fetch and clean documents from the web using `RecursiveUrlLoader`:
   
-![image](https://github.com/user-attachments/assets/ca609b03-da1f-48eb-acf3-35f6092ca339)
-
+  ![image](https://github.com/user-attachments/assets/ca609b03-da1f-48eb-acf3-35f6092ca339)
 
 
 #### **2. Clean and Split Documents**
@@ -122,32 +121,25 @@ print(utility.list_collections())
   ```python
   from bs4 import BeautifulSoup
   ```
-![image](https://github.com/user-attachments/assets/97b8a027-52b1-43a6-849d-511aba502901)
-![image](https://github.com/user-attachments/assets/dda3ddf2-67bc-4eb8-9699-2649115bb0a3)
+  ![image](https://github.com/user-attachments/assets/97b8a027-52b1-43a6-849d-511aba502901)
+  ![image](https://github.com/user-attachments/assets/dda3ddf2-67bc-4eb8-9699-2649115bb0a3)
 
 - Split documents into chunks for vectorization:
   ```python
   from langchain_text_splitters import RecursiveCharacterTextSplitter
   ```
-![image](https://github.com/user-attachments/assets/a24d393e-c063-4865-87ef-69ac977dd6a4)
-
+  ![image](https://github.com/user-attachments/assets/a24d393e-c063-4865-87ef-69ac977dd6a4)
 
 
 #### **3. Generate Embeddings**
-- Use SentenceTransformers to encode document text into embeddings:
-  ```python
-  from sentence_transformers import SentenceTransformer
+- Use `SentenceTransformers` to encode document text into embeddings:
   
-  model = SentenceTransformer("sentence-transformers/all-MiniLM-L12-v2")
-  embeddings = [model.encode(chunk.page_content) for chunk in chunks]
-  ```
-
+  ![image](https://github.com/user-attachments/assets/6dde9130-8099-4b0e-97bd-0d54d07a892e)
 
 #### **4. Insert Data into Milvus**
 - Add document chunks and embeddings to Milvus using the `create_vector_store` function:
   
-![image](https://github.com/user-attachments/assets/8a921cd1-392e-4189-8cb2-7f43779751ec)
-
+  ![image](https://github.com/user-attachments/assets/ce0052c4-2169-4164-88c6-8349697ccea6)
 
 
 #### **5. Test Querying**
