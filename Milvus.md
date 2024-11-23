@@ -14,20 +14,30 @@ Milvus is an open-source vector database optimized for handling and searching la
 
 # Installation
 1. Download Milvus
-* Install Milvus locally or use Docker.
-* For Docker:
+   * Install Milvus locally or use Docker.
+   * For Docker:
 
-       docker pull milvusdb/milvus:standalone-latest
-       docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalone-latest
+          docker pull milvusdb/milvus:standalone-latest
+          docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalone-latest
 
 2. Install Python Dependencies
-* Install required libraries using pip:
+   * Install required libraries using `pip`:
 
-       pip install pymilvus sentence-transformers langchain
+          pip install pymilvus sentence-transformers langchain
 
 3. Set Environment Variables
+   * Create a `.env` file with the following content:
+
+          MILVUS_URI=/app/milvus/milvus_vector.db
+          MISTRAL_API_KEY=<your_api_key>
+
 
 4. Verify Connection
+   * Use the `connections.connect` function in your script to ensure Milvus is reachable:
+
+          from pymilvus import connections
+          connections.connect("default", uri="/app/milvus/milvus_vector.db")
+
 
 # Configuration
 
