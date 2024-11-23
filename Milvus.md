@@ -17,33 +17,41 @@ Milvus is an open-source vector database optimized for handling and searching la
    * Install Milvus locally or use Docker.
    * For Docker:
 
-          docker pull milvusdb/milvus:standalone-latest
-          docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalone-latest
+```python
+docker pull milvusdb/milvus:standalone-latest
+docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalone-latest
+```
 
 ### Step 2: Install Python Dependencies
-   * Install required libraries using `pip`:
+* Install required libraries using `pip`:
 
-          pip install pymilvus sentence-transformers langchain
+
+```python
+pip install pymilvus sentence-transformers langchain
+```       
 
 ### Step 3: Set Environment Variables
    * Create a `.env` file with the following content:
 
-          MILVUS_URI=/app/milvus/milvus_vector.db
-          MISTRAL_API_KEY=<your_api_key>
-
+          
+```python
+MILVUS_URI=/app/milvus/milvus_vector.db
+MISTRAL_API_KEY=<your_api_key>
+```
 
 ### Step 4: Verify Connection
    * Use the `connections.connect` function in your script to ensure Milvus is reachable:
 
-          from pymilvus import connections
-          connections.connect("default", uri="/app/milvus/milvus_vector.db")
-
+```python
+from pymilvus import connections
+connections.connect("default", uri="/app/milvus/milvus_vector.db")
+```
 ### Step 5: Test Installation
 * Run a simple query to ensure Milvus is functioning correctly:
-
-       from pymilvus import utility
-       print(utility.list_collections())
-
+```python
+from pymilvus import utility
+print(utility.list_collections())
+```
 # Configuration
 
 #### **Steps for Configuring Milvus**
@@ -208,41 +216,42 @@ Milvus is an open-source vector database optimized for handling and searching la
 # Usage
 ### Step 1: Initialize Milvus Connection
 * Establish a connection to the Milvus database:
-
-       from pymilvus import connections
-       connections.connect("default", uri="/app/milvus/milvus_vector.db")
-
+```python
+from pymilvus import connections
+connections.connect("default", uri="/app/milvus/milvus_vector.db")
+```
 ### Step 2: Retrieve Relevant Documents
 * Use the ScoreThresholdRetriever to retrieve documents based on query embeddings:
        from retriever import ScoreThresholdRetriever
-
-       retriever = ScoreThresholdRetriever(score_threshold=0.2, k=3)
-       relevant_docs = retriever.get_related_documents(query_embedding, collection=collection)
-
+```python
+retriever = ScoreThresholdRetriever(score_threshold=0.2, k=3)
+relevant_docs = retriever.get_related_documents(query_embedding, collection=collection)
+```
 ### Step 3: Generate Responses
 * Combine retrieved documents and generate an answers:
-
-       response = document_chain.invoke({"input": query, "context": relevant_docs})
-
+```python
+response = document_chain.invoke({"input": query, "context": relevant_docs})
+```
 
 ### Step 4: Synchronize updates
 * Update the Milvus collection by comparing hashes of new and existing documents:
 
-        def update_collection(docs, existing_hashes, collection):
-           documents_to_insert = [
-           doc for doc in docs if hash_text(doc.page_content) not in existing_hashes
-           ]
-       collection.insert(documents_to_insert)
-       collection.load()
-
+```python
+def update_collection(docs, existing_hashes, collection):
+   documents_to_insert = [
+      doc for doc in docs if hash_text(doc.page_content) not in existing_hashes
+   ]
+   collection.insert(documents_to_insert)
+   collection.load()
+```
 
 ### Step 5: Monitor Performance
 * View logs to verify real-time operation during usage:
-
-        import logging
-        logging.basicConfig(level=logging.INFO)
-        logging.info("Milvus connection established and ready for querying.")
-
+```python
+import logging
+logging.basicConfig(level=logging.INFO)
+logging.info("Milvus connection established and ready for querying.")
+```
 
 # Troubleshooting
 ### Connection Issues
