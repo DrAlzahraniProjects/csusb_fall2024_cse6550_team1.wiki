@@ -13,25 +13,10 @@ Milvus is an open-source vector database optimized for handling and searching la
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#troubleshooting)
 
 # Installation
-* Our project utilizes`langchain_milvus`. This integration connects LangChain and Milvus, enabling the chatbot to efficiently retrieve relevant information for user queries from the Milvus vector database.
-
-### `cython`
-* [Cython](https://cython.org) enables performance improvements by allowing integration of C/C++ code into Python projects
-
-      RUN pip install -qU cython
-
-### `langchain_milvus`
-* It is an integration that connects Milvus with LangChain that enables direct storage, retrieval, and management of embeddings in Milvus, simplifying the connection between LangChain’s language model workflows and Milvus’s vector database capabilities
-* This integration is especially useful for building retrieval-augmented generation (RAG) applications, allowing our chatbot to efficiently query Milvus for relevant information based on user inputs
-
-      RUN pip install -qU langchain_milvus #nemo-curator nemoguardrails
-* NVIDIA NeMo Integration: `nemo-curator` and `nemoguardrails` are optional NVIDIA NeMo packages that enhance the chatbot's functionality when used with Milvus: enabling refined responses and safety controls for handling conversational data.
-   * NeMo includes advanced conversational AI models. Learn more at [NVIDIA NeMo](https://developer.nvidia.com/nemo).
-   * `nemo-curator`: Enhances chatbot response quality by refining responses with NVIDIA’s pre-trained conversational models, improving context understanding.
-   * `nemoguardrails`: Adds a layer of safety by filtering responses, enforcing guidelines to avoid inappropriate outputs.
-
-
-      <img width="500" alt="Installation" src="https://github.com/user-attachments/assets/ad60f6f5-e1c6-417f-b313-b225f0e3876c">
+* Download Milvus
+* Install Python Dependencies
+* Set Environment Variables
+* Verify Connection
 
 
 # Configuration
