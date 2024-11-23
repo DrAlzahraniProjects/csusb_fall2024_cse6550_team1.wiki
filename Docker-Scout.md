@@ -1,3 +1,20 @@
+## Docker Scout Documentation
+
+Docker Scout is a powerful security tool integrated into Docker that empowers developers to identify vulnerabilities, analyze dependencies, and follow best practices in Docker images. By seamlessly integrating with the Docker CLI, Docker Scout enables automated security checks that fit directly into development workflows, ensuring applications are secure and optimized.
+
+### Key Features of Docker Scout
+1. **Vulnerability Scanning**: Analyze Docker images for known vulnerabilities across OS packages and open-source dependencies.
+2. **Dependency Analysis**: Gain visibility into direct and transitive dependencies, reducing the attack surface.
+3. **Compliance and Optimization**: Identify unused dependencies, outdated packages, and recommend base image improvements.
+4. **CI/CD Integration**: Automate security checks as part of your continuous integration and deployment processes.
+
+This documentation provides a comprehensive guide to installing, configuring, and using Docker Scout within the context of our class project. You will learn how to:
+- Analyze project images for vulnerabilities and compliance.
+- Optimize image size and performance.
+- Incorporate Docker Scout into your CI/CD pipelines.
+- Troubleshoot common issues during development.
+
+By leveraging Docker Scout, our class project ensures secure and reliable containerized applications, meeting modern development standards.
 
 # Table of Contents
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Docker-Scout/#installation)
@@ -9,6 +26,120 @@
 ---
 
 ## Installation
+
+Docker Scout can be easily installed using Docker's CLI or Docker Desktop. Below are the steps tailored for Windows, macOS, and Linux.
+
+### Pre-requisites
+Ensure that Docker Desktop is installed on your system. Docker Scout is integrated as part of Docker Desktop version X.X or later. You can verify your Docker version using:
+```bash
+docker --version
+```
+<img width="524" alt="Screenshot 2024-11-08 234049" src="https://github.com/user-attachments/assets/0b3114bd-c519-4769-b1a1-069b142e1ab0">
+
+---
+
+### Platform-Specific Installation Instructions
+
+#### Windows
+1. **Verify System Requirements**:
+   - **Operating System**: Windows 10 (Build 15063 or later) or Windows 11.
+   - **Virtualization**: WSL 2 must be enabled.
+   - **Processor Architecture**: 64-bit systems only.
+
+2. **Install WSL 2**:
+   ```bash
+   wsl --install
+   ```
+   Set WSL 2 as the default:
+   ```bash
+   wsl --set-default-version 2
+   ```
+   Restart your system if prompted.
+
+3. **Install Docker Desktop**:
+   - Download Docker Desktop from [[Docker’s website](https://www.docker.com/products/docker-desktop/)](https://www.docker.com/products/docker-desktop/).
+   - Run the installer and enable **WSL 2 Integration** during setup.
+
+4. **Verify Installation**:
+   ```bash
+   docker --version
+   docker run hello-world
+   docker scout --help
+   ```
+
+---
+
+#### macOS
+1. **Verify System Requirements**:
+   - Supported macOS Versions: Mojave (10.14) or later.
+   - Processor: Intel or Apple Silicon.
+
+2. **Install Docker Desktop**:
+   - Download the `.dmg` file from [[Docker Desktop for macOS](https://www.docker.com/products/docker-desktop/)](https://www.docker.com/products/docker-desktop/).
+   - Drag the Docker icon to the Applications folder and complete the setup.
+
+3. **Verify Installation**:
+   ```bash
+   docker --version
+   docker run hello-world
+   docker scout --help
+   ```
+
+---
+
+#### Linux
+1. **Update System and Install Dependencies**:
+   ```bash
+   sudo apt update && sudo apt upgrade
+   sudo apt install apt-transport-https ca-certificates curl software-properties-common
+   ```
+
+2. **Add Docker’s GPG Key and Repository**:
+   ```bash
+   curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+   sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+   ```
+
+3. **Install Docker**:
+   ```bash
+   sudo apt install docker-ce
+   sudo usermod -aG docker $USER
+   ```
+
+4. **Verify Installation**:
+   ```bash
+   docker --version
+   docker run hello-world
+   docker scout --help
+   ```
+
+---
+
+### Installing Docker Scout
+1. If you are using Docker Desktop, Docker Scout comes pre-installed. You can activate it by enabling the relevant features in Docker Desktop settings.  
+   *Screenshot: Docker Desktop settings showing the enable feature checkbox.*
+
+2. For CLI-based installation:
+   ```bash
+   docker scout install
+   ```
+
+3. **Verify Installation**:
+   ```bash
+   docker scout --help
+   ```
+
+---
+
+### Test Docker Scout Installation
+To verify Docker Scout works with your class project:
+```bash
+docker scout cves csusb-team1-repo/project-image:latest
+```
+*Screenshot: Output showing a list of CVEs found in the project image.*
+
+## Installation
+
 Docker Scout can be easily installed using Docker's CLI. Here's a step-by-step guide to get started:
 
 1. **Pre-requisites**: Ensure that Docker Desktop is installed on your system. Docker Scout is integrated as part of Docker Desktop version X.X or later. You can verify your Docker version using:
