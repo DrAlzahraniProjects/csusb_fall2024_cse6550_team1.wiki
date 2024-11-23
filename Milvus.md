@@ -23,6 +23,8 @@ Milvus is an open-source vector database optimized for handling and searching la
 docker pull milvusdb/milvus:standalone-latest
 docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalone-latest
 ```
+* You will see successful download of milvus as follows:
+   <img width="891" alt="Screenshot 2024-11-23 at 1 53 00 AM" src="https://github.com/user-attachments/assets/c76c146e-0ebe-468c-b627-c91fab99fbd2">
 
 ### Step 2: Install Python Dependencies
 * Install required libraries using `pip`:
@@ -31,6 +33,8 @@ docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalo
 ```python
 pip install pymilvus sentence-transformers langchain
 ```       
+* You can see the installation of dependencies once you run the command:
+   <img width="1043" alt="Screenshot 2024-11-23 at 1 58 46 AM" src="https://github.com/user-attachments/assets/cba89d18-4da1-42b8-a8d3-28fca061f960">
 
 ### Step 3: Set Environment Variables
    * Create a `.env` file with the following content:
