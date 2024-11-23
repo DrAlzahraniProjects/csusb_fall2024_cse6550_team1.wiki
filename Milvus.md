@@ -38,6 +38,11 @@ Milvus is an open-source vector database optimized for handling and searching la
           from pymilvus import connections
           connections.connect("default", uri="/app/milvus/milvus_vector.db")
 
+## Step 5: Test Installation
+* Run a simple query to ensure Milvus is functioning correctly:
+
+       from pymilvus import utility
+       print(utility.list_collections())
 
 # Configuration
 
@@ -201,24 +206,31 @@ Milvus is an open-source vector database optimized for handling and searching la
 ---
 
 # Usage
-## Step 1: Document Retrieval
-*Use ScoreThresholdRetriever to fetch relevant documents:
+## Step 1: Initialize Milvus Connection
+* Establish a connection to the Milvus database:
+
+       from pymilvus import connections
+       connections.connect("default", uri="/app/milvus/milvus_vector.db")
+
+## Step 2: Retrieve Relevant Documents
+* Use the ScoreThresholdRetriever to retrieve documents based on query embeddings:
+       from retriever import ScoreThresholdRetriever
 
        retriever = ScoreThresholdRetriever(score_threshold=0.2, k=3)
        relevant_docs = retriever.get_related_documents(query_embedding, collection=collection)
 
-## Step 2: Generate Responses
+## Step 3: Generate Responses
 * Combine retrieved documents and generate an answers:
 
        response = document_chain.invoke({"input": query, "context": relevant_docs})
 
 
-## Step 3: Synchronize the database by comparing hashes and updating only modified chunks:
+## Step 4: Synchronize the database by comparing hashes and updating only modified chunks:
 
       if hashed_text not in existing_hashes:
       collection.insert([...])
 
-## Step 4: Monitor Performance
+## Step 5: Monitor Performance
 * View logs to verify real-time operation during usage.
 
 # Troubleshooting
