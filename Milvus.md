@@ -119,21 +119,24 @@ print(utility.list_collections())
 #### **2. Clean and Split Documents**
 - Clean the documents to remove unnecessary HTML elements:
 
-  Fetch the content from the main section of the webpage
-  ![image](https://github.com/user-attachments/assets/97b8a027-52b1-43a6-849d-511aba502901)
-  Clean the data and remove spaces from the content, if any
-  ![image](https://github.com/user-attachments/assets/dda3ddf2-67bc-4eb8-9699-2649115bb0a3)
+  * Fetch the content from the main section of the webpage
+  ![image](https://github.com/user-attachments/assets/0c37bfde-382f-42b0-9614-656c72dca130)
+
+  * Clean the data and remove extra spaces and empty lines from the main content 
+  ![image](https://github.com/user-attachments/assets/46737e9e-a866-4867-8368-8c0c212fdcb3)
 
 - Split documents into chunks for vectorization:
   
-  ![image](https://github.com/user-attachments/assets/a24d393e-c063-4865-87ef-69ac977dd6a4)
+  ![image](https://github.com/user-attachments/assets/ea45315e-19e2-4c07-8365-23780abf3f76)
 
 
 #### **3. Generate Embeddings**
 - Use `SentenceTransformers` to encode document text into embeddings:
-  Generate the embedding model based on the `SentenceTransformers` model
+
+  * Generate the embedding model based on the `SentenceTransformers` model
   ![image](https://github.com/user-attachments/assets/38e0cc71-99ce-4e18-9810-110c808c30c6)
-  Embed each chunk of cleaned data and insert into the vector store
+
+  * Embed each chunk of cleaned data and insert into the vector store
   ![image](https://github.com/user-attachments/assets/6dde9130-8099-4b0e-97bd-0d54d07a892e)
 
 #### **4. Insert Data into Milvus**
@@ -144,6 +147,7 @@ print(utility.list_collections())
 
 #### **5. Test Querying**
 - Search for relevant documents using a query embedding:
+
   ```python
   query_embedding = model.encode("example query")
   results = collection.search(
