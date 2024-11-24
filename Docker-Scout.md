@@ -58,7 +58,7 @@ docker --version
    Restart your system if prompted.
 
 3. **Install Docker Desktop**:
-   - Download Docker Desktop from [[Docker’s website](https://www.docker.com/products/docker-desktop/)](https://www.docker.com/products/docker-desktop/).
+   - Download Docker Desktop from [[Docker’s website](http://bit.ly/411wjEN).
    - Run the installer and enable **WSL 2 Integration** during setup.
 
 4. **Verify Installation**:
@@ -76,7 +76,7 @@ docker --version
    - Processor: Intel or Apple Silicon.
 
 2. **Install Docker Desktop**:
-   - Download the `.dmg` file from [[Docker Desktop for macOS](https://www.docker.com/products/docker-desktop/)](https://www.docker.com/products/docker-desktop/).
+   - Download the `.dmg` file from [[Docker Desktop for macOS](https://shorturl.at/G1WGW).
    - Drag the Docker icon to the Applications folder and complete the setup.
 
 3. **Verify Installation**:
