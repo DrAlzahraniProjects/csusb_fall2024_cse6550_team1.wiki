@@ -30,7 +30,7 @@ pip install langchain langchain-mistralai python-dotenv pymilvus
 
 Package description
 
-LangChain
+## LangChain
 
 Purpose: LangChain is a framework designed for building applications that utilize language models. It simplifies the process of integrating these models into various applications
 Features:
@@ -39,7 +39,7 @@ Helps create complex workflows that can understand and generate human-like text
 
 Usage in Mistral: LangChain provides the infrastructure for Mistral to handle text generation and document retrieval efficiently
 
-LangChain-Mistralai
+## LangChain-Mistralai
 
 Purpose: This package serves as a specialized integration between LangChain and Mistral AI.
 Features:
@@ -49,7 +49,7 @@ Usage in Mistral: It allows developers to seamlessly leverage Mistral’s advanc
 
 
 
-Python-Dotenv
+## Python-Dotenv
 
 Purpose: Python-Dotenv is a library that helps manage environment variables from a .env file
 Features:
@@ -59,7 +59,7 @@ Usage in Mistral: It is used to load the Mistral API key securely, ensuring that
 
 
 
-Pymilvus
+## Pymilvus
 
 Purpose: Pymilvus is the Python SDK for Milvus, a vector database designed for managing and searching large-scale vector data
 Features:
