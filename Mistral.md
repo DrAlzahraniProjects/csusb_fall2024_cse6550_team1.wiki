@@ -65,6 +65,9 @@ we can conclude that these packages are essential for the proper functioning of 
 
 Mistral uses Milvus as a vector database to store and retrieve document embeddings. Install and set up Milvus by following the instructions in the [Milvus Installation Guide](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus).
 
+![Screenshot 2024-11-23 205127](https://github.com/user-attachments/assets/31d8068e-0ee2-49aa-b18f-ed2893b9e700)
+
+
 Mistral uses milvus in different kinds like 
 
 Vector Database Functionality:
