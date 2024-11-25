@@ -46,7 +46,7 @@ numpy
 COPY requirements.txt /app/requirements.txt
 ```
 
-**Install Python dependencies listed in `requirements.txt`**
+**Install Python dependencies listed in the `requirements.txt`**
 * After adding the `requirements.txt` file to the container, run the following command to install the specified dependencies
 ```
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
