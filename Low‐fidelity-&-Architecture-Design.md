@@ -59,11 +59,11 @@ Start sketching the layout with wireframes to represent the structure visually:
 **Example Wireframe Layout**  
 Here’s an example of an annotated wireframe layout for a chatbot interface. Notice how placeholders and minimal design allow focus on structure.
 
-### [Figma link ](https://www.figma.com/design/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=0-1&t=1GnJ2V5vkPohObAW-1)
+###[Figma link ](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&node-type=canvas&t=UrsYzSlXGUT97oNp-1&scaling=contain&content-scaling=fixed&page-id=0%3A1)
 
 ![Screenshot (58)](https://github.com/user-attachments/assets/dd583aa0-d799-43bc-9aab-ff7e5399da99)
 
-[Figma link ](https://www.figma.com/design/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=0-1&t=1GnJ2V5vkPohObAW-1)
+### [Figma link ](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&node-type=canvas&t=R5BbgfbXIvs4L8u2-1&scaling=contain&content-scaling=fixed&page-id=0%3A1)
 
 ![Screenshot (59)](https://github.com/user-attachments/assets/3a1a9181-29f6-4476-80da-d67f211ec4e2)
 
