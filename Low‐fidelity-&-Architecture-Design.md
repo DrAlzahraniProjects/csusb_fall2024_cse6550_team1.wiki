@@ -61,12 +61,12 @@ Here’s an example of an annotated wireframe layout for a chatbot interface. No
 
 **Light Mode:**
 
-![Screenshot (58)](https://github.com/user-attachments/assets/dd583aa0-d799-43bc-9aab-ff7e5399da99)
+![image](https://github.com/user-attachments/assets/25ac910c-6e91-487c-9166-54b706c63edf)
+
 
 **Dark Mode:**
 
-![Screenshot (59)](https://github.com/user-attachments/assets/3a1a9181-29f6-4476-80da-d67f211ec4e2)
-
+![Screenshot (68)](https://github.com/user-attachments/assets/55b19c7c-ad0a-46d0-946a-c4254d24cb56)
 
 
 ### 3.5 Create User Flow Diagrams
