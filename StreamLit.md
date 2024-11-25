@@ -123,7 +123,8 @@ header.write("""<div class='fixed-header'/>""", unsafe_allow_html=True)
 ```
 <img width="749" alt="Screenshot 2024-10-27 at 3 05 03 PM" src="https://github.com/user-attachments/assets/7a679786-7740-412d-a330-92826fa1d034">
 
-<img width="578" alt="Screenshot 2024-10-16 at 11 25 04 AM" src="https://github.com/user-attachments/assets/27fdb398-678d-4557-82f6-142d05539cf0">
+<img width="539" alt="Screenshot 2024-11-24 at 10 00 26 PM" src="https://github.com/user-attachments/assets/130fe12a-9dad-427c-b6af-edfcc882131a">
+
 
 
 ### 3.4.2 Displaying the Confusion Matrix
@@ -150,7 +151,7 @@ st.write("### Confusion Matrix")
 for key, value in confusion_matrix.items():
     st.write(f"{key}: {value}")
 ```
-<img width="326" alt="Screenshot 2024-11-16 at 2 23 59 PM" src="https://github.com/user-attachments/assets/d1153930-3dd6-4086-a057-0596e1453b09">
+<img width="325" alt="Screenshot 2024-11-24 at 9 59 55 PM" src="https://github.com/user-attachments/assets/2da6d532-ec72-42ff-87ef-8c96deae9def">
 
 
 ### 3.4.3 User Input and Assistant Response Handling
@@ -185,7 +186,8 @@ User messages are input using the Streamlit `st.chat_input` widget, which stores
                 st.session_state.messages[assistant_message_id] = {"role": "assistant", "content": answer, "sources": sources}
                 st.rerun()
 ```
-<img width="1114" alt="Screenshot 2024-11-16 at 2 24 16 PM" src="https://github.com/user-attachments/assets/78ebfdd1-4cb6-491f-affd-9d9e278dea53">
+<img width="1105" alt="Screenshot 2024-11-24 at 10 00 03 PM" src="https://github.com/user-attachments/assets/ca0e2475-d5c6-4043-aef1-c2234aa55d7b">
+
 
 ## 3.5 Feedback Functionality
 Each response includes "like" and "dislike" feedback buttons to gather user sentiment on assistant messages. This feature uses `handle_feedback()` to update message feedback in `st.session_state`:
@@ -248,7 +250,7 @@ def handle_feedback(assistant_message_id):
     db_client.update_performance_metrics()
  
 ```
-<img width="1106" alt="Screenshot 2024-11-16 at 2 29 02 PM" src="https://github.com/user-attachments/assets/01f20c13-a88d-4154-81d9-44921582da71">
+<img width="1100" alt="Screenshot 2024-11-24 at 10 00 21 PM" src="https://github.com/user-attachments/assets/4c3a6dd8-7c83-4f5f-afdb-69aaffaeb438">
 
 ## 3.6 App Execution and Environment Check
 Finally, the main function runs the Streamlit app with a specified server configuration. The environment variable `STREAMLIT_RUNNING` ensures that only a single instance is initiated, and a specified port and server address are set for deployment:
