@@ -9,9 +9,7 @@ LangChain is a framework designed to streamline the development of applications 
 
 # Installation
 Further installation instructions can be found on the [LangChain](https://python.langchain.com/v0.1/docs/get_started/installation/)
-## Prerequisites
-* Python 3.8 or later
-* pip (Python package manager)
+
 ## Installation Steps
 
 **Create a requirements.txt file to list all project dependencies**
