@@ -13,6 +13,55 @@ Further installation instructions can be found on the [LangChain](https://python
 * Python 3.8 or later
 * pip (Python package manager)
 ## Installation Steps
+
+**Create a requirements.txt file to list all project dependencies**
+
+* Start by creating a requirements.txt file to specify all the essential  libraries for the project
+
+* Include dependencies like LangChain, FAISS, and Hugging Face, along with any other required packages
+
+* Save the following content in a file named requirements.txt located in your project directory
+```
+streamlit
+jupyter
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
+langchain-mistralai
+sentence-transformers
+faiss-cpu
+mistralai
+pymilvus
+pydantic==2.5.2
+yake
+pandas
+numpy
+```
+![image](https://github.com/user-attachments/assets/73107f97-b1a2-480d-83e7-0857887d09dc)
+
+**Copy the requirements**
+*  Copy `requirements.txt` into the Docker Container
+* To make the `requirements.txt` file accessible within the Docker container, include it using the following command in your Dockerfile
+```
+COPY requirements.txt /app/requirements.txt
+```
+
+**Install Python dependencies listed in `requirements.txt`**
+* After adding the `requirements.txt` file to the container, run the following command to install the specified dependencies
+```
+RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
+```
+**Langchain installation using pip**
+
+
+
+
+
+
+
 * Install Langchain using pip
 ```
 pip install langchain
