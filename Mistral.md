@@ -289,9 +289,8 @@ Check that the API key corresponds to the one specified in your Mistral account 
 
 * **Solution:**
 
-> * **Verify Document Path:** Make that `document_path` leads to a legitimate directory with troubleshooting instructions, FAQs, and IT help information.
+* **Verify Document Path:** Make that `document_path` leads to a legitimate directory with troubleshooting instructions, FAQs, and IT help information.
 
-> * **FAISS Index:** Make sure FAISS is set up and correctly indexed. Make sure FAISS is included in `requirements.txt` and use `pip install -r requirements.txt` to install all dependencies, since missing packages may cause retrieval to fail.
 
 
 ## 3. API Key Authentication Fails
