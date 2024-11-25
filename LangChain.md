@@ -176,6 +176,23 @@ text_splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=200
      docs = text_splitter.split_documents(documents)
 ```
 ![Screenshot 2024-11-25 011144](https://github.com/user-attachments/assets/bb1df1ad-ff5a-4801-afd9-eb9a90698237)
+## Retriever Logic
+A custom retriever (ScoreThresholdRetriever) is built using LangChain's BaseRetriever. It extends functionality for document retrieval
+```
+class ScoreThresholdRetriever(BaseRetriever)
+```
+![image](https://github.com/user-attachments/assets/180d5760-a9ac-4c20-980d-c8f883b412d4)
+
+## Document Chain execution
+Retrieved documents are passed into a document chain to generate context-aware responses
+```
+response = document_chain.invoke({
+         "input": query,
+         "context": retrieved_documents
+     })
+```
+![Screenshot 2024-11-25 012509](https://github.com/user-attachments/assets/e02cc64d-a48a-4fee-b856-d5499d7ab059)
+
 
 
 
