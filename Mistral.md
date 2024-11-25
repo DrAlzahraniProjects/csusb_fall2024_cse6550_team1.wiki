@@ -184,6 +184,8 @@ The Mistral Integration in the Campus IT Support Chatbot is key to enabling the 
 
 The run_query() function is responsible for orchestrating the entire process of handling a user's query, retrieving the relevant documents, and generating a response using Mistral. This is the function called when a user interacts with the chatbot interface.
 
+![Screenshot 2024-11-24 170205](https://github.com/user-attachments/assets/e603c29b-2e91-496f-92cf-cfcae1305bc2)
+
 **prompt**: The query provided by the user.
 
 **Return Value:** This function returns a tuple containing:
