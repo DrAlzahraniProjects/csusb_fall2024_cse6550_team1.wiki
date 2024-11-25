@@ -227,20 +227,20 @@ Make sure that the vector dimensionality in the Milvus collection matches the ve
 Verify that the MistralAI API key is set correctly and has the necessary permissions.
 
 3. **Document loading issues:**
-* The document loading and embedding process may fail if the file path is incorrect or inaccessible, such as with document_path = "data/textbook"
+* The document loading and embedding process may fail if the file path is incorrect or inaccessible, such as with document_path = "data/textbook".
 * Troubleshoot by verifying the existence and accessibility of the data/textbook directory and ensuring the files are in a supported format for loading 
- and embedding
+ and embedding.
 ```
 import os
 print(os.listdir(document_path))
 ```
 4. **Environment Variables Not Loaded Correctly:**
-* The Mistral API key may not load correctly if the .env file is not properly configured or found, causing os.getenv("MISTRAL_API_KEY") to return None and raise a ValueError
-* To troubleshoot, verify that the .env file exists with the correct API key, confirm its location and the script's working directory, ensure proper file permissions, and print the API key for debugging
+* The Mistral API key may not load correctly if the .env file is not properly configured or found, causing os.getenv("MISTRAL_API_KEY") to return None and raise a ValueError.
+* To troubleshoot, verify that the .env file exists with the correct API key, confirm its location and the script's working directory, ensure proper file permissions, and print the API key for debugging.
 ```
 print(f"Loaded API key: {os.getenv('MISTRAL_API_KEY')}")
 ```
  
 5. **General Error Logging:**
-To handle any unforeseen errors in the workflow, wrap critical sections with a try-except block
+To handle any unforeseen errors in the workflow, wrap critical sections with a try-except block.
 
