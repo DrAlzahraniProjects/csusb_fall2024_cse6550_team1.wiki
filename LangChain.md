@@ -174,7 +174,7 @@ text_splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=200
 ```
 ![Screenshot 2024-11-25 011144](https://github.com/user-attachments/assets/bb1df1ad-ff5a-4801-afd9-eb9a90698237)
 ## Retriever Logic
-A custom retriever (ScoreThresholdRetriever) is built using LangChain's BaseRetriever. It extends functionality for document retrieval
+A custom retriever (ScoreThresholdRetriever) is built using LangChain's BaseRetriever. It extends the functionality for document retrieval
 ```
 class ScoreThresholdRetriever(BaseRetriever)
 ```
