@@ -131,7 +131,13 @@ Secure communication is maintained through encryption standards to protect user 
 ### [Figma link](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0)
 
 
-![WhatsApp Image 2024-11-07 at 7 43 08 PM](https://github.com/user-attachments/assets/adf880e6-f0db-4bf9-8a65-f9e8ec631dee)
+
+![Screenshot (58)](https://github.com/user-attachments/assets/dd583aa0-d799-43bc-9aab-ff7e5399da99)
+
+
+![Screenshot (59)](https://github.com/user-attachments/assets/3a1a9181-29f6-4476-80da-d67f211ec4e2)
+
+
 
 
 
