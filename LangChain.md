@@ -242,5 +242,5 @@ print(f"Loaded API key: {os.getenv('MISTRAL_API_KEY')}")
 ```
  
 5. **General Error Logging:**
-To handle any unforeseen errors in the workflow, wrap critical sections with a try-except block.
+To handle any unforeseen errors in the workflow, wrap critical sections with a try-except block
 
