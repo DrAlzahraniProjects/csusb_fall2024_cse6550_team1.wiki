@@ -186,33 +186,31 @@ Mistral's integration with the chatbot is achieved through the following steps:
 
 The Mistral Integration in the Campus IT Support Chatbot is key to enabling the system to provide accurate and contextually relevant answers to user queries. Below is an in-depth breakdown of how Mistral integrates with the chatbot via multiple methods in the code:
 
-2.1 run_query() Method
+**2.1 run_query() Method**
 
 The run_query() function is responsible for orchestrating the entire process of handling a user's query, retrieving the relevant documents, and generating a response using Mistral. This is the function called when a user interacts with the chatbot interface.
 
-prompt: The query provided by the user.
+**prompt**: The query provided by the user.
 
-Return Value: This function returns a tuple containing:
+**Return Value:** This function returns a tuple containing:
 The generated response (response).
 The retrieved documents (retrieved_docs), which are used as context for generating the answer.
 
-Retrieve Documents: The first step in RAG is to fetch the most relevant documents from the knowledge base, which is stored in Milvus (a vector database). The retrieve_documents() function is responsible for performing the document retrieval:
+**Retrieve Documents:** The first step in RAG is to fetch the most relevant documents from the knowledge base, which is stored in Milvus (a vector database). The retrieve_documents() function is responsible for performing the document retrieval:
 
 ```bash
 retrieved_docs = retrieve_documents(prompt)
 ```
 This function uses vector search techniques to find the closest matching documents based on the embeddings of the query and the documents.
 
-Generate Response Using Mistral: Once the documents are retrieved, the mistral_generate_response() function is invoked. This function takes the user's query and the retrieved documents as input and uses Mistral to generate a contextually relevant response.
+**Generate Response Using Mistral:** Once the documents are retrieved, the mistral_generate_response() function is invoked. This function takes the user's query and the retrieved documents as input and uses Mistral to generate a contextually relevant response.
 
 ```bash
 response = mistral_generate_response(prompt, retrieved_docs)
 ```
 Mistral processes the prompt and documents, understanding the context and generating a well-formed, human-like response.
 
-Return the Results: The function returns the generated response and the source (the documents retrieved) as a tuple:
-
-
+**Return the Results:** The function returns the generated response and the source (the documents retrieved) as a tuple:
 ```bash
 return response, retrieved_docs
 ```
@@ -234,7 +232,7 @@ def initialize_milvus():
 
 
 
-Check if Already Initialized: The function checks if the vector store has been initialized by inspecting an environment variable (vector_store_initialized). This ensures that the vector store is only initialized once to avoid redundant setup.
+**Check if Already Initialized:** The function checks if the vector store has been initialized by inspecting an environment variable (vector_store_initialized). This ensures that the vector store is only initialized once to avoid redundant setup.
 ```bash
 if not hasattr(os.environ, "vector_store_initialized"):
     # Initialize Milvus vector store here
@@ -242,7 +240,7 @@ if not hasattr(os.environ, "vector_store_initialized"):
 ```
 
 
-Milvus Initialization: If the vector store hasn't been initialized, it proceeds with the setup. This involves connecting to Milvus and loading the embeddings of the knowledge base into memory, so that the chatbot can use it for retrieving relevant documents during query processing.
+**Milvus Initialization:** If the vector store hasn't been initialized, it proceeds with the setup. This involves connecting to Milvus and loading the embeddings of the knowledge base into memory, so that the chatbot can use it for retrieving relevant documents during query processing.
 
 Initialization Function:
 
