@@ -40,7 +40,7 @@ numpy
 ![image](https://github.com/user-attachments/assets/73107f97-b1a2-480d-83e7-0857887d09dc)
 
 **Copy the requirements**
-*  Copy `requirements.txt` into the Docker Container
+*  Copy the `requirements.txt` into the Docker Container
 * To make the `requirements.txt` file accessible within the Docker container, include it using the following command in your Dockerfile
 ```
 COPY requirements.txt /app/requirements.txt
