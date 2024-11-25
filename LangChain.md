@@ -194,11 +194,12 @@ print("LLM Response:", response["response"])
 # Troubleshooting
 ## Common Issues and Solutions
 
-* Schema Mismatch
+* **Schema Mismatch**
 Make sure that the vector dimensionality in the Milvus collection matches the vectors being inserted.
 
-* MistralAI API Key Errors
+* **MistralAI API Key Errors**
 Verify that the MistralAI API key is set correctly and has the necessary permissions.
+ 
 
 ## Debugging Tips:
 Verify Milvus Collection Status
