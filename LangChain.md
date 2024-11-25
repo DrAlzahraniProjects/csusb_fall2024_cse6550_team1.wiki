@@ -236,7 +236,7 @@ print(os.listdir(document_path))
 ```
 4. **Environment Variables Not Loaded Correctly:**
 * The Mistral API key may not load correctly if the .env file is not properly configured or found, causing os.getenv("MISTRAL_API_KEY") to return None and raise a ValueError
-* To troubleshoot, verify that the .env file exists with the correct API key, confirm its location and the script's working directory, ensure proper file permissions, and print the API key for debugging.
+* To troubleshoot, verify that the .env file exists with the correct API key, confirm its location and the script's working directory, ensure proper file permissions, and print the API key for debugging
 ```
 print(f"Loaded API key: {os.getenv('MISTRAL_API_KEY')}")
 ```
