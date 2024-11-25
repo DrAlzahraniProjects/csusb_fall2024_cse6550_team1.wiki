@@ -13,7 +13,7 @@ Further installation instructions can be found on the [LangChain](https://python
 
 **Create a requirements.txt file to list all project dependencies**
 
-* Start by creating a requirements.txt file to specify all the essential  libraries that are for the project
+* Start by creating a requirements.txt file to specify all the essential  libraries that are re for the project
 
 * Include dependencies like LangChain, FAISS, and Hugging Face, along with any other required packages
 
