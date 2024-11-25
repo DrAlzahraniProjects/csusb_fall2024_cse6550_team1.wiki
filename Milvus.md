@@ -1,11 +1,13 @@
 # Milvus Documentation
 
-This guide provides detailed instructions on installation, configuring, implementing, and troubleshooting milvus, a vector database for similarity search and AI applications. It covers all necessary steps with relevant screenshots and examples to help students understand the usage of milvus for the IT Chatbot project.
+This guide provides detailed instructions on installation, configuring, implementing, and troubleshooting milvus, a vector database for similarity search and AI applications. It covers all necessary steps with relevant screenshots and examples to help students understand the usage of milvus for the IT Support Chatbot project.
 
 # What is Milvus?
 
 Milvus is an open-source vector database optimized for handling and searching large-scale vector data, commonly used in AI applications like recommendation systems and similarity search. It supports scalable, real-time processing of billions of vectors with advanced indexing techniques for fast and accurate results.
 
+
+# Contents
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#installation)
 2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#configuration)
 3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus#implementation)
@@ -24,48 +26,49 @@ docker pull milvusdb/milvus:standalone-latest
 docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalone-latest
 ```
 * You will see successful download of milvus as follows:
-   <img width="891" alt="Screenshot 2024-11-23 at 1 53 00 AM" src="https://github.com/user-attachments/assets/c76c146e-0ebe-468c-b627-c91fab99fbd2">
+     <img width="891" alt="Screenshot 2024-11-23 at 1 53 00 AM" src="https://github.com/user-attachments/assets/0f849e58-1fdd-4a5a-9d59-17e082f4ee1c">
+
 
 ### Step 2: Install Python Dependencies
 * Install required libraries using `pip`:
 
 
-```python
-pip install pymilvus sentence-transformers langchain
-```       
+   ```python
+   pip install pymilvus sentence-transformers langchain
+   ```       
 * You can see the installation of dependencies once you run the command:
-   <img width="1043" alt="Screenshot 2024-11-23 at 1 58 46 AM" src="https://github.com/user-attachments/assets/cba89d18-4da1-42b8-a8d3-28fca061f960">
+   <img width="1043" alt="Screenshot 2024-11-23 at 1 58 46 AM" src="https://github.com/user-attachments/assets/70062228-74c6-4ce7-b1ef-56e3719e4d9c">
+
 
 ### Step 3: Set Environment Variables
-   * Create a `.env` file with the following content:
+* Create a `.env` file with the following content:
 
           
-```python
-MILVUS_URI=/app/milvus/milvus_vector.db
-MISTRAL_API_KEY=<your_api_key>
-```
+   ```python
+   MILVUS_URI=/app/milvus/milvus_vector.db
+   MISTRAL_API_KEY=<your_api_key>
+   ```
 
 ### Step 4: Verify Connection
-   * Use the `connections.connect` function in your script to ensure Milvus is reachable:
+* Use the `connections.connect` function in your script to ensure Milvus is reachable:
 
-```python
-from pymilvus import connections
-connections.connect("default", uri="/app/milvus/milvus_vector.db")
-```
+   ```python
+   from pymilvus import connections
+   connections.connect("default", uri="/app/milvus/milvus_vector.db")
+   ```
 ### Step 5: Test Installation
 * Run a simple query to ensure Milvus is functioning correctly:
-```python
-from pymilvus import utility
-print(utility.list_collections())
-```
+    ```python
+    from pymilvus import utility
+    print(utility.list_collections())
+    ```
 
 ---
 
 # Configuration
 
-#### **Steps for Configuring Milvus**
-1. **Define the Vector Schema:**
-   - Create a schema for the Milvus collection:
+### Step 1: Define the Vector Schema
+* Create a schema for the Milvus collection:
      ```python
      from pymilvus import CollectionSchema, FieldSchema, DataType
 
@@ -80,16 +83,16 @@ print(utility.list_collections())
      ```
    
 
-2. **Initialize the Collection:**
-   - Create a collection in Milvus using the schema:
+### Step 2: Initialize the Collection
+* Create a collection in Milvus using the schema:
      ```python
      from pymilvus import Collection
      collection = Collection(name="MyCollection", schema=schema)
      ```
 
 
-3. **Set Indexing Parameters:**
-   - Create an index for the `embedding` field to improve search performance:
+### Step 3: Set Indexing Parameters
+* Create an index for the `embedding` field to improve search performance:
      ```python
      collection.create_index(
          field_name="embedding",
@@ -98,7 +101,7 @@ print(utility.list_collections())
      ```
   
 
-4. **Search Parameter Configuration:**
+### Step 4: Search Parameter Configuration
    - Define the parameters for querying the collection:
      ```python
      search_params = {
@@ -108,8 +111,8 @@ print(utility.list_collections())
      ```
    
 
-5. **Verify Configuration:**
-   - Use the `utility.list_collections()` function to ensure the collection is registered:
+### Step 5: Verify Configuration
+* Use the `utility.list_collections()` function to ensure the collection is registered:
      ```python
      from pymilvus import utility
      print(utility.list_collections())
@@ -120,14 +123,14 @@ print(utility.list_collections())
 
 # Implementation
 
-#### **1. Load Documents**
-- Fetch and clean documents from the web using `RecursiveUrlLoader`:
+### Step 1: Load Documents
+* Fetch and clean documents from the web using `RecursiveUrlLoader`:
   
-  ![image](https://github.com/user-attachments/assets/00d5e53e-6ce9-40a3-81e3-37ac3be7a3cb)
+   ![image](https://github.com/user-attachments/assets/00d5e53e-6ce9-40a3-81e3-37ac3be7a3cb)
 
 
-#### **2. Clean and Split Documents**
-- Clean the documents to remove unnecessary HTML elements:
+### Step 2: Clean and Split Documents
+* Clean the documents to remove unnecessary HTML elements:
 
   * Fetch the content from the main section of the webpage
   ![image](https://github.com/user-attachments/assets/0c37bfde-382f-42b0-9614-656c72dca130)
@@ -135,28 +138,28 @@ print(utility.list_collections())
   * Clean the data and remove extra spaces and empty lines from the main content 
   ![image](https://github.com/user-attachments/assets/46737e9e-a866-4867-8368-8c0c212fdcb3)
 
-- Split documents into chunks for vectorization:
+* Split documents into chunks for vectorization:
   
   ![image](https://github.com/user-attachments/assets/ea45315e-19e2-4c07-8365-23780abf3f76)
 
 
-#### **3. Generate Embeddings**
-- Use `SentenceTransformers` to encode document text into embeddings:
+### Step 3: Generate Embeddings
+* Use `SentenceTransformers` to encode document text into embeddings:
 
   * Generate the embedding model based on the `SentenceTransformers` model
-  ![image](https://github.com/user-attachments/assets/38e0cc71-99ce-4e18-9810-110c808c30c6)
+   ![image](https://github.com/user-attachments/assets/38e0cc71-99ce-4e18-9810-110c808c30c6)
 
   * Embed each chunk of cleaned data and insert into the vector store
-  ![image](https://github.com/user-attachments/assets/6dde9130-8099-4b0e-97bd-0d54d07a892e)
-
-#### **4. Insert Data into Milvus**
+   ![image](https://github.com/user-attachments/assets/6dde9130-8099-4b0e-97bd-0d54d07a892e)
+ 
+### Step 4: Insert Data into Milvus
 - Add document chunks and embeddings to Milvus using the `create_vector_store` function:
   
   ![image](https://github.com/user-attachments/assets/ce0052c4-2169-4164-88c6-8349697ccea6)
 
 
-#### **5. Test Querying**
-- Search for relevant documents using a query embedding:
+### Step 5: Test Querying
+* Search for relevant documents using a query embedding:
 
   ```python
   query_embedding = model.encode("example query")
