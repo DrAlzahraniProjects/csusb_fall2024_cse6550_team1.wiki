@@ -59,9 +59,10 @@ Start sketching the layout with wireframes to represent the structure visually:
 **Example Wireframe Layout**  
 Here’s an example of an annotated wireframe layout for a chatbot interface. Notice how placeholders and minimal design allow focus on structure.
 
-### [Figma link](https://www.figma.com/proto/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=1-4&device-frame=0)
+### [Figma link ](https://www.figma.com/design/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=0-1&t=1GnJ2V5vkPohObAW-1)
 
-![WhatsApp Image 2024-11-07 at 7 43 08 PM](https://github.com/user-attachments/assets/adf880e6-f0db-4bf9-8a65-f9e8ec631dee)
+![Screenshot (58)](https://github.com/user-attachments/assets/dd583aa0-d799-43bc-9aab-ff7e5399da99)
+
 
 ### 3.5 Create User Flow Diagrams
 User flow diagrams provide a visual path for how users navigate the system:
