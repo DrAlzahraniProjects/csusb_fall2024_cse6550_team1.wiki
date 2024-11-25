@@ -165,48 +165,183 @@ def create_prompt():
 
 
 # Usage
-
-Setting Up LangChain with MistralAI
-Integrate MistralAI's LLM into LangChain
+## Initialize the vector store for the RAG model
 ```
-from langchain.llms import Mistral
-from langchain.chains import SimpleChain
+def initialize_milvus(uri: str=MILVUS_URI):
+    """
+    Initialize the vector store for the RAG model
 
-# Initialize the Mistral LLM
-llm = Mistral(api_key=os.environ["MISTRALAI_API_KEY"], model_name="mistral-model")
+    Args:
+        uri (str, optional): Path to the local milvus db. Defaults to MILVUS_URI.
 
-# Create a simple chain for processing text
-chain = SimpleChain(llm=llm, input_key="text", output_key="response")
+    Returns:
+        vector_store: The vector store created
+    """
+    if vector_store_check(uri):
+        vector_store = load_existing_db(uri)
+    else:
+        embeddings = get_embedding_function()
+        print("Embeddings Loaded")
+        documents = load_documents_from_web()
+        print("Documents Loaded")
+        print(len(documents))
 
-# Example input
-input_text = "Explain the benefits of using Milvus for vector search."
+        # Split the documents into chunks
+        docs = split_documents(documents=documents)
+        print("Documents Splitting completed")
 
-# Get the response from the chain
-response = chain({"text": input_text})
-print("LLM Response:", response["response"])
+        vector_store = create_vector_store(docs, embeddings, uri)
+
+    return vector_store
 ```
+![Screenshot 2024-11-24 221915](https://github.com/user-attachments/assets/350e4dc6-f604-42d4-bcfb-31db1626dfdb)
 
-![fgh](https://github.com/user-attachments/assets/5ece2aee-f7a3-4c31-90d6-deb3ffd4dbbf)
+
+## Load documents from the web
+```
+def load_documents_from_web():
+    """
+    Load the documents from the web and store the page contents
+
+    Returns:
+        list: The documents loaded from the web
+    """
+    loader = RecursiveUrlLoader(
+        url=CORPUS_SOURCE,
+        prevent_outside=True,
+        base_url=CORPUS_SOURCE
+        )
+    raw_documents = loader.load()
+
+    # Ensure documents are cleaned
+    cleaned_documents = []
+    for doc in raw_documents:
+        cleaned_text = clean_text_from_html(doc.page_content)
+        cleaned_documents.append(Document(page_content=cleaned_text, metadata=doc.metadata))
+
+    return cleaned_documents
+```
+![Screenshot 2024-11-24 222410](https://github.com/user-attachments/assets/7a8a8fdd-1fd2-407d-be55-6d0a5e43dbfd)
+## Cleaning the text
+```
+def clean_text(text):
+    """
+    Clean the text by removing extra spaces and empty lines
+
+    Args:
+        text (str): The text to clean
+
+    Returns:
+        str: The cleaned text
+    """
+    lines = (line.strip() for line in text.splitlines())
+    cleaned_lines = [line for line in lines if line]
+    return '\n'.join(cleaned_lines)
+```
+![Screenshot 2024-11-24 222738](https://github.com/user-attachments/assets/e3a0e3e9-6edb-4be2-a4cd-8eab56b79741)
+### Splitting the documents into chunks
+```
+def split_documents(documents):
+    """
+    Split the documents into chunks
+
+    Args:
+        documents (list): The documents to split
+
+    Returns:
+        list: list of chunks of documents
+    """
+    # Create a text splitter to split the documents into chunks
+    text_splitter = RecursiveCharacterTextSplitter(
+        chunk_size=1000,  # Split the text into chunks of 1000 characters
+        chunk_overlap=300,  # Overlap the chunks by 300 characters
+        is_separator_regex=False,  
+    )
+    # Split the documents into chunks
+    docs = text_splitter.split_documents(documents)
+    return docs
+```
+![Screenshot 2024-11-24 223036](https://github.com/user-attachments/assets/7c791741-0aed-467f-9dda-1ec617e97896)
+## Creating a vector store using the provided documents and embeddings
+```
+def create_vector_store(docs, embeddings, uri):
+    """
+    This function initializes a vector store using the provided documents and embeddings.
+
+    Args:
+        docs (list): A list of documents to be stored in the vector store.
+        embeddings : A function or model that generates embeddings for the documents.
+        uri (str): Path to the local milvus db
+
+    Returns:
+        vector_store: The vector store created
+    """
+    # Create a new vector store and drop any existing one
+    vector_store = Milvus.from_documents(
+        documents=docs,
+        embedding=embeddings,
+        collection_name="IT_support",
+        connection_args={"uri": uri},
+        drop_old=True,
+    )
+    print("Vector Store Created")
+    return vector_store
+```
+![image](https://github.com/user-attachments/assets/538e5f3d-18cc-486d-9008-17167ee83b61)
+## Loading an existing vector store from the local Milvus database specified by the URI
+```
+def load_existing_db(uri=MILVUS_URI):
+    """
+    Load an existing vector store from the local Milvus database specified by the URI.
+
+    Args:
+        uri (str, optional): Path to the local milvus db. Defaults to MILVUS_URI.
+
+    Returns:
+        vector_store: The vector store created
+    """
+    # Load an existing vector store
+    vector_store = Milvus(
+        collection_name="IT_support",
+        embedding_function = get_embedding_function(),
+        connection_args={"uri": uri},
+    )
+    print("Vector Store Loaded")
+    return vector_store
+
+if __name__ == '__main__':
+    pass
+```
+![image](https://github.com/user-attachments/assets/622ac53f-a287-4d30-b708-f20ca8f21555)
+ 
 
 
 
 
 # Troubleshooting
-## Common Issues and Solutions
 
-* **Schema Mismatch**
+
+1. **Schema Mismatch:**
 Make sure that the vector dimensionality in the Milvus collection matches the vectors being inserted.
 
-* **MistralAI API Key Errors**
+2. **MistralAI API Key Errors:**
 Verify that the MistralAI API key is set correctly and has the necessary permissions.
- 
 
-## Debugging Tips:
-Verify Milvus Collection Status
-Make sure the collection exists and is loaded before performing searches:
+3. **Document loading issues:**
+* The document loading and embedding process may fail if the file path is incorrect or inaccessible, such as with document_path = "data/textbook"
+* Troubleshoot by verifying the existence and accessibility of the data/textbook directory and ensuring the files are in a supported format for loading 
+ and embedding.
 ```
-if utility.has_collection("IT_support"):
-        print("Collection already exists. Loading existing Vector Store.")
+import os
+print(os.listdir(document_path))
 ```
-![image](https://github.com/user-attachments/assets/7652f10d-a900-4d33-80e0-69ffc593384e)
+4. **Environment Variables Not Loaded Correctly**
+* The Mistral API key may not load correctly if the .env file is not properly configured or found, causing os.getenv("MISTRAL_API_KEY") to return None and raise a ValueError.
+* To troubleshoot, verify that the .env file exists with the correct API key, confirm its location and the script's working directory, ensure proper file permissions, and print the API key for debugging.
+```
+print(f"Loaded API key: {os.getenv('MISTRAL_API_KEY')}")
+```
+ 
+5. **General Error Logging**
+To handle any unforeseen errors in the workflow, wrap critical sections with a try-except block.
 
