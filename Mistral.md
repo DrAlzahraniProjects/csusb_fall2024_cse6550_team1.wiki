@@ -217,7 +217,7 @@ return response, retrieved_docs
 
 This tuple is used in the run_query() method to provide the answer and display the corresponding sources to the user.
 
-2.2 initialize_milvus() Method
+**2.2 initialize_milvus() Method**
 
 Before any document retrieval can happen, the Milvus vector store must be initialized. The initialize_milvus() function ensures that the vector store is ready for queries.
 
@@ -229,8 +229,6 @@ def initialize_milvus():
     """
 
 ```
-
-
 
 **Check if Already Initialized:** The function checks if the vector store has been initialized by inspecting an environment variable (vector_store_initialized). This ensures that the vector store is only initialized once to avoid redundant setup.
 ```bash
@@ -246,18 +244,18 @@ Initialization Function:
 
 ![Screenshot 2024-11-24 162744](https://github.com/user-attachments/assets/6fb215a6-0427-48eb-974b-32069a2550ef)
 
-
-
-
-
-
 ## 3.  Feedback Handling
 
 Feedback mechanisms play a crucial role in enhancing the chatbot's performance and user satisfaction over time. By capturing user feedback on each response, such as through "like" or "dislike" buttons or more detailed feedback forms, the system can identify areas for improvement. This feedback data can then be stored in a structured format and analyzed to understand patterns, such as frequent inaccuracies or common user preferences.
+```bash
+def initialize_milvus():
+    """
+    Initialize the vector store for storing the embeddings of the questions.
+    """
+```
 
-For example, if users consistently mark certain responses as unhelpful, the chatbot can flag those cases for review. These flagged interactions can guide developers in retraining the underlying Mistral model or refining the retrieval logic used in conjunction with the Milvus vector store. Feedback can also help optimize the chatbot’s natural language understanding capabilities, ensuring more precise query processing.
+This function is called after the response is generated and displayed, allowing users to indicate whether the answer was helpful. Feedback is then used to update the chatbot’s performance metrics, helping improve its responses over time.
 
-Additionally, feedback mechanisms can enable automated improvements. By integrating this data into a reinforcement learning loop, the chatbot can dynamically adjust its algorithms or weighting criteria for retrieved content. Over time, this results in a system that not only learns from its mistakes but also aligns more closely with user expectations, making interactions more intuitive, accurate, and engaging.
 
 ## 4.Data Extraction and Analysis
 
@@ -288,9 +286,6 @@ Here are some common issues and solutions:
 MISTRAL_API_KEY=your_api_key_here
 ```
 Check that the API key corresponds to the one specified in your Mistral account settings if the problem continues.
-
-<img width="406" alt="Screenshot 2024-10-27 at 2 24 27 PM" src="https://github.com/user-attachments/assets/0066e64b-fd69-47eb-b4b0-cf3383fd0bff">
-
 
 ## 2. Document Retrieval Issues
 
