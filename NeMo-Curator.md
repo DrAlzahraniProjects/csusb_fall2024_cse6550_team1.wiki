@@ -1,3 +1,5 @@
+!!!!!!!!!DEPRECATED!!!!!!!!!
+
 # Contents
 
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/NeMo-Curator#installation)
