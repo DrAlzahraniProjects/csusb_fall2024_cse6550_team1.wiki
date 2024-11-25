@@ -109,7 +109,7 @@ MAX_TEXT_LENGTH = 5000
 ```
 ![image](https://github.com/user-attachments/assets/192252e1-fa5e-4d9d-ab4c-92aa386fba4d)
 ## 3.Document chaining
-The create_stuff_documents_chain is used to combine retrieved documents for generating AI responses
+The create_stuff_documents_chain is used to combine retrieved documents for generating the AI responses
 ```
 document_chain = create_stuff_documents_chain(chat_model, prompt)
 ```
