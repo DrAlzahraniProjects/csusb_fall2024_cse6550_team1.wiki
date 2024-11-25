@@ -141,7 +141,7 @@ Secure communication is maintained through encryption standards to protect user 
 ![Screenshot (68)](https://github.com/user-attachments/assets/55b19c7c-ad0a-46d0-946a-c4254d24cb56)
 
 ### 3.6 Architecture Design
-![image](https://github.com/user-attachments/assets/c9ac2f82-5d99-4901-9b32-6743014113ee)
+![image](https://github.com/user-attachments/assets/cc42a253-5d2f-4f69-9301-8398fa3e6680)
 
 
 ---
