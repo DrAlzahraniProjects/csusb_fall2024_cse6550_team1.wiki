@@ -229,7 +229,7 @@ Verify that the MistralAI API key is set correctly and has the necessary permiss
 3. **Document loading issues:**
 * The document loading and embedding process may fail if the file path is incorrect or inaccessible, such as with document_path = "data/textbook"
 * Troubleshoot by verifying the existence and accessibility of the data/textbook directory and ensuring the files are in a supported format for loading 
- and embedding.
+ and embedding
 ```
 import os
 print(os.listdir(document_path))
