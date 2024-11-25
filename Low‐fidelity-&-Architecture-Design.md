@@ -59,11 +59,11 @@ Start sketching the layout with wireframes to represent the structure visually:
 **Example Wireframe Layout**  
 Here’s an example of an annotated wireframe layout for a chatbot interface. Notice how placeholders and minimal design allow focus on structure.
 
-**Light Mode**
+**Light Mode:**
 
 ![Screenshot (58)](https://github.com/user-attachments/assets/dd583aa0-d799-43bc-9aab-ff7e5399da99)
 
-**Dark Mode**
+**Dark Mode:**
 
 ![Screenshot (59)](https://github.com/user-attachments/assets/3a1a9181-29f6-4476-80da-d67f211ec4e2)
 
