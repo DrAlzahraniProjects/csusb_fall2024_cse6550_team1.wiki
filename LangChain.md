@@ -115,7 +115,7 @@ document_chain = create_stuff_documents_chain(chat_model, prompt)
 ```
 ![Screenshot 2024-11-25 010108](https://github.com/user-attachments/assets/ad9cdef2-80fa-4be4-945a-4a8d0b199e32)
 ## 4.Text splitting
-LangChain's `RecursiveCharacterTextSplitter` splits large documents into smaller chunks for processing
+LangChain's `RecursiveCharacterTextSplitter` splits the  large documents into smaller chunks for processing
 ```
 text_splitter = RecursiveCharacterTextSplitter(
          chunk_size=500,
