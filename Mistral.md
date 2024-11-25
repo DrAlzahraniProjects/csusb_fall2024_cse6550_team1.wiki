@@ -151,13 +151,13 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 
 
 3. Initialize Mistral:
+
 ![Screenshot 2024-11-24 164638](https://github.com/user-attachments/assets/d8aac0a7-cf03-4118-b129-9939c68f7708)
 
 
 4. Set Up Vector Store:
 
-![Screenshot 2024-10-28 044602](https://github.com/user-attachments/assets/51f3124b-cfbd-488a-8dd6-7c5907b26410)
-
+![Screenshot 2024-11-24 165143](https://github.com/user-attachments/assets/e1018271-bfc3-4389-9bf1-0a7f40329909)
 
 
 5. Creating the Retrieval Chain:
