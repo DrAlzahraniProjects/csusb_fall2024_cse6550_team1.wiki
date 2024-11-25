@@ -167,7 +167,7 @@ def create_prompt():
 ```
 ![Screenshot 2024-11-24 214648](https://github.com/user-attachments/assets/3c30a5aa-3ac1-4e60-b5f9-438fa989bea9)
 ## Document Processing
-Documents are preprocessed using `RecursiveCharacterTextSplitter` from the LangChain to ensure they are manageable for retrieval
+Documents are preprocessed using the `RecursiveCharacterTextSplitter` from the LangChain to ensure they are manageable for retrieval
 ```
 text_splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=200)
      docs = text_splitter.split_documents(documents)
