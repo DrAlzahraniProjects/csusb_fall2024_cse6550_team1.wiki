@@ -1,4 +1,4 @@
-!!!!!!!!!DEPRECATED!!!!!!!!!
+!!!!!!!!!DEPRECATED-Not in use!!!!!!!!!
 
 ## Contents
 
