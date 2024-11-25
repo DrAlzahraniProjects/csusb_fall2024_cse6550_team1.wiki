@@ -85,63 +85,82 @@ pip install torch
 
 
 # Configuration
-## Step 1: Configure MistralAI API Key
-Set up your MistralAI API key for language model integration
+## 1.Import the required libraries
 ```
-import os
-
-# Configure the MistralAI API key
-os.environ["MISTRALAI_API_KEY"] = "your_mistralai_api_key"
-print("MistralAI API key configured.")
+from dotenv import load_dotenv
+from langchain.chains.combine_documents import create_stuff_documents_chain
+from langchain.schema import Document
+from langchain_core.prompts import PromptTemplate, ChatPromptTemplate
+#from langchain_mistralai import MistralAIEmbeddings
+from langchain_mistralai.chat_models import ChatMistralAI
+#from langchain_cohere import ChatCohere
+from langchain_milvus import Milvus
+from langchain_community.document_loaders import WebBaseLoader, RecursiveUrlLoader
+from bs4 import BeautifulSoup
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain.chains import create_retrieval_chain
+from langchain_huggingface import HuggingFaceEmbeddings
 ```
-![tyu](https://github.com/user-attachments/assets/fe8d50ea-63cc-46d2-8071-e50dc8ad6b8c)
+![Screenshot 2024-11-24 210815](https://github.com/user-attachments/assets/78ba60cf-159b-44c2-89f6-d5c3a24b3d54)
 
-
-## Step 2: Set Up Milvus Connection
-Configure a connection to Milvus, which will serve as the vector database
+## **2.Setting up and loading the environment**
 ```
-def configure_milvus_connection(uri: str = MILVUS_URI):
+load_dotenv()
+MISTRAL_API_KEY = os.environ.get("MISTRAL_API_KEY")
+```
+![image](https://github.com/user-attachments/assets/a29883bb-a841-4f5c-9254-b3e6b4ad2c9b)
+
+
+## **3.Configuring the Embedding Function**
+
+```
+def get_embedding_function():
     """
-    Configure the connection to the Milvus database.
+    returns embedding function for the model
 
-    Args:
-        uri (str, optional): Path to the local Milvus db. Defaults to MILVUS_URI.
+    Returns:
+        embedding function
     """
-    # Connect to Milvus using the provided URI
-    connections.connect("default", uri=uri)
-    print(f"Connected to Milvus at {uri}")
+    embedding_function = HuggingFaceEmbeddings(model_name=MODEL_NAME)
+    return embedding_function
 ```
-![yui](https://github.com/user-attachments/assets/bfdccb79-c060-478d-a38a-4087188425d1)
-![image](https://github.com/user-attachments/assets/de4f23e7-4b7f-449f-bcd5-987f510dcc7f)
+![Screenshot 2024-11-24 212620](https://github.com/user-attachments/assets/de4a8a62-1c6b-4fd1-856e-90091ce81f8c)
+
 
 
 
 
 # Implementation
-## Example:Creating a Milvus Collection and Inserting Data
-* To store vectors in Milvus, create a collection and insert vectors
+## Constructing the Chat Prompt
 ```
-from pymilvus import Collection, FieldSchema, CollectionSchema, DataType
+def create_prompt():
+    """
+    Create a prompt template for the RAG model
 
-# Define the schema for the Milvus collection
-fields = [
-    FieldSchema(name="id", dtype=DataType.INT64, is_primary=True, auto_id=True),
-    FieldSchema(name="vector", dtype=DataType.FLOAT_VECTOR, dim=128)
-]
-schema = CollectionSchema(fields, description="Example collection for LangChain")
+    Returns:
+        PromptTemplate: The prompt template for the RAG model
+    """
+    # Define the prompt template
+    PROMPT_TEMPLATE = """
+    You are an AI assistant that provides answers strictly based on the provided context. Adhere to these guidelines:
+     - Only answer questions based on the content within the <context> tags.
+     - If the <context> does not contain information related to the question, respond only with: "I don't have enough information to answer this question."
+     - For unclear questions or questions that lack specific context, request clarification from the user.
+     - Provide specific, concise ansewrs. Where relevant information includes statistics or numbers, include them in the response.
+     - Avoid adding any information, assumption, or external knowledge. Answer accurately within the scope of the given context and do not guess.
+     - If information is missing, respond only with: "I don't have enough information to answer this question."
+    """
 
-# Create a Milvus collection
-collection = Collection(name="langchain_vectors", schema=schema)
+    prompt = ChatPromptTemplate.from_messages([
+        ("system", PROMPT_TEMPLATE),
+        ("human", "<question>{input}</question>\n\n<context>{context}</context>"),
+    ])
+    print("Prompt Created")
 
-# Insert some random vectors
-import numpy as np
-vectors = np.random.random((1000, 128)).tolist()  # Example vector data
-
-# Insert into the collection
- collection.insert([vectors])
- print("Data inserted into Milvus collection.")
+    return prompt
 ```
-![ioa](https://github.com/user-attachments/assets/35cd486f-cca3-4879-8a02-bce5da8879a7)
+![Screenshot 2024-11-24 214648](https://github.com/user-attachments/assets/3c30a5aa-3ac1-4e60-b5f9-438fa989bea9)
+
 
 
 
