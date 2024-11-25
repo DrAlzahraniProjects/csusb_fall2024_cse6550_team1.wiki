@@ -160,11 +160,6 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 ![Screenshot 2024-11-24 165143](https://github.com/user-attachments/assets/e1018271-bfc3-4389-9bf1-0a7f40329909)
 
 
-5. Creating the Retrieval Chain:
-
-![Screenshot 2024-10-28 044639](https://github.com/user-attachments/assets/c8b1abf9-16a0-4251-805f-d4ca1b6b8720)
-
-
 
 ***
 
