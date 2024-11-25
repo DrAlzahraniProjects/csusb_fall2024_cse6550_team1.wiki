@@ -63,6 +63,11 @@ Here’s an example of an annotated wireframe layout for a chatbot interface. No
 
 ![Screenshot (58)](https://github.com/user-attachments/assets/dd583aa0-d799-43bc-9aab-ff7e5399da99)
 
+[Figma link ](https://www.figma.com/design/m9UZ18clCxBA64INJ5q5Vu/Untitled?node-id=0-1&t=1GnJ2V5vkPohObAW-1)
+
+![Screenshot (59)](https://github.com/user-attachments/assets/3a1a9181-29f6-4476-80da-d67f211ec4e2)
+
+
 
 ### 3.5 Create User Flow Diagrams
 User flow diagrams provide a visual path for how users navigate the system:
