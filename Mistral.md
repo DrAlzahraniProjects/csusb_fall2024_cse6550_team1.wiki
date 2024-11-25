@@ -151,8 +151,7 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 
 
 3. Initialize Mistral:
-
-![Screenshot 2024-10-28 044403](https://github.com/user-attachments/assets/2914e3e4-28f3-4cc2-9e8b-c4c41ef848de)
+![Screenshot 2024-11-24 164638](https://github.com/user-attachments/assets/d8aac0a7-cf03-4118-b129-9939c68f7708)
 
 
 4. Set Up Vector Store:
