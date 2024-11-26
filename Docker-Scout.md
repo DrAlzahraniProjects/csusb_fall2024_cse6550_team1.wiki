@@ -423,7 +423,7 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
 
 
 
-* For advanced analysis, navigate toat "Docker Scout" and select the image in the dropdown menu.
+* For advanced analysis, navigate to "Docker Scout" and select the image in the dropdown menu.
    <img width="1710" alt="Screenshot 2024-11-25 at 1 16 59 PM" src="https://github.com/user-attachments/assets/a8c4959a-3b72-4a6a-aa62-955df51a2d50">
 
 ### **Basic Commands**
