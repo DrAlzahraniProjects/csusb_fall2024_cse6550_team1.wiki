@@ -76,7 +76,7 @@ docker --version
    - Processor: Intel or Apple Silicon.
 
 2. **Install Docker Desktop**:
-   - Download the `.dmg` file from [[Docker Desktop for macOS](https://shorturl.at/G1WGW).
+   - Download the `.dmg` file from [Docker Desktop for macOS](https://shorturl.at/G1WGW).
    - Drag the Docker icon to the Applications folder and complete the setup.
 
 3. **Verify Installation**:
@@ -413,7 +413,9 @@ Docker Scout provides a variety of commands to analyze, optimize, and secure Doc
 * After analyzing the docker image we get some recommended fixes.
    * Click on the dropdown "Recommended fixes".
    * Select "Recommended fixes for base image".
-   ![Uploading Screenshot 2024-11-25 at 9.35.35 PM.png…]()
+   
+   <img width="1710" alt="Screenshot 2024-11-25 at 9 35 35 PM" src="https://github.com/user-attachments/assets/76575e3b-311f-4813-b1f1-2c754f535846">
+
 
 
 * For advanced analysis, navigate toat "Docker Scout" and select the image in the dropdown menu.
