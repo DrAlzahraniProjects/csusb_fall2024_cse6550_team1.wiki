@@ -37,7 +37,6 @@ docker --version
 ```
 <img width="524" alt="Screenshot 2024-11-08 234049" src="https://github.com/user-attachments/assets/0b3114bd-c519-4769-b1a1-069b142e1ab0">
 
----
 
 ### Platform-Specific Installation Instructions
 
@@ -68,7 +67,7 @@ docker --version
    docker scout --help
    ```
 
----
+
 
 #### macOS
 1. **Verify System Requirements**:
@@ -86,7 +85,7 @@ docker --version
    docker scout --help
    ```
 
----
+
 
 #### Linux
 1. **Update System and Install Dependencies**:
@@ -114,7 +113,7 @@ docker --version
    docker scout --help
    ```
 
----
+
 
 ### Installing Docker Scout
 1. If you are using Docker Desktop, Docker Scout comes pre-installed. You can activate it by enabling the relevant features in Docker Desktop settings.  
@@ -132,7 +131,7 @@ docker --version
    ```
 <img width="675" alt="Screenshot 2024-11-09 002242" src="https://github.com/user-attachments/assets/fa0da2fd-792e-4cc0-bac9-4756e053b9e0">
 
----
+
 
 ### Test Docker Scout Installation
 To verify Docker Scout works with your class project:
@@ -148,7 +147,7 @@ docker scout cves team1_app:latest
 This section will walk you through setting up Docker Scout in your environment, including necessary configurations and system adjustments.
 * Before using Docker Scout, some basic configurations are required to ensure seamless integration with your project. This section covers environment variables and advanced configurations.
 
----
+
 
 ### Configuring Environment Variables
 
@@ -179,7 +178,7 @@ Docker Scout allows customization of its behavior through environment variables.
      ```
 ![Screenshot 2024-11-22 223403](https://github.com/user-attachments/assets/6ecdd5e3-88cc-4c0b-94ed-3eef1be8ebd9)
 
----
+
 
 ### Advanced Configurations
 In this section, you’ll explore advanced configuration options for Docker Scout, enabling customization for specific workflows and use cases
@@ -212,7 +211,7 @@ In this section, you’ll explore advanced configuration options for Docker Scou
      export DOCKER_SCOUT_HUB_PASSWORD=<your-docker-hub-password>
      ```
 
----
+
 
 ### Testing the Configuration
 
@@ -281,7 +280,7 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
      ```
    
 
----
+
 
 ### CI/CD Pipeline Integration
 
@@ -321,7 +320,7 @@ Automating Docker Scout scans in your CI/CD pipeline ensures that vulnerabilitie
  
 **Note:** The `docker/scout` extension used in this workflow is available from [Docker's official extension marketplace](https://marketplace.docker.com/extensions/docker/scout). It can be installed with the `docker extension install` command to enable vulnerability scanning for your Docker images.
 
----
+
 
 ### Optimize Images
 
@@ -356,7 +355,7 @@ Use Docker Scout’s recommendations to optimize your project images for securit
      COPY --from=builder /app/build /usr/share/nginx/html
      ```
 
----
+
 
 ### Test Implementation
 
@@ -379,7 +378,7 @@ After implementing Docker Scout in your workflow, verify the integration:
 This section demonstrates how to use Docker Scout in practical scenarios, providing examples and commands for common use cases.
 * Docker Scout provides a variety of commands to analyze, optimize, and secure Docker images. This section explains how to use Docker Scout to analyze your class project images and leverage its features to improve security and performance.
 
----
+
 ### **Using Docker Desktop**
 * Open Docker Desktop and navigate to the "Images" tab to view the list of available Docker images.
 * We can see our project's image as shownn below:
@@ -406,6 +405,7 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
    <img width="704" alt="Screenshot 2024-11-25 at 9 25 28 PM" src="https://github.com/user-attachments/assets/88ef8d38-bd6d-4b1b-9fee-e2bfcd844e7e">
 
 * Also the vulnerabilities across various images can be viewed.
+
    <img width="691" alt="Screenshot 2024-11-25 at 9 44 26 PM" src="https://github.com/user-attachments/assets/4a80f36c-1043-400b-a347-41a474c11e66">
 
 * Click on the ">" on left side of the vulnerability title and then same with CVE title to get a brief description about the vulnerabiity
@@ -461,7 +461,7 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
      ```
 
 
----
+
 
 ### **Advanced Commands**
 
@@ -498,7 +498,7 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
      ```
 ![Screenshot 2024-11-22 232032](https://github.com/user-attachments/assets/af05fabb-abba-41db-8b93-9770df3167aa)
 
----
+
 
 ### **Best Practices**
 
@@ -535,7 +535,7 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
      COPY --from=builder /app/build /usr/share/nginx/html
      ```
 
----
+
 
 ### **Testing Usage Scenarios**
 
@@ -556,12 +556,13 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
    docker scout compare csusb-team1-repo/project-image:v1 csusb-team1-repo/project-image:v2
    ```
    - Ensure the comparison highlights differences in vulnerabilities between the versions.
+
 ---
 
 ## Troubleshooting
 This section covers common issues that may arise while using Docker Scout and provides troubleshooting steps to resolve them efficiently.
 
----
+
 
 ### **1. Docker Scout Command Not Recognized**
 - **Error**: `docker scout: command not found`
@@ -574,7 +575,7 @@ This section covers common issues that may arise while using Docker Scout and pr
   docker scout --help
   ```
 
----
+
 
 ### **2. Image Not Found**
 - **Error**: `No such image: <image-name>:<tag>`
@@ -592,7 +593,7 @@ This section covers common issues that may arise while using Docker Scout and pr
   docker scout cves csusb-team1-repo/project-image:latest
   ```
 
----
+
 
 ### **3. Permission Denied**
 - **Error**: `Permission denied`
@@ -603,7 +604,7 @@ This section covers common issues that may arise while using Docker Scout and pr
      ```
   2. Log out and back in, then retry.
 
----
+
 
 ### **4. False Positive Vulnerabilities**
 - **Issue**: Vulnerabilities for unused packages.
@@ -614,7 +615,7 @@ This section covers common issues that may arise while using Docker Scout and pr
      ```
   2. Rebuild the image without unnecessary packages.
 
----
+
 
 ### **5. Long Scan Duration**
 - **Issue**: Scans take too long.
@@ -628,7 +629,7 @@ This section covers common issues that may arise while using Docker Scout and pr
      export DOCKER_SCOUT_TIMEOUT=120
      ```
 
----
+
 
 ### **6. CI/CD Integration Errors**
 - **Issue**: Docker Scout fails in CI/CD pipelines.
@@ -644,7 +645,7 @@ This section covers common issues that may arise while using Docker Scout and pr
        run: docker pull csusb-team1-repo/project-image:latest
      ```
 
----
+
 
 ### **7. Outdated Vulnerability Database**
 - **Issue**: Missing or outdated vulnerabilities.
@@ -655,7 +656,7 @@ This section covers common issues that may arise while using Docker Scout and pr
      ```
   2. Re-run the scan.
 
----
+
 
 ### **8. Unsupported Base Image Suggestions**
 - **Issue**: Recommendations are unsuitable for your project.
@@ -665,11 +666,11 @@ This section covers common issues that may arise while using Docker Scout and pr
   ```
   Select a compatible base image and rebuild.
 
----
+
 
 These quick fixes should resolve most issues. If you face other problems, revisit the Docker Scout documentation or ask for help!
 
----
+ 
 
 
 
