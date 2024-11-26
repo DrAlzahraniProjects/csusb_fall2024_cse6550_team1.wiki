@@ -56,6 +56,7 @@ docker --version
    ```
    Restart your system if prompted.
 
+> Docker Desktop uses WSL 2 to run Linux-based containers on Windows. It provides a full Linux kernel for better performance and compatibility. Without WSL 2, Docker wouldn't function properly as WSL 1 lacks the required features.
 3. **Install Docker Desktop**:
    - Download Docker Desktop from [Docker’s website](http://bit.ly/411wjEN).
    - Run the installer and enable **WSL 2 Integration** during setup.
