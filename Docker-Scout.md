@@ -58,7 +58,7 @@ docker --version
    Restart your system if prompted.
 
 3. **Install Docker Desktop**:
-   - Download Docker Desktop from [[Docker’s website](http://bit.ly/411wjEN).
+   - Download Docker Desktop from [Docker’s website](http://bit.ly/411wjEN).
    - Run the installer and enable **WSL 2 Integration** during setup.
 
 4. **Verify Installation**:
@@ -375,6 +375,49 @@ After implementing Docker Scout in your workflow, verify the integration:
 Docker Scout provides a variety of commands to analyze, optimize, and secure Docker images. This section explains how to use Docker Scout to analyze your class project images and leverage its features to improve security and performance.
 
 ---
+### **Using Docker Desktop**
+* Open Docker Desktop and navigate to the "Images" tab to view the list of available Docker images.
+* We can see our project's image as shownn below:
+    <img width="1710" alt="Screenshot 2024-11-25 at 8 51 12 PM" src="https://github.com/user-attachments/assets/76217e56-e7c8-48c9-b135-d70294493bda">
+
+* Click on the options menu (three vertical dots) available and select " View packages and CVEs"
+
+   <img width="1697" alt="Screenshot 2024-11-25 at 9 09 33 PM" src="https://github.com/user-attachments/assets/878601da-1773-4227-890b-d48a186e5fa0">
+
+* After selecting “View packages and CVEs”, a detailed report for the image is displayed.
+   
+   <img width="1710" alt="Screenshot 2024-11-25 at 9 18 55 PM" src="https://github.com/user-attachments/assets/177f7c82-cef3-4e1b-8438-2123c025b545">
+
+* Review the Image hierarchy to understand the base layers and dependencies of the image.
+   <img width="704" alt="Screenshot 2024-11-25 at 9 21 28 PM" src="https://github.com/user-attachments/assets/658c1317-1dcc-41db-b939-ec2da9d0c086">
+
+* Review the Layers section to see commands, sizes, and associated vulnerabilities.
+   * Warning icons highlight layers with potential issues, while green checkmarks (✅) indicate no vulnerabilities.
+   * Focus on layers with warnings to trace and address specific issues.
+   <img width="689" alt="Layers" src="https://github.com/user-attachments/assets/d88f2a86-1e81-4da7-838b-a78b169b7806">
+
+* We can also view the vulnerabilities along with their severity levels.
+
+   <img width="704" alt="Screenshot 2024-11-25 at 9 25 28 PM" src="https://github.com/user-attachments/assets/88ef8d38-bd6d-4b1b-9fee-e2bfcd844e7e">
+
+* Also the vulnerabilities across various images can be viewed.
+   <img width="691" alt="Screenshot 2024-11-25 at 9 44 26 PM" src="https://github.com/user-attachments/assets/4a80f36c-1043-400b-a347-41a474c11e66">
+
+* Click on the ">" on left side of the vulnerability title and then same with CVE title to get a brief description about the vulnerabiity
+ 
+   <img width="667" alt="Screenshot 2024-11-25 at 9 55 15 PM" src="https://github.com/user-attachments/assets/27cda6e6-88f3-4f14-bfdd-61bac286f25f">
+
+* Click on the hyperlink of CVE name to get more details. It will redirect you to official Docker Scout page containing the vulnerability's information.
+   <img width="829" alt="Screenshot 2024-11-25 at 10 00 57 PM" src="https://github.com/user-attachments/assets/0c261352-c91a-4676-9869-88d082a08a68">
+
+* After analyzing the docker image we get some recommended fixes.
+   * Click on the dropdown "Recommended fixes".
+   * Select "Recommended fixes for base image".
+   ![Uploading Screenshot 2024-11-25 at 9.35.35 PM.png…]()
+
+
+* For advanced analysis, navigate toat "Docker Scout" and select the image in the dropdown menu.
+   <img width="1710" alt="Screenshot 2024-11-25 at 1 16 59 PM" src="https://github.com/user-attachments/assets/a8c4959a-3b72-4a6a-aa62-955df51a2d50">
 
 ### **Basic Commands**
 
