@@ -236,7 +236,7 @@ After setting up environment variables, test the configuration:
 
 * **Configure Docker** (optional, for better Docker Scout integration)
    * Increase Memory Limits: If Docker Scout is scanning large images, ensure Docker has sufficient memory by increasing the memory limit in the Docker settings.
-   *Go to Docker Desktop > Settings > Resources > Memory and adjust accordingly
+   * Go to Docker Desktop > Settings > Resources > Memory and adjust accordingly
 ---
 
 ## Implementation
@@ -397,7 +397,7 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
    <img width="704" alt="Screenshot 2024-11-25 at 9 21 28 PM" src="https://github.com/user-attachments/assets/658c1317-1dcc-41db-b939-ec2da9d0c086">
 
 * Review the Layers section to see commands, sizes, and associated vulnerabilities.
-   * Warning icons highlight layers with potential issues, while green checkmarks (✅) indicate no vulnerabilities.
+   * Warning icons highlight layers with potential issues, while green checkmarks indicate no vulnerabilities.
    * Focus on layers with warnings to trace and address specific issues.
    <img width="689" alt="Layers" src="https://github.com/user-attachments/assets/d88f2a86-1e81-4da7-838b-a78b169b7806">
 
