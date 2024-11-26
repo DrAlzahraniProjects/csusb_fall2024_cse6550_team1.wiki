@@ -27,8 +27,8 @@ By leveraging Docker Scout, our class project ensures secure and reliable contai
 
 
 ## Installation
-
-Docker Scout can be easily installed using Docker's CLI or Docker Desktop. Below are the steps tailored for Windows, macOS, and Linux.
+This section provides step-by-step instructions for installing Docker Scout in your environment, including pre-requisites and installation procedures.
+* Docker Scout can be easily installed using Docker's CLI or Docker Desktop. Below are the steps tailored for Windows, macOS, and Linux.
 
 ### Pre-requisites
 Ensure that Docker Desktop is installed on your system. Docker Scout is integrated as part of Docker Desktop version X.X or later. You can verify your Docker version using:
@@ -119,7 +119,8 @@ docker --version
 ### Installing Docker Scout
 1. If you are using Docker Desktop, Docker Scout comes pre-installed. You can activate it by enabling the relevant features in Docker Desktop settings.  
 <img width="962" alt="Screenshot 2024-10-14 133539" src="https://github.com/user-attachments/assets/533bc340-6169-4422-8807-bd55c4819841">
-   
+  
+ 
 2. For CLI-based installation:
    ```bash
    docker scout install
@@ -130,6 +131,7 @@ docker --version
    docker scout --help
    ```
 <img width="675" alt="Screenshot 2024-11-09 002242" src="https://github.com/user-attachments/assets/fa0da2fd-792e-4cc0-bac9-4756e053b9e0">
+
 ---
 
 ### Test Docker Scout Installation
@@ -143,8 +145,8 @@ docker scout cves team1_app:latest
 ---
 
 ## Configuration
-
-Before using Docker Scout, some basic configurations are required to ensure seamless integration with your project. This section covers environment variables and advanced configurations.
+This section will walk you through setting up Docker Scout in your environment, including necessary configurations and system adjustments.
+* Before using Docker Scout, some basic configurations are required to ensure seamless integration with your project. This section covers environment variables and advanced configurations.
 
 ---
 
@@ -177,12 +179,11 @@ Docker Scout allows customization of its behavior through environment variables.
      ```
 ![Screenshot 2024-11-22 223403](https://github.com/user-attachments/assets/6ecdd5e3-88cc-4c0b-94ed-3eef1be8ebd9)
 
-
 ---
 
 ### Advanced Configurations
-
-Docker Scout supports advanced features like Software Bill of Materials (SBOM) and provenance tracking. Below are configurations relevant to the class project:
+In this section, you’ll explore advanced configuration options for Docker Scout, enabling customization for specific workflows and use cases
+* Docker Scout supports advanced features like Software Bill of Materials (SBOM) and provenance tracking. Below are configurations relevant to the class project:
 
 1. **Enable SBOM and Provenance Tracking**:
    - When building images, include SBOM data for enhanced security auditing:
@@ -225,7 +226,6 @@ After setting up environment variables, test the configuration:
 ![Screenshot 2024-11-22 224304](https://github.com/user-attachments/assets/2bdb74cb-1794-47cf-8597-1c957f395da4)
 
 
-
 2. **List Vulnerabilities**:
    ```bash
    docker scout cves team1_app:latest
@@ -233,11 +233,15 @@ After setting up environment variables, test the configuration:
 
 ![Screenshot 2024-11-22 224834](https://github.com/user-attachments/assets/ec4a5b74-e510-4147-8a31-c8e85f8d299f)
 
+
+* **Configure Docker** (optional, for better Docker Scout integration)
+   * Increase Memory Limits: If Docker Scout is scanning large images, ensure Docker has sufficient memory by increasing the memory limit in the Docker settings.
+   *Go to Docker Desktop > Settings > Resources > Memory and adjust accordingly
 ---
 
 ## Implementation
-
-Docker Scout integrates seamlessly into development workflows and CI/CD pipelines, making it a powerful tool for identifying vulnerabilities, optimizing Docker images, and ensuring compliance. 
+This section demonstrates how to use Docker Scout in practical scenarios, providing examples and commands for common use cases
+* Docker Scout integrates seamlessly into development workflows and CI/CD pipelines, making it a powerful tool for identifying vulnerabilities, optimizing Docker images, and ensuring compliance. 
 ### Analyze Docker Images
 
 1. **Scan the Class Project Image for Vulnerabilities**:
@@ -315,6 +319,7 @@ Automating Docker Scout scans in your CI/CD pipeline ensures that vulnerabilitie
 4. **View Scan Results**:
    - Check the **Actions** tab in your GitHub repository to see the scan results.
  
+**Note:** The `docker/scout` extension used in this workflow is available from [Docker's official extension marketplace](https://marketplace.docker.com/extensions/docker/scout). It can be installed with the `docker extension install` command to enable vulnerability scanning for your Docker images.
 
 ---
 
@@ -371,8 +376,8 @@ After implementing Docker Scout in your workflow, verify the integration:
 ---
 
 ## Usage
-
-Docker Scout provides a variety of commands to analyze, optimize, and secure Docker images. This section explains how to use Docker Scout to analyze your class project images and leverage its features to improve security and performance.
+This section demonstrates how to use Docker Scout in practical scenarios, providing examples and commands for common use cases.
+* Docker Scout provides a variety of commands to analyze, optimize, and secure Docker images. This section explains how to use Docker Scout to analyze your class project images and leverage its features to improve security and performance.
 
 ---
 ### **Using Docker Desktop**
@@ -554,8 +559,7 @@ Docker Scout provides a variety of commands to analyze, optimize, and secure Doc
 ---
 
 ## Troubleshooting
-
-Here are some common issues I faced while using Docker Scout and how I resolved them. These tips should help you quickly troubleshoot problems.
+This section covers common issues that may arise while using Docker Scout and provides troubleshooting steps to resolve them efficiently.
 
 ---
 
