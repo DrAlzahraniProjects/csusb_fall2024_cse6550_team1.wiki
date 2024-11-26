@@ -30,7 +30,7 @@ By leveraging Docker Scout, our class project ensures secure and reliable contai
 This section provides step-by-step instructions for installing Docker Scout in your environment, including pre-requisites and installation procedures.
 * Docker Scout can be easily installed using Docker's CLI or Docker Desktop. Below are the steps tailored for Windows, macOS, and Linux.
 
-### Pre-requisites
+### * Pre-requisites
 Ensure that Docker Desktop is installed on your system. Docker Scout is integrated as part of Docker Desktop version X.X or later. You can verify your Docker version using:
 ```bash
 docker --version
@@ -40,7 +40,7 @@ docker --version
 
 ### Platform-Specific Installation Instructions
 
-#### Windows
+#### * Windows
 1. **Verify System Requirements**:
    - **Operating System**: Windows 10 (Build 15063 or later) or Windows 11.
    - **Virtualization**: WSL 2 must be enabled.
@@ -55,7 +55,7 @@ docker --version
    wsl --set-default-version 2
    ```
    Restart your system if prompted.
-
+> Docker Desktop uses WSL 2 to run Linux-based containers on Windows. It provides a full Linux kernel for better performance and compatibility. Without WSL 2, Docker wouldn't function properly as WSL 1 lacks the required features.
 3. **Install Docker Desktop**:
    - Download Docker Desktop from [Docker’s website](http://bit.ly/411wjEN).
    - Run the installer and enable **WSL 2 Integration** during setup.
@@ -69,7 +69,7 @@ docker --version
 
 
 
-#### macOS
+#### * macOS
 1. **Verify System Requirements**:
    - Supported macOS Versions: Mojave (10.14) or later.
    - Processor: Intel or Apple Silicon.
@@ -87,7 +87,7 @@ docker --version
 
 
 
-#### Linux
+#### * Linux
 1. **Update System and Install Dependencies**:
    ```bash
    sudo apt update && sudo apt upgrade
