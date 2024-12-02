@@ -8,12 +8,6 @@ Docker Scout is a powerful security tool integrated into Docker that empowers de
 3. **Compliance and Optimization**: Identify unused dependencies, outdated packages, and recommend base image improvements.
 4. **CI/CD Integration**: Automate security checks as part of your continuous integration and deployment processes.
 
-This documentation provides a comprehensive guide to installing, configuring, and using Docker Scout within the context of our class project. You will learn how to:
-- Analyze project images for vulnerabilities and compliance.
-- Optimize image size and performance.
-- Incorporate Docker Scout into your CI/CD pipelines.
-- Troubleshoot common issues during development.
-
 By leveraging Docker Scout, our class project ensures secure and reliable containerized applications, meeting modern development standards.
 
 # Table of Contents
@@ -424,7 +418,7 @@ This section demonstrates how to use Docker Scout in practical scenarios, provid
 
 
 
-* For advanced analysis, navigate to "Docker Scout" and select the image in the dropdown menu.
+* For advanced analysis, navigate to "Docker Scout" and select the image in the dropdown menu and click "Analyze".
    <img width="1710" alt="Screenshot 2024-11-25 at 1 16 59 PM" src="https://github.com/user-attachments/assets/a8c4959a-3b72-4a6a-aa62-955df51a2d50">
 
 ### **Basic Commands**
