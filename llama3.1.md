@@ -140,7 +140,8 @@ Now that you have everything set up, it’s time to implement groq in your proje
 
 2. Load Environment Variables:
 
-![Screenshot 2024-10-28 044330](https://github.com/user-attachments/assets/62644dd2-4dab-4fe1-92db-a581c6ace8fb)
+
+![Screenshot 2024-12-02 224434](https://github.com/user-attachments/assets/03ca8d00-ad06-4622-a652-b9aeb6a27a6e)
 
 
 3. Initialize groq:
