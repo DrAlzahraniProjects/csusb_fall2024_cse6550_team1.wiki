@@ -46,7 +46,7 @@ docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalo
           
    ```python
    MILVUS_URI=/app/milvus/milvus_vector.db
-   MISTRAL_API_KEY=<your_api_key>
+   GROQ_API_KEY=<your_api_key>
    ```
 
 ### Step 4: Verify Connection
@@ -78,6 +78,7 @@ docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalo
          FieldSchema(name="text", dtype=DataType.VARCHAR, max_length=5000),
          FieldSchema(name="title", dtype=DataType.VARCHAR, max_length=200),
          FieldSchema(name="source", dtype=DataType.VARCHAR, max_length=200),
+         FieldSchema(name="dynamically_generated", dtype=DataType.BOOL)
      ]
      schema = CollectionSchema(fields, description="Vector store schema")
      ```
@@ -96,8 +97,11 @@ docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalo
      ```python
      collection.create_index(
          field_name="embedding",
-         index_params={"index_type": "FLAT", "metric_type": "L2"}
-     )
+         index_params={
+        "index_type": "HNSW",
+        "metric_type": "IP",
+        "params": {"M": 16, "efConstruction": 200}
+        })
      ```
   
 
@@ -105,8 +109,10 @@ docker run -d --name milvus -p 19530:19530 -p 9091:9091 milvusdb/milvus:standalo
    - Define the parameters for querying the collection:
      ```python
      search_params = {
-         "metric_type": "L2",
-         "params": {"nprobe": 10}
+         "metric_type": "IP",
+         "params": {
+            "ef": 200
+         }
      }
      ```
    
