@@ -26,7 +26,8 @@ you can use this prompt in the command line if your system has python installed
 pip install -qU langchain-groq langchain_milvus
 ```
 
-![mis](https://github.com/user-attachments/assets/b93c68b1-2a50-40eb-bf84-1259462de120)
+![Screenshot 2024-12-02 223008](https://github.com/user-attachments/assets/28cce8d1-257d-41ef-a20a-f8749d2962d4)
+
 
 Package description
 
