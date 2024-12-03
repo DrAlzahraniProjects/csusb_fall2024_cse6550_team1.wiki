@@ -11,12 +11,12 @@
 
 # Installation
 
-To install mistral we need to have a latest python 3.11 version installed in your device you can check your python version by using python --version and Using an earlier version of Python may lead to compatibility issues or missing functionality when working with Mistral
+To install llama we need to have a latest python 3.11 version installed in your device you can check your python version by using python --version and Using an earlier version of Python may lead to compatibility issues or missing functionality when working with llama
 
 ![Screenshot 2024-11-23 204451](https://github.com/user-attachments/assets/33f7c771-61b0-4bac-b104-731717925451)
 The above picture shows how to check your python version
 
-Most of us get a question like why to use only the 3.11 version it is because of these factorsPerformance Enhancements like Python 3.11 includes numerous optimizations that improve execution speed. These enhancements can lead to better performance when running applications that involve complex computations or require significant processing power, which is common in AI and machine learning applications like Mistral. New Language Features Python 3.11 introduces new syntax features and standard library improvements that can enhance code clarity and reduce boilerplate code. These features might be leveraged by Mistral to offer a more efficient and user-friendly API
+Most of us get a question like why to use only the 3.11 version it is because of these factorsPerformance Enhancements like Python 3.11 includes numerous optimizations that improve execution speed. These enhancements can lead to better performance when running applications that involve complex computations or require significant processing power, which is common in AI and machine learning applications like llama. New Language Features Python 3.11 introduces new syntax features and standard library improvements that can enhance code clarity and reduce boilerplate code. These features might be leveraged by llama to offer a more efficient and user-friendly API
 
 ## 1.1 Required python packages
 
@@ -37,15 +37,9 @@ Features:
 Supports memory management, prompt templates, and modular components
 Helps create complex workflows that can understand and generate human-like text
 
-Usage in Mistral: LangChain provides the infrastructure for Mistral to handle text generation and document retrieval efficiently
+Usage in llama: LangChain provides the infrastructure for llama to handle text generation and document retrieval efficiently
 
-## LangChain-Mistralai
 
-Purpose: This package serves as a specialized integration between LangChain and Mistral AI.
-Features:
-Provides the necessary tools and interfaces to connect Mistral’s text generation capabilities with LangChain’s structured workflows
-
-Usage in Mistral: It allows developers to seamlessly leverage Mistral’s advanced language models within the LangChain framework, enhancing functionality and usability
 
 
 
@@ -55,7 +49,7 @@ Purpose: Python-Dotenv is a library that helps manage environment variables from
 Features:
 Allows sensitive information like API keys to be stored securely and loaded into your application without hardcoding them into your source code
 
-Usage in Mistral: It is used to load the Mistral API key securely, ensuring that sensitive data remains private and reduces the risk of accidental exposure in your codebase
+Usage in gorq: It is used to load the gorq API key securely, ensuring that sensitive data remains private and reduces the risk of accidental exposure in your codebase
 
 
 
@@ -65,37 +59,37 @@ Purpose: Pymilvus is the Python SDK for Milvus, a vector database designed for m
 Features:
 Provides efficient storage and retrieval capabilities for high-dimensional data, crucial for tasks involving AI and machine learning
 
-Usage in Mistral: Pymilvus can be used to enhance the retrieval capabilities of Mistral, particularly for semantic searches, allowing Mistral to perform well with vectorized data
+Usage in llama: Pymilvus can be used to enhance the retrieval capabilities of llama, particularly for semantic searches, allowing llama to perform well with vectorized data
 
-we can conclude that these packages are essential for the proper functioning of Mistral, enabling it to utilize language models effectively, manage sensitive configurations securely, and interact with databases for document retrieval and storage. Always ensure that you have the latest versions compatible with Python 3.11 to avoid any issues during development
+we can conclude that these packages are essential for the proper functioning of llama, enabling it to utilize language models effectively, manage sensitive configurations securely, and interact with databases for document retrieval and storage. Always ensure that you have the latest versions compatible with Python 3.11 to avoid any issues during development
 
 
 
 ## 1.2 Milvus Database
 
-Mistral uses Milvus as a vector database to store and retrieve document embeddings. Install and set up Milvus by following the instructions in the [Milvus Installation Guide](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus).
+llama3.1 uses Milvus as a vector database to store and retrieve document embeddings. Install and set up Milvus by following the instructions in the [Milvus Installation Guide](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Milvus).
 
 ![Screenshot 2024-11-23 205127](https://github.com/user-attachments/assets/31d8068e-0ee2-49aa-b18f-ed2893b9e700)
 
 
-Mistral uses milvus in different kinds like 
+llama uses milvus in different kinds like 
 
 Vector Database Functionality:
 
 Document Embeddings: In NLP and AI, document embeddings are numerical representations that capture a document’s semantic meaning, enabling effective search and comparison. 
 
-Semantic Search: Milvus manages and queries vector data, supporting semantic search to retrieve documents by relevance rather than exact matches—essential for context-driven applications like Mistral
+Semantic Search: Milvus manages and queries vector data, supporting semantic search to retrieve documents by relevance rather than exact matches—essential for context-driven applications like llama
 
 Performance and Scalability:
 
 Efficient Retrieval: Milvus uses optimized algorithms for fast retrieval of relevant documents, ensuring a responsive user experience. 
 
-Scalability: As Mistral handles more data and queries, Milvus scales seamlessly, supporting growth in user engagement and data volume without performance loss.
+Scalability: As llama handles more data and queries, Milvus scales seamlessly, supporting growth in user engagement and data volume without performance loss.
 
 Integration with AI Workflows:
 
 
-AI and ML Support: Milvus integrates well with AI and ML frameworks, making it ideal for Mistral’s architecture by streamlining embedding generation and model inference. 
+AI and ML Support: Milvus integrates well with AI and ML frameworks, making it ideal for llama architecture by streamlining embedding generation and model inference. 
 
 Real-Time Data Handling: It supports real-time data updates, essential for dynamic applications like chatbots and interactive systems.
 
@@ -122,9 +116,9 @@ This setup is for creating a virtual environment in Python, which is an isolated
 # Configuration
 
 
-Configuring Mistral involves setting up environment variables and preparing the connection to your vector store. Here’s how you can do that:
+Configuring llama involves setting up environment variables and preparing the connection to your vector store. Here’s how you can do that:
 
-Environment Variables: Create a .env file in your project directory to store sensitive information such as your Mistral API key.
+Environment Variables: Create a .env file in your project directory to store sensitive information such as your groq API key.
 ![Screenshot 2024-11-23 210129](https://github.com/user-attachments/assets/375c83b9-804b-49f7-ac98-4f417d84d0d1)
 
 
@@ -135,7 +129,7 @@ Connecting to Milvus: Ensure you have the connection details to your Milvus inst
 
 # Implementation
 
-Now that you have everything set up, it’s time to implement Mistral in your project. Here’s a simplified example of how you can integrate Mistral into a retrieval-augmented generation (RAG) model:
+Now that you have everything set up, it’s time to implement groq in your project. Here’s a simplified example of how you can integrate groq into a retrieval-augmented generation (RAG) model:
 
 1. Import Necessary Libraries:
 
@@ -150,7 +144,7 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 ![Screenshot 2024-10-28 044330](https://github.com/user-attachments/assets/62644dd2-4dab-4fe1-92db-a581c6ace8fb)
 
 
-3. Initialize Mistral:
+3. Initialize groq:
 
 ![Screenshot 2024-11-24 164638](https://github.com/user-attachments/assets/d8aac0a7-cf03-4118-b129-9939c68f7708)
 
@@ -167,7 +161,7 @@ Now that you have everything set up, it’s time to implement Mistral in your pr
 # Usage
 ## 1. Running the Application
 
-To run the mistral application we need to use the following command
+To run the llama3.1 application we need to use the following command
 ```bash
 streamlit run app.py
 ```
@@ -176,13 +170,13 @@ Keeping in mind that we have all the required softwares and libraries that has b
 
 ## 2. Interacting with the Chatbot
 
-Mistral's integration with the chatbot is achieved through the following steps:
+llama integration with the chatbot is achieved through the following steps:
 
-The Mistral Integration in the Campus IT Support Chatbot is key to enabling the system to provide accurate and contextually relevant answers to user queries. Below is an in-depth breakdown of how Mistral integrates with the chatbot via multiple methods in the code:
+The llama Integration in the Campus IT Support Chatbot is key to enabling the system to provide accurate and contextually relevant answers to user queries. Below is an in-depth breakdown of how llama integrates with the chatbot via multiple methods in the code:
 
 **2.1 run_query() Method**
 
-The run_query() function is responsible for orchestrating the entire process of handling a user's query, retrieving the relevant documents, and generating a response using Mistral. This is the function called when a user interacts with the chatbot interface.
+The run_query() function is responsible for orchestrating the entire process of handling a user's query, retrieving the relevant documents, and generating a response using llama. This is the function called when a user interacts with the chatbot interface.
 
 ![Screenshot 2024-11-24 170205](https://github.com/user-attachments/assets/e603c29b-2e91-496f-92cf-cfcae1305bc2)
 
@@ -199,12 +193,12 @@ retrieved_docs = retrieve_documents(prompt)
 ```
 This function uses vector search techniques to find the closest matching documents based on the embeddings of the query and the documents.
 
-**Generate Response Using Mistral:** Once the documents are retrieved, the mistral_generate_response() function is invoked. This function takes the user's query and the retrieved documents as input and uses Mistral to generate a contextually relevant response.
+**Generate Response Using llama:** Once the documents are retrieved, the llama_generate_response() function is invoked. This function takes the user's query and the retrieved documents as input and uses llama to generate a contextually relevant response.
 
 ```bash
 response = mistral_generate_response(prompt, retrieved_docs)
 ```
-Mistral processes the prompt and documents, understanding the context and generating a well-formed, human-like response.
+llama processes the prompt and documents, understanding the context and generating a well-formed, human-like response.
 
 **Return the Results:** The function returns the generated response and the source (the documents retrieved) as a tuple:
 ```bash
@@ -257,13 +251,13 @@ This function is called after the response is generated and displayed, allowing 
 
 * **Application:** Converts unstructured data into structured information, which is crucial for sectors like healthcare and finance that depend on data processing.
 
-* **Usage:** Mistral is perfect for text analysis, market research, and interpreting survey findings since it can analyse massive text volumes to find certain data points, patterns, or trends.
+* **Usage:** llama is perfect for text analysis, market research, and interpreting survey findings since it can analyse massive text volumes to find certain data points, patterns, or trends.
 
 ## 5.Interpretation and Positioning
 
 * **Application:** Localise material for various locales and cultures or translate text between languages.
 
-* **Usage:** To enhance the quality of translation for specialised or low-resource languages, fine-tune Mistral for particular languages, particularly when combined with language-specific data.
+* **Usage:** To enhance the quality of translation for specialised or low-resource languages, fine-tune llama for particular languages, particularly when combined with language-specific data.
 
 ***
 
@@ -277,11 +271,11 @@ Here are some common issues and solutions:
 
 * **Error Message**: ValueError: "MISTRAL_API_KEY not found in .env"
 
-**Solution:** Make sure the following line in the.env file in your project directory has your Mistral API key:
+**Solution:** Make sure the following line in the.env file in your project directory has your groq API key:
 ```
-MISTRAL_API_KEY=your_api_key_here
+groq_API_KEY=your_api_key_here
 ```
-Check that the API key corresponds to the one specified in your Mistral account settings if the problem continues.
+Check that the API key corresponds to the one specified in your groq account settings if the problem continues.
 
 ## 2. Document Retrieval Issues
 
@@ -297,7 +291,7 @@ Check that the API key corresponds to the one specified in your Mistral account 
 
 * **Issue:** If the API key is entered improperly or has expired, the chatbot displays an authentication problem.
 
-* **Solution:** Log into Mistral and check your credentials under account settings to double-check the API key.
+* **Solution:** Log into groq and check your credentials under account settings to double-check the API key.
 To implement changes, restart the program after making any required updates to the`.env` file.
 
 ## 4. Logging Output for the Debugging 
