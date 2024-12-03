@@ -11,12 +11,12 @@
 
 # Installation
 
-To install llama we need to have a latest python 3.11 version installed in your device you can check your python version by using python --version and Using an earlier version of Python may lead to compatibility issues or missing functionality when working with llama
+To install llama3.1 we need to have a latest python 3.11 version installed in your device you can check your python version by using python --version and Using an earlier version of Python may lead to compatibility issues or missing functionality when working with llama3.1
 
 ![Screenshot 2024-11-23 204451](https://github.com/user-attachments/assets/33f7c771-61b0-4bac-b104-731717925451)
 The above picture shows how to check your python version
 
-Most of us get a question like why to use only the 3.11 version it is because of these factorsPerformance Enhancements like Python 3.11 includes numerous optimizations that improve execution speed. These enhancements can lead to better performance when running applications that involve complex computations or require significant processing power, which is common in AI and machine learning applications like llama. New Language Features Python 3.11 introduces new syntax features and standard library improvements that can enhance code clarity and reduce boilerplate code. These features might be leveraged by llama to offer a more efficient and user-friendly API
+Most of us get a question like why to use only the 3.11 version it is because of these factorsPerformance Enhancements like Python 3.11 includes numerous optimizations that improve execution speed. These enhancements can lead to better performance when running applications that involve complex computations or require significant processing power, which is common in AI and machine learning applications like llama3.1. New Language Features Python 3.11 introduces new syntax features and standard library improvements that can enhance code clarity and reduce boilerplate code. These features might be leveraged by llama3.1 to offer a more efficient and user-friendly API
 
 ## 1.1 Required python packages
 
@@ -38,7 +38,7 @@ Features:
 Supports memory management, prompt templates, and modular components
 Helps create complex workflows that can understand and generate human-like text
 
-Usage in llama: LangChain provides the infrastructure for llama to handle text generation and document retrieval efficiently
+Usage in llama3.1: LangChain provides the infrastructure for llama3.1 to handle text generation and document retrieval efficiently
 
 
 
@@ -60,9 +60,9 @@ Purpose: Pymilvus is the Python SDK for Milvus, a vector database designed for m
 Features:
 Provides efficient storage and retrieval capabilities for high-dimensional data, crucial for tasks involving AI and machine learning
 
-Usage in llama: Pymilvus can be used to enhance the retrieval capabilities of llama, particularly for semantic searches, allowing llama to perform well with vectorized data
+Usage in llama3.1: Pymilvus can be used to enhance the retrieval capabilities of llama3.1, particularly for semantic searches, allowing llama3.1 to perform well with vectorized data
 
-we can conclude that these packages are essential for the proper functioning of llama, enabling it to utilize language models effectively, manage sensitive configurations securely, and interact with databases for document retrieval and storage. Always ensure that you have the latest versions compatible with Python 3.11 to avoid any issues during development
+we can conclude that these packages are essential for the proper functioning of llama3.1, enabling it to utilize language models effectively, manage sensitive configurations securely, and interact with databases for document retrieval and storage. Always ensure that you have the latest versions compatible with Python 3.11 to avoid any issues during development
 
 
 
@@ -73,24 +73,24 @@ llama3.1 uses Milvus as a vector database to store and retrieve document embeddi
 ![Screenshot 2024-11-23 205127](https://github.com/user-attachments/assets/31d8068e-0ee2-49aa-b18f-ed2893b9e700)
 
 
-llama uses milvus in different kinds like 
+llama3.1 uses milvus in different kinds like 
 
 Vector Database Functionality:
 
 Document Embeddings: In NLP and AI, document embeddings are numerical representations that capture a document’s semantic meaning, enabling effective search and comparison. 
 
-Semantic Search: Milvus manages and queries vector data, supporting semantic search to retrieve documents by relevance rather than exact matches—essential for context-driven applications like llama
+Semantic Search: Milvus manages and queries vector data, supporting semantic search to retrieve documents by relevance rather than exact matches—essential for context-driven applications like llama3.1
 
 Performance and Scalability:
 
 Efficient Retrieval: Milvus uses optimized algorithms for fast retrieval of relevant documents, ensuring a responsive user experience. 
 
-Scalability: As llama handles more data and queries, Milvus scales seamlessly, supporting growth in user engagement and data volume without performance loss.
+Scalability: As llama3.1 handles more data and queries, Milvus scales seamlessly, supporting growth in user engagement and data volume without performance loss.
 
 Integration with AI Workflows:
 
 
-AI and ML Support: Milvus integrates well with AI and ML frameworks, making it ideal for llama architecture by streamlining embedding generation and model inference. 
+AI and ML Support: Milvus integrates well with AI and ML frameworks, making it ideal for llama3.1 architecture by streamlining embedding generation and model inference. 
 
 Real-Time Data Handling: It supports real-time data updates, essential for dynamic applications like chatbots and interactive systems.
 
@@ -117,7 +117,7 @@ This setup is for creating a virtual environment in Python, which is an isolated
 # Configuration
 
 
-Configuring llama involves setting up environment variables and preparing the connection to your vector store. Here’s how you can do that:
+Configuring llama3.1 involves setting up environment variables and preparing the connection to your vector store. Here’s how you can do that:
 
 Environment Variables: Create a .env file in your project directory to store sensitive information such as your groq API key.
 ![Screenshot 2024-12-02 223833](https://github.com/user-attachments/assets/46778425-8617-4d0c-96db-526c49f73a78)
@@ -146,7 +146,8 @@ Now that you have everything set up, it’s time to implement groq in your proje
 
 3. Initialize groq:
 
-![Screenshot 2024-11-24 164638](https://github.com/user-attachments/assets/d8aac0a7-cf03-4118-b129-9939c68f7708)
+
+![Screenshot 2024-12-02 224634](https://github.com/user-attachments/assets/1a818335-18cf-4322-9439-5ffe0ef2732a)
 
 
 4. Set Up Vector Store:
@@ -170,13 +171,13 @@ Keeping in mind that we have all the required softwares and libraries that has b
 
 ## 2. Interacting with the Chatbot
 
-llama integration with the chatbot is achieved through the following steps:
+llama3.1 integration with the chatbot is achieved through the following steps:
 
-The llama Integration in the Campus IT Support Chatbot is key to enabling the system to provide accurate and contextually relevant answers to user queries. Below is an in-depth breakdown of how llama integrates with the chatbot via multiple methods in the code:
+The llama3.1 Integration in the Campus IT Support Chatbot is key to enabling the system to provide accurate and contextually relevant answers to user queries. Below is an in-depth breakdown of how llama3.1 integrates with the chatbot via multiple methods in the code:
 
 **2.1 run_query() Method**
 
-The run_query() function is responsible for orchestrating the entire process of handling a user's query, retrieving the relevant documents, and generating a response using llama. This is the function called when a user interacts with the chatbot interface.
+The run_query() function is responsible for orchestrating the entire process of handling a user's query, retrieving the relevant documents, and generating a response using llama3.1. This is the function called when a user interacts with the chatbot interface.
 
 ![Screenshot 2024-11-24 170205](https://github.com/user-attachments/assets/e603c29b-2e91-496f-92cf-cfcae1305bc2)
 
@@ -193,10 +194,10 @@ retrieved_docs = retrieve_documents(prompt)
 ```
 This function uses vector search techniques to find the closest matching documents based on the embeddings of the query and the documents.
 
-**Generate Response Using llama:** Once the documents are retrieved, the llama_generate_response() function is invoked. This function takes the user's query and the retrieved documents as input and uses llama to generate a contextually relevant response.
+**Generate Response Using llama3.1:** Once the documents are retrieved, the llama_generate_response() function is invoked. This function takes the user's query and the retrieved documents as input and uses llama3.1 to generate a contextually relevant response.
 
 
-llama processes the prompt and documents, understanding the context and generating a well-formed, human-like response.
+llama3.1 processes the prompt and documents, understanding the context and generating a well-formed, human-like response.
 
 **Return the Results:** The function returns the generated response and the source (the documents retrieved) as a tuple:
 ```bash
@@ -249,13 +250,13 @@ This function is called after the response is generated and displayed, allowing 
 
 * **Application:** Converts unstructured data into structured information, which is crucial for sectors like healthcare and finance that depend on data processing.
 
-* **Usage:** llama is perfect for text analysis, market research, and interpreting survey findings since it can analyse massive text volumes to find certain data points, patterns, or trends.
+* **Usage:** llama3.1 is perfect for text analysis, market research, and interpreting survey findings since it can analyse massive text volumes to find certain data points, patterns, or trends.
 
 ## 5.Interpretation and Positioning
 
 * **Application:** Localise material for various locales and cultures or translate text between languages.
 
-* **Usage:** To enhance the quality of translation for specialised or low-resource languages, fine-tune llama for particular languages, particularly when combined with language-specific data.
+* **Usage:** To enhance the quality of translation for specialised or low-resource languages, fine-tune llama3.1 for particular languages, particularly when combined with language-specific data.
 
 ***
 
