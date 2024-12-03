@@ -1,10 +1,10 @@
 
 
-1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#installation)
-2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#configuration)
-3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#implementation)
-4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#usage)
-5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/Mistral#troubleshooting)
+1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/llama3.1#installation)
+2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/llama3.1#configuration)
+3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/llama3.1#implementation)
+4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/llama3.1#usage)
+5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki/llama3.1#troubleshooting)
 
 ***
 
@@ -195,9 +195,7 @@ This function uses vector search techniques to find the closest matching documen
 
 **Generate Response Using llama:** Once the documents are retrieved, the llama_generate_response() function is invoked. This function takes the user's query and the retrieved documents as input and uses llama to generate a contextually relevant response.
 
-```bash
-response = mistral_generate_response(prompt, retrieved_docs)
-```
+
 llama processes the prompt and documents, understanding the context and generating a well-formed, human-like response.
 
 **Return the Results:** The function returns the generated response and the source (the documents retrieved) as a tuple:
@@ -269,7 +267,7 @@ Here are some common issues and solutions:
 
 * **Issue:** A missing or incorrect API key causes the chatbot to experience issues or not start at all.
 
-* **Error Message**: ValueError: "MISTRAL_API_KEY not found in .env"
+* **Error Message**: ValueError: "groq_API_KEY not found in .env"
 
 **Solution:** Make sure the following line in the.env file in your project directory has your groq API key:
 ```
