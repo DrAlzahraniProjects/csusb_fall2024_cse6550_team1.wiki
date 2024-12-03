@@ -1,3 +1,5 @@
+!!!!!!!!!DEPRECATED-Not in use!!!!!!!!!
+
 # Milvus Documentation
 
 This guide provides detailed instructions on installation, configuring, implementing, and troubleshooting milvus, a vector database for similarity search and AI applications. It covers all necessary steps with relevant screenshots and examples to help students understand the usage of milvus for the IT Support Chatbot project.
