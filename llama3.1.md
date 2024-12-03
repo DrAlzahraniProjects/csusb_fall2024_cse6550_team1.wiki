@@ -135,9 +135,7 @@ Now that you have everything set up, it’s time to implement groq in your proje
 1. Import Necessary Libraries:
 
 
-![Screenshot 2024-10-28 044248](https://github.com/user-attachments/assets/a8b0d505-2f6b-4d40-93d4-5dff73ba1551)
-
-
+![Screenshot 2024-12-02 224145](https://github.com/user-attachments/assets/2057efa2-5217-4461-9496-96f96b51388e)
 
 
 2. Load Environment Variables:
