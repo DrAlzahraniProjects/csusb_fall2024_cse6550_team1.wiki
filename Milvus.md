@@ -1,4 +1,4 @@
-!!!!!!!!!DEPRECATED-Not in use!!!!!!!!!
+
 
 # Milvus Documentation
 
