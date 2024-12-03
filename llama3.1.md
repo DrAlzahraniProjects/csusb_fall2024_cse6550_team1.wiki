@@ -120,7 +120,7 @@ This setup is for creating a virtual environment in Python, which is an isolated
 Configuring llama involves setting up environment variables and preparing the connection to your vector store. Here’s how you can do that:
 
 Environment Variables: Create a .env file in your project directory to store sensitive information such as your groq API key.
-![Screenshot 2024-11-23 210129](https://github.com/user-attachments/assets/375c83b9-804b-49f7-ac98-4f417d84d0d1)
+![Screenshot 2024-12-02 223833](https://github.com/user-attachments/assets/46778425-8617-4d0c-96db-526c49f73a78)
 
 
 Connecting to Milvus: Ensure you have the connection details to your Milvus instance ready. For local instances, the URI it looks like tcp://localhost:19530
